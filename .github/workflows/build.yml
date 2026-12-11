@@ -1,0 +1,110 @@
+# ============================================
+# KATA Architecture - TestBuild Pipeline
+# ============================================
+# Purpose: Validate framework compiles and passes static checks before merging PRs.
+# This pipeline acts as a smoke test for the test framework itself.
+
+name: TestBuild Checks
+run-name: ${{ github.actor }} triggered TestBuild Checks on ${{ github.ref_name }}
+
+on:
+  # Every PR, whatever its base: an integration trunk (sdet) or a stacked PR
+  # targets another branch and would otherwise merge with no checks at all.
+  pull_request:
+
+concurrency:
+  # One build per PR branch: a force-push supersedes the run already in flight.
+  # Safe to cancel — this job only validates, it publishes nothing.
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  CI: true
+  TEST_ENV: 'staging'
+  # Test-user pair for the selected TEST_ENV. OPTIONAL here: nothing in this
+  # job logs in, the env schema no longer requires a project credential, and
+  # test:env:check validates the shape only. Kept so `bunx --bun playwright test
+  # --list` and config resolution see the same environment a real run would.
+  # A fork PR has no secrets and still passes.
+  STAGING_USER_EMAIL: ${{ secrets.STAGING_USER_EMAIL }}
+  STAGING_USER_PASSWORD: ${{ secrets.STAGING_USER_PASSWORD }}
+
+jobs:
+  TestBuild:
+    name: Framework Validation
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout Repo
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          # Full history: the documentation-contract step below diffs the PR
+          # range and reads its commit messages for `Docs-Checked:` trailers.
+
+      - name: Validate env schema (varlock)
+        uses: dmno-dev/varlock-action@v1.0.5
+        with:
+          fail-on-error: true
+          show-summary: true
+        # First gate, before any dependency is installed: loads .env.schema +
+        # .env.core.schema against the job's env block above and writes a
+        # REDACTED summary to the job page. The only required item is TEST_ENV
+        # (it has a default); project credentials are optional typed examples,
+        # so a PR from a fork, which has no secrets, passes here and at
+        # test:env:check below. The action bundles its own varlock (node24);
+        # the devDependency pin in package.json is what the local gates use.
+
+      - name: Setup Bun
+        uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
+        with:
+          bun-version: 1.4.4
+
+      - name: Install Dependencies
+        run: bun install
+
+      - name: Validate Test Environment Variables
+        run: bun run test:env:check
+
+      - name: TypeScript Check
+        run: bun run types:check
+
+      - name: ESLint Check
+        run: bun run lint:check
+
+      - name: Docs Gates
+        run: |
+          bun run docs:check
+          bun run skills:check
+        # The documentation subset of `repo:check`: dead links and paths, quoted
+        # scripts package.json does not declare, Critical Rule #17 facts, the
+        # skill router, and (skills:check) the instruction layer with its locks
+        # and router eval. Before this step no CI job ran any doc check.
+
+      - name: Documentation Contracts
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: bun scripts/lint-doc-contracts.ts --base "$BASE_SHA" --head "$HEAD_SHA"
+        # ADR-0016: a change inside a `LINT.IfChange(label)` region fails the PR
+        # unless every page its `LINT.ThenChange(...)` names changed too, or a
+        # commit in the PR carries `Docs-Checked: <label> <reason>`. Inert (one
+        # line, exit 0) outside the boilerplate's own repo.
+
+      - name: Skill Activation Evals Check
+        run: bun run skills:evals
+        # Structural validation of .agents/skills/*/evals/evals.json — catches
+        # malformed cases, bad polarity fields, dangling expected_skill
+        # references. Does not invoke a model; see scripts/run-skill-evals.ts
+        # header for scope.
+
+      - name: Playwright Compile Check
+        run: bunx --bun playwright test --list
+        # This validates that all test files compile correctly without executing them
+
+      - name: Validate Playwright Config
+        run: |
+          echo "Validating Playwright configuration..."
+          bunx --bun playwright test --config=playwright.config.ts --list > /dev/null
+          echo "Configuration valid"

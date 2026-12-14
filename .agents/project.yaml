@@ -211,12 +211,12 @@ board:
 # updater (bootstrapOnly), so each project keeps its own. Filled by git-flow-master, NOT by
 # `agents:setup`. These leaves are read directly (not {{VAR}} template vars) → skipped by vars:check.
 git_strategy:
-  strategy: solo-main # DEFAULT, not a decision — see meta.strategy_source. One of: solo-main | main-integration | enterprise | trunk-based | gitflow | github-flow | gitlab-flow | sdet
+  strategy: solo-main # Chosen by Strategy Setup (meta.strategy_source: chosen). One of: solo-main | main-integration | enterprise | trunk-based | gitflow | github-flow | gitlab-flow | sdet
   description: >
-    TODO: describe this project's branching strategy in prose — which branches are
-    long-lived, how work reaches the release branch, and any operational note the AI
-    needs before it runs a git command. Filled by the git-flow-master Strategy Setup
-    questionnaire, or by hand.
+    Solo-main flow: main is the only long-lived branch and every push to main is a
+    release. Work lands on main by direct push once the pre-push evidence gate
+    (bun run edd gate) passes; a PR to main is optional, for when a review or the
+    full CI gate is wanted, and merges on green (merge_mode auto).
   branches:
     production: main # release / default branch
     integration: null # long-lived integration branch name (e.g. staging), or null
@@ -227,10 +227,10 @@ git_strategy:
     feature_merge: n/a # merge-commit | squash | rebase-merge | n/a
     hotfix_policy: n/a # branch-off-prod-backmerge | via-integration | none | n/a
   policy: # how strictly protected branches are guarded (set by Strategy Setup Q4; defaults are safe)
-    direct_push_to_protected: forbidden # forbidden | confirm | allowed | evidence. `forbidden` (the default when missing or null) routes changes through a PR. `evidence` is the declared solo-main exception: it pushes without asking only when the pre-push evidence gate (`bun run edd gate`) passes; on a fail there is no push and no question. The template ships `forbidden`: meta.strategy_source is `inherited`, so nobody has authorized a direct push here.
-    merge_mode: null # auto | human-approves | manual. auto: with 0 approvals, the agent runs `bun run git:policy verify --merge` at PR open; where the host requires the checks (push forbidden) it enables GitHub auto-merge and GitHub merges once they pass (including edd/evidence), and under the declared `evidence` solo-main exception, where nothing on the host requires a check, the agent merges the PR itself once every contract check is green on its head. human-approves: same call, but the ruleset requires require_pr_reviews approvals first. manual: stop at PR creation, a person merges. `bun run git:policy verify` reads a missing or null value as `auto` and reports its host findings as warnings, and `bun run git:policy apply` derives it as `manual`, until the key is declared.
+    direct_push_to_protected: evidence # forbidden | confirm | allowed | evidence. `forbidden` (the default when missing or null) routes changes through a PR. `evidence` is the declared solo-main exception: it pushes without asking only when the pre-push evidence gate (`bun run edd gate`) passes; on a fail there is no push and no question.
+    merge_mode: auto # auto | human-approves | manual. auto: with 0 approvals, the agent runs `bun run git:policy verify --merge` at PR open; where the host requires the checks (push forbidden) it enables GitHub auto-merge and GitHub merges once they pass (including edd/evidence), and under the declared `evidence` solo-main exception, where nothing on the host requires a check, the agent merges the PR itself once every contract check is green on its head. human-approves: same call, but the ruleset requires require_pr_reviews approvals first. manual: stop at PR creation, a person merges. `bun run git:policy verify` reads a missing or null value as `auto` and reports its host findings as warnings, and `bun run git:policy apply` derives it as `manual`, until the key is declared.
     admin_bypass: false # true only when the push credential is on the host ruleset's bypass list. While false, a "Bypassed rule violations" line from the remote is a real finding, not noise.
-    require_pr_reviews: 1 # required approving reviews on a protected branch. Reconcile against the host with `bun run git:policy verify`.
+    require_pr_reviews: 0 # required approving reviews on a protected branch. Reconcile against the host with `bun run git:policy verify`.
     # Host divergences that are ACCEPTED, not drift. Each `field` names a `git:policy verify`
     # finding verbatim (`<branch>.<policy_field>`); verify moves matching findings from DRIFT
     # to ACCEPTED (exit 0) and warns when an entry no longer matches anything (stale entry).
@@ -261,13 +261,13 @@ git_strategy:
     naming_without_key: '{prefix}/{kebab-slug}'
   meta:
     setup_version: 1
-    created: null # YYYY-MM-DD stamped by Strategy Setup
+    created: 2026-12-14 # YYYY-MM-DD stamped by Strategy Setup
     policy_verified: null # YYYY-MM-DD of the last `bun run git:policy verify`. null = never reconciled against the host
     policy_source: declared # verified | accepted | declared. `verified` = host matches the yaml exactly; `accepted` = every divergence is formally listed in policy.accepted_divergences (stamped by `git:policy verify --stamp`); `declared` = never reconciled, or an unaccepted drift is open.
     # Did anyone actually CHOOSE this strategy, or is it just the shipped default?
     # `strategy:` above is never null, so its value alone cannot answer that. Strategy
     # Setup flips this to `chosen` when the questionnaire actually runs.
-    strategy_source: inherited # inherited | chosen
+    strategy_source: chosen # inherited | chosen
 
 # Defaults for multi-session orchestration (supervised worker fleets via Orca —
 # see the user-level agent-orchestration skill). Read by that skill; read directly, NOT

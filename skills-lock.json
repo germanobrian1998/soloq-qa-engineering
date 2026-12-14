@@ -1,0 +1,47 @@
+{
+  "skills": {
+    "dbhub": {
+      "commit": "bcc4f0ac1c6b7d264d5231a8db6b02e2f55872c5",
+      "computedHash": "898c34bd008c3f770ae030914b30264914096788378bfa5ffe8c32061a8b6f56",
+      "skillPath": "skills/dbhub/SKILL.md",
+      "source": "bytebase/dbhub",
+      "sourceType": "github"
+    },
+    "diagram-design": {
+      "commit": "f29983f4c99226b0dc2f9427487f1afb61110fe3",
+      "computedHash": "edc52d0d21aec746962729e0e173ba18301e744209cedc13b7db63a0f07c0435",
+      "skillPath": "skills/diagram-design/SKILL.md",
+      "source": "cathrynlavery/diagram-design",
+      "sourceType": "github"
+    },
+    "playwright-best-practices": {
+      "commit": "0b75b5835a87de1fdd202ba965f3bc5a27738fdf",
+      "computedHash": "111e9d3e9d63dea34814120fb6583c0b28ee45371662801d8e8d8bdf4b05dcb0",
+      "skillPath": "playwright-best-practices/SKILL.md",
+      "source": "currents-dev/playwright-best-practices-skill",
+      "sourceType": "github"
+    },
+    "playwright-cli": {
+      "commit": "9d4d8e9a9070b2cb3438e64477b2f2674f52bce0",
+      "computedHash": "96f6387ae279535deef88f8cb397c60b5bc4a3902c7f987e1b44920f746cd277",
+      "skillPath": "skills/playwright-cli/SKILL.md",
+      "source": "microsoft/playwright-cli",
+      "sourceType": "github"
+    },
+    "resend-cli": {
+      "commit": "5ac4f42e1b50a6f507c77195c36c1cbde0484725",
+      "computedHash": "0dea0e783cbfafa6fa1d427dc29875d7255d30df4a3177e281121a8e0890058f",
+      "skillPath": "skills/resend-cli/SKILL.md",
+      "source": "resend/resend-skills",
+      "sourceType": "github"
+    },
+    "skill-creator": {
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "computedHash": "2d7f889e6ae93c6c27d699856942c336b5b8644537496987d5571043d059b1dc",
+      "skillPath": "skills/skill-creator/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

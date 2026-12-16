@@ -18,3 +18,53 @@ One row per skill this project authored: the `<aspect>-context` skills `project-
 
 | Skill | Trigger | Purpose |
 |---|---|---|
+
+## Project Assessment (Phase 1)
+
+Assessment Date: 2026-12-15
+
+### Testing Maturity: 1/4
+- Current state: Basic (no unit or component tests in the app; a small Playwright suite lives in the product `qa/` folder)
+- Test files: 3 in the product `qa/tests/` (about 6 tests: client creation e2e, dashboard e2e, auth session integration)
+- Frameworks: Playwright (KATA layout, Allure reporter); no Jest or Vitest
+- Coverage: unknown (no coverage tooling configured)
+
+### Documentation State: Good
+- README: yes
+- API docs: yes (OpenAPI generated from Zod, served by the app; `.context/api-documentation.md`)
+- Architecture: yes (`.context/SRS/architecture-specs.md`, `docs/architectures/`)
+- Setup guide: yes (README Quick Start, `docs/setup/`)
+
+### Code Quality
+- [x] ESLint: configured
+- [x] Prettier: configured
+- [x] TypeScript: strict
+- [x] Pre-commit hooks: configured (husky + lint-staged: ESLint and Prettier)
+
+### CI/CD Maturity: Moderate
+- Workflows exist for build checks (qa type-check, lint, test listing), smoke (nightly), regression (nightly) and sanity (manual). None of them builds or type-checks the Next.js app itself, and none runs unit tests (there are none).
+
+### Identified Risks
+
+| Risk | Severity | Evidence (path only) | Mitigation |
+|------|----------|----------------------|------------|
+| Thin automated coverage of money-handling logic (invoice totals, payments, status transitions) | HIGH | upex-soloq/src/lib/utils/invoice-calculations.ts, upex-soloq/src/app/api/invoices/ | Prioritize API and integration tests for invoices and payments in the master test plan |
+| Base database schema and RLS policies not versioned; only 6 incremental migrations | HIGH | upex-soloq/supabase/migrations/ | Read live schema through the DB MCP and record it in the data map; ask owners to export the baseline |
+| Overdue status is derived, never written by any job; DB enum value `overdue` is unused by code | MEDIUM | upex-soloq/src/lib/utils/overdue.ts | Test overdue as a derived rule at API and UI level |
+| Recurring reminders and Pro billing are marketed but have no server implementation (schema columns only) | MEDIUM | upex-soloq/src/components/landing/reminders-section.tsx, upex-soloq/src/types/supabase.ts | Confirm scope with the product owner before writing tests against them |
+| App not built, linted or type-checked by CI | MEDIUM | upex-soloq/.github/workflows/build.yml | Raise with the product team; add a PR gate in the QA pipeline |
+| Several open bugs on validation and discount rules recorded in the product PBI mirror | MEDIUM | upex-soloq/.context/PBI/bugs/ | Feed into regression candidates at Phase 4 |
+| `.env.example` omits variables the code reads (`RESEND_API_KEY`, `NEXT_PUBLIC_SUPABASE_URL`) | LOW | upex-soloq/.env.example | Document in the infra map |
+
+No hardcoded secret was found: the only pattern hit is placeholder help text (`upex-soloq/cli/xray/commands/auth.ts`).
+
+### Phase Prioritization
+
+- Phase 1: Normal, single repo with usable PRD, SRS and generated types
+- Phase 2: Extended, the base schema is absent from the repo and must come from the live database
+- Phase 3: Normal, the OpenAPI contract is generated and served by the app
+- Phase 4: Extended, coverage is thin and money logic is the main risk
+
+### Blockers
+- [ ] `dbhub` and `openapi` MCP servers failed to connect in the discovery session; reconnect before Phase 2.
+- [ ] Production URL and default branch of the product repo to be confirmed by the owner.

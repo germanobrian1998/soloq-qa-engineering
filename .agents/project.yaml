@@ -104,7 +104,60 @@ qa:
   # Doctrine: .agents/skills/sprint-testing/references/shift-right-deferral.md
   deferral:
     label: not-fully-tested # no spaces (Jira label); added next to the Story's labels and read back
-  critical_components: null
+  critical_components:
+    - name: Payments
+      match:
+        - Payment Tracking
+        - SQ-39
+        - 'src/app/api/invoices/[id]/payments/**'
+        - 'src/app/api/invoices/[id]/revert-payment/**'
+        - src/lib/validations/payment.ts
+        - src/lib/utils/payment-eligibility.ts
+        - src/lib/utils/overdue.ts
+        - src/components/invoices/mark-as-paid-dialog.tsx
+      reason: Settles receivables; any positive amount marks an invoice paid and revert re-derives status, so a failure misstates what each client owes
+      proposed_by: project-context test-plan
+      proposed_on: 2026-12-19
+      signed_by: null
+      signed_on: null
+    - name: Invoice amounts
+      match:
+        - Invoice Creation
+        - SQ-20
+        - src/app/api/invoices/route.ts
+        - 'src/app/api/invoices/[id]/route.ts'
+        - src/lib/utils/invoice-calculations.ts
+        - 'supabase/migrations/*invoice_subtotal*'
+      reason: Subtotal comes from a DB trigger and discount, tax and total from the app; if they disagree every invoice, PDF and dashboard figure is wrong
+      proposed_by: project-context test-plan
+      proposed_on: 2026-12-19
+      signed_by: null
+      signed_on: null
+    - name: Invoice sending
+      match:
+        - Invoice Sending
+        - SQ-37
+        - 'src/app/api/invoices/[id]/send/**'
+        - 'src/app/api/invoices/[id]/pdf/**'
+        - src/lib/services/email-service.ts
+      reason: The email leaves the system and cannot be recalled; send reports success even when the status update fails, so the client and the app can disagree
+      proposed_by: project-context test-plan
+      proposed_on: 2026-12-19
+      signed_by: null
+      signed_on: null
+    - name: Per-user data isolation
+      match:
+        - RLS
+        - row level security
+        - authorization
+        - middleware.ts
+        - 'src/lib/supabase/**'
+        - 'supabase/migrations/**'
+      reason: Every row is private to its freelancer and several routes filter by id only, relying on RLS; a gap exposes one user's clients and invoices to another
+      proposed_by: project-context test-plan
+      proposed_on: 2026-12-19
+      signed_by: null
+      signed_on: null
   # QA process epics — buckets that hold QA artifacts so they never pollute product epics/roadmap.
   # FOUR QA-process epics form the QA-governance cluster: Test Plans parent to `master_test_plan_epic`;
   # Test (TC) issues parent to `test_repository_epic`; Test Executions/Preconditions/Test Sets parent to

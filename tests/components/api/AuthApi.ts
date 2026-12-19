@@ -96,9 +96,8 @@ export class AuthApi extends ApiBase {
   ): Promise<[APIResponse, AuthErrorResponse, LoginPayload]> {
     const [response, body] = await this.supabasePostLogin<AuthErrorResponse & { access_token?: string }>(credentials);
 
-    expect(response.status()).toBeGreaterThanOrEqual(400);
-    expect(response.status()).toBeLessThan(500);
-    expect(response.ok()).toBe(false);
+    expect(response.status()).toBe(400);
+    expect(body.error_code).toBe('invalid_credentials');
     expect(body.access_token).toBeUndefined();
 
     return [response, body, credentials];

@@ -17,9 +17,7 @@ test.describe('SQ-9111: User Session API', { tag: ['@critical'] }, () => {
 
     const [response] = await api.auth.getCurrentUser();
 
-    expect(response.status()).toBeGreaterThanOrEqual(400);
-    expect(response.status()).toBeLessThan(500);
-    expect(response.ok()).toBe(false);
+    expect(response.status()).toBe(401);
   });
 
   test('SQ-9113: should be able to re-authenticate', async ({ api }) => {

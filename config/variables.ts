@@ -167,7 +167,7 @@ export const config = {
     loginEndpoint: '/auth/v1/token?grant_type=password',
     tokenEndpoint: '/auth/v1/token', // Endpoint to intercept for token (used by page.waitForResponse)
     meEndpoint: '/auth/v1/user',
-    tokenLifetimeSeconds: 3600, // 1 hour
+    tokenLifetimeSeconds: 604800, // 7 days (observed expires_in on staging)
     // Storage paths for authenticated sessions
     storageStatePath: '.auth/user.json',
     apiStatePath: '.auth/api-state.json',

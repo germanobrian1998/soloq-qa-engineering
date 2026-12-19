@@ -2,6 +2,7 @@ import type { components, paths } from '@openapi';
 
 export type Invoice = components['schemas']['Invoice'];
 export type InvoiceItem = components['schemas']['InvoiceItem'];
+export type InvoiceWithDetails = components['schemas']['InvoiceWithDetails'];
 
 type CreateInvoicePath = paths['/invoices']['post'];
 export type CreateInvoiceRequest = NonNullable<CreateInvoicePath['requestBody']>['content']['application/json'];
@@ -12,5 +13,12 @@ export type GetInvoiceResponse = GetInvoicePath['responses']['200']['content']['
 
 export interface InvoiceErrorResponse {
   error: string
+  details?: unknown
+}
+
+export type CreatedInvoice = NonNullable<CreateInvoiceResponse['data']> & { items?: InvoiceItem[] };
+export interface CreateInvoiceBody {
+  data?: CreatedInvoice
+  error?: string
   details?: unknown
 }

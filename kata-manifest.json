@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-19T15:53:23.421Z",
+  "generatedAt": "2026-12-19T15:54:43.178Z",
   "components": {
     "api": [
       {
@@ -17,6 +17,40 @@
             "id": "SQ-9002",
             "method": "loginWithInvalidCredentials",
             "line": 93
+          }
+        ]
+      },
+      {
+        "name": "ClientsApi",
+        "file": "ClientsApi.ts",
+        "relativePath": "tests/components/api/ClientsApi.ts",
+        "atcs": [
+          {
+            "id": "SQ-9021",
+            "method": "createClientSuccessfully",
+            "line": 14
+          },
+          {
+            "id": "SQ-9022",
+            "method": "getClientSuccessfully",
+            "line": 27
+          }
+        ]
+      },
+      {
+        "name": "InvoicesApi",
+        "file": "InvoicesApi.ts",
+        "relativePath": "tests/components/api/InvoicesApi.ts",
+        "atcs": [
+          {
+            "id": "SQ-9031",
+            "method": "createInvoiceSuccessfully",
+            "line": 20
+          },
+          {
+            "id": "SQ-9032",
+            "method": "getInvoiceSuccessfully",
+            "line": 34
           }
         ]
       }
@@ -43,9 +77,9 @@
   },
   "steps": [],
   "summary": {
-    "totalComponents": 2,
-    "totalATCs": 4,
-    "apiComponents": 1,
+    "totalComponents": 4,
+    "totalATCs": 8,
+    "apiComponents": 3,
     "uiComponents": 1,
     "stepsModules": 0
   }

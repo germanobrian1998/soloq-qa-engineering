@@ -1,0 +1,41 @@
+import type { APIResponse } from '@playwright/test';
+import type { Client, CreateClientRequest, CreateClientResponse, GetClientResponse } from '@schemas/clients.types';
+import type { TestContextOptions } from '@TestContext';
+
+import { ApiBase } from '@api/ApiBase';
+import { expect } from '@playwright/test';
+import { atc } from '@utils/decorators';
+
+export class ClientsApi extends ApiBase {
+  constructor(options: TestContextOptions) {
+    super(options);
+  }
+
+  @atc('SQ-9021')
+  async createClientSuccessfully(
+    payload: CreateClientRequest,
+  ): Promise<[APIResponse, Client, CreateClientRequest]> {
+    const [response, body] = await this.apiPOST<CreateClientResponse, CreateClientRequest>('/clients', payload);
+
+    expect(response.status()).toBe(201);
+    expect(body.data?.id).toBeDefined();
+    expect(body.data?.email).toBe(payload.email);
+
+    return [response, body.data as Client, payload];
+  }
+
+  @atc('SQ-9022')
+  async getClientSuccessfully(id: string): Promise<[APIResponse, Client]> {
+    const [response, body] = await this.apiGET<GetClientResponse>(`/clients/${id}`);
+
+    expect(response.status()).toBe(200);
+    expect(body.data?.id).toBe(id);
+
+    return [response, body.data as Client];
+  }
+
+  async deleteClient(id: string): Promise<APIResponse> {
+    const [response] = await this.apiDELETE(`/clients/${id}`);
+    return response;
+  }
+}

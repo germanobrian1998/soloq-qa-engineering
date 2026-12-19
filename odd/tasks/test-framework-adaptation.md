@@ -19,7 +19,7 @@ Adapt the KATA boilerplate to upex-soloq: Supabase auth, real env URLs, OpenAPI 
 - [x] T1 Phase 3: `config/variables.ts`, `.env.schema`, `.env.example` (route: delegated writer; 3 non-trivial files)
 - [x] T2 Phase 4: `api:sync`, facades `auth.types.ts`, `clients.types.ts`, `invoices.types.ts`
 - [ ] T3 Phase 5: `AuthApi`, `LoginPage`, `api-login.project.ts`, setups (code landed with T2; runtime verification blocked until the user fills `.env`)
-- [ ] T4 Phase 6: `ClientsApi`, `InvoicesApi`, fixtures, data, smoke (example deletions landed with T2)
+- [ ] T4 Phase 6: `ClientsApi`, `InvoicesApi`, fixtures, data, smoke (example deletions landed with T2; code committed, smoke run pending credentials)
 - [ ] T5 Phase 7: `kata:manifest`, workflows, `allurerc.mjs`, MCP parity
 - [ ] T6 Phase 8: validation gate
 - [ ] T7 Phase 9: genericness scan, `agent-project.md`, docs scrub, plan `COMPLETED`
@@ -34,6 +34,8 @@ Completion gate of `.agents/skills/test-framework-adaptation/references/adaptati
 | --- | --- | --- | --- | --- |
 | T1 | delegated writer + inline fix | `7df7f2d` | `vars:check` 0, `vars:env:check` 0, `vars:schema:check` 0, `types:check` 0; `test:env:check` pending user values | medium, under_budget (70 lines) |
 | T2 (+T3 code, T4 deletions) | delegated writers | `c23a852` | `types:check` 0, `lint:check` 0, `oxlint:check` 0, `kata:manifest:check` 0 | high, granted: approved + acknowledged (lineage `review-1fda5deb3e48f8f2`); boundary now `c23a852` |
+| Review fixes | delegated writer | `6acf30f` | `types:check` 0, `lint:check` 0, `oxlint:check` 0, `kata:manifest:check` 0, `vars:schema:check` 0 | medium, under_budget (51 lines) |
+| T4 code | delegated writer | see git log | `types:check` 0, `lint:check` 0, `oxlint:check` 0, `kata:manifest:check` 0; `playwright --list` shows SQ-9121 in smoke-api | pending assess |
 
 Rationale T1: `SUPABASE_*` are commented in `.env.example` and not `@required` in `.env.schema`, the same pattern as `STAGING_BASE_URL` and the `*_USER_*` pair. A `@required` key broke `vars:schema:check` on every checkout without values (pre-commit and CI), and an uncommented key fails `vars:env:check` because `VAR_MANIFEST` is synced. Auth code must fail by name when they are empty.
 

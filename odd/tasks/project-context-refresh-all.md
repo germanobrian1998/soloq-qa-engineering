@@ -1,0 +1,38 @@
+# project-context-refresh-all
+
+Locator: `odd/tasks/project-context-refresh-all.md` · Engram mirror: `odd/project-context-refresh-all/tasks`
+
+## Objective
+
+Run `/project-context refresh-all`: generate the business data, e2e and API maps (all placeholders, CREATE mode) and write the Master Test Plan into the `QA Master Test Plan` Epic description in Jira.
+
+## Why
+
+Discovery (phases 1-4, PR #4) produced the domain and infra maps. The three business maps are still placeholders, so every QA skill that reads them treats them as missing.
+
+## Scope and constraints
+
+- Branch: `docs/project-context-maps` (from `main` at fcae228).
+- Sources: `../upex-soloq` at `b13c2f64` (branch staging), dbhub (staging DB, read-only), openapi MCP, domain and infra maps.
+- Order is binding: data, e2e, api, test-plan. Each closes its own validation gate before the next.
+- A map mode writes only its own `references/<map>.html`. Test-plan writes Jira only, after the user's approval (outward action).
+- Unverified facts go under `discovery-gaps`, never in the body.
+- TDD: not applicable (documentation artifacts). Checks: `bun run context:map <skill> --list`, `bun run docs:check`, `bun run instructions:check`.
+- Delivery strategy: `ask-on-risk`. Generated HTML maps, forecast well over 400 lines; docs-only, depth `none`.
+
+## Tasks
+
+- [x] T1 data map (`business-data-context/references/business-data-map.html`). Route: delegated (mapping trigger, 4+ files). Done: 18 sections, 11 entities, 8 flows, 1 state machine, 8 triggers, 3 integrations; context:map --list, docs:check, prettier green.
+- [ ] T2 e2e map (`business-e2e-context/references/business-e2e-map.html`). Route: delegated.
+- [ ] T3 api map (`business-api-context/references/business-api-map.html`). Route: delegated.
+- [ ] T4 Master Test Plan in the MTP Epic (Jira). Route: delegated draft, user approval before the Jira write.
+
+## Acceptance criteria
+
+- Each map lists its sections with today's date and no placeholder notice.
+- Each map has a `discovery-gaps` section.
+- Map pointers exist in `.agents/instructions/agent-project.md`.
+
+## Progress
+
+- 2026-12-19: branch created, feature document created. Next: T1.

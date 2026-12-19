@@ -1,4 +1,3 @@
-<!-- placeholder: run project-context mode data to generate this map -->
 <!doctype html>
 <html lang="en">
   <head>
@@ -50,23 +49,165 @@
       .muted {
         color: var(--muted);
       }
+          table {
+        border-collapse: collapse;
+        width: 100%;
+        font-size: 14px;
+        margin: 12px 0;
+      }
+      th,
+      td {
+        border: 1px solid var(--rule);
+        padding: 6px 8px;
+        text-align: left;
+        vertical-align: top;
+      }
+      svg {
+        max-width: 100%;
+        height: auto;
+        margin: 12px 0;
+      }
+      svg text {
+        fill: var(--ink);
+        font: 12px system-ui, sans-serif;
+      }
+      svg rect,
+      svg path {
+        stroke: var(--muted);
+        fill: none;
+      }
     </style>
   </head>
   <body>
     <main>
-      <p class="eyebrow">business-data-context · placeholder</p>
+      <p class="eyebrow">business-data-context</p>
       <h1>Business data map</h1>
       <p class="muted">Entities, relationships, state machines, automatic processes, integrations and the flows that move data.</p>
-      <section id="placeholder" data-sources="" data-updated="">
-        <h2>Not generated yet</h2>
-        <p>
-          This project has no business data map yet. Run <code>project-context</code> mode <code>data</code>: it reads the
-          code, the database and the API contract and replaces this file with the real map, one section per fact unit (entities, flows, state machines, automatic processes, external integrations).
-        </p>
-        <p>
-          Until then, <code>bun run context:map business-data-context</code> reports this placeholder and every skill that needs the map
-          treats it as missing.
-        </p>
+      <section id="overview" data-sources="db:staging, code:../upex-soloq@b13c2f64, map:business-domain-context" data-updated="2026-12-19">
+        <h2>Overview</h2>
+        <p>SoloQ stores the invoicing data of independent freelancers. Each freelancer (an <code>auth.users</code> row) owns an isolated set of business profile, clients, payment methods, invoices, payments and settings. Every table is protected by row level security (4 policies per table, 11 tables), and API routes additionally rely on that scoping ("RLS scopes to user" in the handlers).</p>
+        <p>The core money path: client, then invoice with line items (draft), then email send with PDF (sent), then payment registration (paid). An invoice becomes overdue by a derived rule, and a payment can be reverted. Everything else (profiles, subscription, reminder settings) supports that path.</p>
+        <p>Staging snapshot on 2026-12-19: 175 invoice rows (87 draft, 23 sent, 61 paid, 4 overdue; 10 of them carry <code>deleted_at</code>), 76 sent and 9 failed email logs, 58 subscriptions all free/active, 58 reminder settings all disabled. No pg_cron schema exists.</p>
+        <svg viewBox="0 0 640 150" role="img" aria-label="Core data relationships"><rect x="10" y="55" width="110" height="40"/><text x="25" y="79">auth.users</text><rect x="170" y="10" width="110" height="40"/><text x="195" y="34">clients</text><rect x="170" y="100" width="110" height="40"/><text x="185" y="124">payment_methods</text><rect x="330" y="55" width="110" height="40"/><text x="360" y="79">invoices</text><rect x="500" y="10" width="120" height="40"/><text x="520" y="34">invoice_items</text><rect x="500" y="55" width="120" height="40"/><text x="525" y="79">payments</text><rect x="500" y="100" width="120" height="40"/><text x="515" y="124">invoice_events</text><path d="M120 75H330M280 30H330V55M440 75H500M440 65L500 30M440 85L500 120"/></svg>
+        <p>Figure text equivalent: users own clients, payment methods and invoices; an invoice belongs to one client and has items, payments and events (also email logs).</p>
+      </section>
+      <section id="entities" data-sources="db:staging, code:../upex-soloq@b13c2f64, map:business-domain-context" data-updated="2026-12-19">
+        <h2>Entities</h2>
+        <table>
+          <tr><th>Entity</th><th>Business role</th><th>Why it exists</th></tr>
+          <tr><td><code>profiles</code></td><td>Per-user account state: onboarding step (1 to 5), completed flag, verification and last login timestamps</td><td>Drives the redirect to onboarding after login</td></tr>
+          <tr><td><code>business_profiles</code></td><td>The freelancer as issuer: business name (max 100), tax id and type, address, logo, default terms, invoice prefix</td><td>Header data on invoice PDF and email</td></tr>
+          <tr><td><code>clients</code></td><td>Who the freelancer bills; unique email per user; soft deleted</td><td>Invoice recipient and history</td></tr>
+          <tr><td><code>invoices</code></td><td>Billing document with status, currency, discount, tax, totals, due date; unique number per user; soft delete column</td><td>Central entity; tracks receivables</td></tr>
+          <tr><td><code>invoice_items</code></td><td>Line items (quantity greater than 0, unit price 0 or more)</td><td>Source of the invoice subtotal</td></tr>
+          <tr><td><code>payments</code></td><td>Money received against an invoice (amount greater than 0), soft deleted on reversal</td><td>Records settlement</td></tr>
+          <tr><td><code>payment_methods</code></td><td>How the freelancer asks to be paid (bank_transfer, paypal, mercado_pago, cash, other), default flag, active flag</td><td>Printed on the invoice email and PDF</td></tr>
+          <tr><td><code>invoice_events</code></td><td>Timeline entries (created, updated, sent, reminder_sent, viewed, paid, cancelled)</td><td>Audit history</td></tr>
+          <tr><td><code>email_logs</code></td><td>One row per send attempt: status sent or failed, Resend message id, attachment size</td><td>Delivery evidence</td></tr>
+          <tr><td><code>subscription</code></td><td>Plan free or pro and status active, canceled, past_due, incomplete; Stripe id columns</td><td>Planned billing; only free/active is ever created</td></tr>
+          <tr><td><code>reminder_settings</code></td><td>Per-user reminder preference (frequency 1 to 30 days, max 1 to 10)</td><td>Advertised feature; no sender exists</td></tr>
+        </table>
+        <p>Key relationships: every owned table references <code>auth.users</code> with ON DELETE CASCADE. <code>invoices.client_id</code> uses ON DELETE RESTRICT, so a client with invoices cannot be hard deleted (clients are soft deleted instead). Items, payments, events and email logs cascade with their invoice. Invoice number is unique per user.</p>
+      </section>
+      <section id="entity-invoice" data-sources="db:staging, code:../upex-soloq@b13c2f64, map:business-domain-context" data-updated="2026-12-19">
+        <h2>Invoice money fields</h2>
+        <p>Subtotal is maintained by a DB trigger as the sum of quantity times unit price of items, while discount, tax amount and total are computed by the application (calculateSubtotal, calculateTax, calculateTotal) and stored. Discount type is percentage (max 100, DB check) or fixed; tax rate must be between 0 and 100. When an item rewrite fails, the application zeroes tax and total so they match the trigger-reset subtotal (SQ-142).</p>
+        <p><code>paid_at</code> is set when a payment is registered and cleared on reversal; before SQ-174 historical paid rows lacked it and a migration backfilled them. <code>reminder_count</code> exists but no code increments it.</p>
+      </section>
+      <section id="entity-soft-delete" data-sources="db:staging, code:../upex-soloq@b13c2f64, map:business-domain-context" data-updated="2026-12-19">
+        <h2>Soft deletes</h2>
+        <p>Clients, invoices and payments have <code>deleted_at</code> and all reads filter <code>deleted_at IS NULL</code>. Clients (DELETE route) and payments (revert-payment) are soft deleted. The invoice DELETE route, which only allows drafts, issues a real SQL delete, yet 10 staging invoices have <code>deleted_at</code> set, so another writer (seed, direct DB, other version) exists; see discovery-gaps.</p>
+      </section>
+      <section id="flow-onboarding" data-sources="db:staging, code:../upex-soloq@b13c2f64" data-updated="2026-12-19">
+        <h2>Flow: signup and onboarding</h2>
+        <ol><li>Signup creates an <code>auth.users</code> row (Supabase Auth).</li><li>Trigger <code>on_auth_user_created</code> creates profile, a free/active subscription and disabled reminder settings.</li><li>After <code>/auth/callback</code>, users without <code>onboarding_completed</code> are redirected to <code>/onboarding</code>.</li><li>The onboarding hook writes <code>onboarding_step</code> (1 to 5), the business profile and payment methods, then sets <code>onboarding_completed</code> true.</li></ol>
+        <p>Password reset: POST <code>/api/auth/forgot-password</code> applies IP and per-email rate limits, answers with the same generic message to avoid enumeration, and calls Supabase <code>resetPasswordForEmail</code> with redirect to <code>/reset-password</code>.</p>
+      </section>
+      <section id="flow-client-management" data-sources="db:staging, code:../upex-soloq@b13c2f64, map:business-domain-context" data-updated="2026-12-19">
+        <h2>Flow: client management</h2>
+        <p>Create (POST <code>/api/clients</code>), list, read, update, check-email and DELETE. Rules: DB checks require name of at least 2 characters, email format, phone digits only, address max 500, notes max 1000; email unique per user. DELETE sets <code>deleted_at</code>, preserving history for existing invoices.</p>
+      </section>
+      <section id="flow-create-invoice" data-sources="db:staging, code:../upex-soloq@b13c2f64, map:business-domain-context" data-updated="2026-12-19">
+        <h2>Flow: create and edit a draft invoice</h2>
+        <ol><li>Next number helper (<code>/api/invoices/next-number</code>) and <code>check-number</code> propose and validate the unique number (prefix from business profile).</li><li>POST <code>/api/invoices</code> verifies the client belongs to the user, computes subtotal, discount, tax and total, sanitizes notes, inserts the invoice as <code>draft</code>, then inserts items.</li><li>If item insert fails, the parent invoice is deleted (compensating delete, SQ-142). The trigger recomputes subtotal on every item change.</li><li>PUT <code>/api/invoices/[id]</code> edits drafts only: items are deleted and re-inserted, totals recomputed.</li><li>DELETE <code>/api/invoices/[id]</code> is allowed for drafts only.</li></ol>
+      </section>
+      <section id="flow-send-invoice" data-sources="db:staging, code:../upex-soloq@b13c2f64, map:business-domain-context" data-updated="2026-12-19">
+        <h2>Flow: send invoice by email</h2>
+        <ol><li>POST <code>/api/invoices/[id]/send</code> requires status draft, a client with email and at least one item.</li><li>Loads business profile and active payment methods, renders the PDF server side (failure code PDF_GENERATION_FAILED).</li><li>Sends through Resend (from facturas@mail.upexgalaxy.com) with the PDF attached; oversize PDF returns 413.</li><li>Writes an <code>email_logs</code> row (sent or failed) in both cases.</li><li>On email failure it returns 500 and the invoice stays draft.</li><li>On success sets status sent and <code>sent_at</code>, then inserts a <code>sent</code> event.</li></ol>
+        <p>Partial failure: if the status update fails after the email went out, the route logs a warning and still reports success.</p>
+      </section>
+      <section id="flow-register-payment" data-sources="db:staging, code:../upex-soloq@b13c2f64, map:business-domain-context" data-updated="2026-12-19">
+        <h2>Flow: register payment</h2>
+        <ol><li>POST <code>/api/invoices/[id]/payments</code> accepts invoices in sent or overdue only; paid returns a specific message, others a generic one.</li><li>Inserts a payment (amount greater than 0, method, date, optional reference and notes).</li><li>Updates the invoice to paid with <code>paid_at</code>, guarded by status in (sent, overdue); if no row updates, the payment is deleted (compensation).</li><li>Inserts a <code>paid</code> event with payment id, amount and method in metadata; event failure is only logged.</li></ol>
+        <p>No code compares amount received with invoice total, so partial or excess payments also mark the invoice paid.</p>
+      </section>
+      <section id="flow-revert-payment" data-sources="db:staging, code:../upex-soloq@b13c2f64, map:business-domain-context" data-updated="2026-12-19">
+        <h2>Flow: revert payment</h2>
+        <ol><li>POST <code>/api/invoices/[id]/revert-payment</code> only for paid invoices.</li><li>Soft deletes all payments of the invoice.</li><li>Sets status to overdue when due date is before today, otherwise sent; clears <code>paid_at</code>.</li><li>Inserts an <code>updated</code> event with metadata action payment_reverted (the enum has no reverted value).</li></ol>
+      </section>
+      <section id="flow-dashboard" data-sources="db:staging, code:../upex-soloq@b13c2f64, map:business-domain-context" data-updated="2026-12-19">
+        <h2>Flow: dashboard metrics</h2>
+        <p>GET <code>/api/invoices/dashboard</code> returns pending total (sent plus overdue), overdue total and count, paid this month (status paid and <code>paid_at</code> inside the month; rows with null <code>paid_at</code> are excluded), month over month trend, status counts and 6 months of paid income. Overdue is derived: status overdue, or status sent with due date before today; due date equal to today is not overdue. Money is rounded to two decimals.</p>
+      </section>
+      <section id="flow-qa-practice-session" data-sources="db:staging, code:../upex-soloq@b13c2f64, map:business-domain-context" data-updated="2026-12-19">
+        <h2>Flow: QA practice session</h2>
+        <p>POST <code>/api/qa/session</code> creates a practice session with a preset (default populated) that seeds profile, business profile, clients, invoices, items and payments through the adapter. It is enabled by <code>QA_PRACTICE_ENABLED</code> and non-production environment checks, with per-IP and global rate limits and a default 60 minute TTL (constants in <code>src/platform/qa-access.ts</code>). Seeded data can carry statuses the normal flows rarely write.</p>
+      </section>
+      <section id="state-invoice" data-sources="db:staging, code:../upex-soloq@b13c2f64, map:business-domain-context" data-updated="2026-12-19">
+        <h2>State machine: invoice</h2>
+        <table>
+          <tr><th>From</th><th>To</th><th>Event</th><th>Effects</th></tr>
+          <tr><td>(none)</td><td>draft</td><td>POST /api/invoices</td><td>Items inserted, totals computed</td></tr>
+          <tr><td>draft</td><td>sent</td><td>Send route with email success</td><td>sent_at set, email_logs sent, sent event</td></tr>
+          <tr><td>draft</td><td>draft</td><td>Send with email failure</td><td>email_logs failed, no status change</td></tr>
+          <tr><td>sent</td><td>paid</td><td>Register payment</td><td>Payment row, paid_at set, paid event</td></tr>
+          <tr><td>overdue</td><td>paid</td><td>Register payment</td><td>Same as above</td></tr>
+          <tr><td>paid</td><td>sent</td><td>Revert payment, due date today or later</td><td>Payments soft deleted, paid_at cleared, updated event</td></tr>
+          <tr><td>paid</td><td>overdue</td><td>Revert payment, due date past</td><td>Same as above</td></tr>
+          <tr><td>sent</td><td>overdue (derived)</td><td>Due date passes</td><td>Not stored by any job; computed on read</td></tr>
+          <tr><td>any</td><td>cancelled</td><td>No writer found</td><td>Enum value exists; unreachable in code</td></tr>
+        </table>
+        <p>Rules: only drafts can be edited, deleted or sent; only sent or overdue invoices can be paid; only paid invoices can be reverted.</p>
+        <svg viewBox="0 0 640 110" role="img" aria-label="Invoice states"><rect x="10" y="35" width="80" height="36"/><text x="30" y="58">draft</text><rect x="190" y="35" width="80" height="36"/><text x="215" y="58">sent</text><rect x="370" y="35" width="80" height="36"/><text x="395" y="58">paid</text><rect x="190" y="80" width="80" height="26"/><text x="205" y="98">overdue</text><path d="M90 53H190M270 53H370M370 60Q320 100 270 60"/></svg>
+      </section>
+      <section id="automatic-processes" data-sources="db:staging, code:../upex-soloq@b13c2f64, map:business-domain-context" data-updated="2026-12-19">
+        <h2>Automatic processes</h2>
+        <h3>DB triggers</h3>
+        <table>
+          <tr><th>Trigger</th><th>Fires on</th><th>Effect</th><th>Why it exists</th></tr>
+          <tr><td><code>on_auth_user_created</code></td><td>INSERT on auth.users</td><td>Creates profile, free/active subscription, reminder settings disabled</td><td>Every user starts with consistent defaults</td></tr>
+          <tr><td><code>trg_invoice_items_recompute_subtotal</code></td><td>INSERT, UPDATE, DELETE on invoice_items</td><td>Sets invoices.subtotal to sum of quantity times unit price (0 when none)</td><td>Prevents ghost subtotals (SQ-142)</td></tr>
+          <tr><td><code>update_*_updated_at</code> (6)</td><td>BEFORE UPDATE on profiles, business_profiles, clients, reminder_settings, subscription, invoices</td><td>Sets updated_at to now()</td><td>Change tracking</td></tr>
+        </table>
+        <h3>Cron jobs</h3>
+        <p>None found. The pg_cron extension is not installed (extensions: plpgsql, pg_stat_statements, uuid-ossp, pgcrypto, supabase_vault) and no scheduler code exists in the repo.</p>
+        <h3>Webhooks</h3>
+        <p>None found. No inbound webhook route exists (Resend or Stripe).</p>
+      </section>
+      <section id="integration-resend" data-sources="db:staging, code:../upex-soloq@b13c2f64, map:business-domain-context" data-updated="2026-12-19">
+        <h2>Integration: Resend (email)</h2>
+        <p>Used for invoice delivery with PDF attachment (<code>src/lib/services/email-service.ts</code>, key from <code>RESEND_API_KEY</code>). Data impact: <code>email_logs</code> rows with the Resend message id, plus invoice status sent on success. If the key is missing the service returns code RESEND_NOT_CONFIGURED and the send fails with the invoice left in draft. There is no delivery or bounce feedback: the status is whatever the API call returned.</p>
+      </section>
+      <section id="integration-supabase" data-sources="db:staging, code:../upex-soloq@b13c2f64, map:business-domain-context" data-updated="2026-12-19">
+        <h2>Integration: Supabase (database and auth)</h2>
+        <p>Postgres with RLS on all 11 tables and Supabase Auth for signup, login, callback and password recovery email. Auth emails are sent by Supabase, not Resend. Dependent flows: all.</p>
+      </section>
+      <section id="integration-stripe" data-sources="db:staging, code:../upex-soloq@b13c2f64, map:business-domain-context" data-updated="2026-12-19">
+        <h2>Integration: Stripe (not implemented)</h2>
+        <p>The <code>subscription</code> table has Stripe customer and subscription id columns and a pro plan, but the code has no Stripe dependency (only resend is among billing or email packages) and no route writes a pro plan. All 58 staging subscriptions are free/active.</p>
+      </section>
+      <section id="discovery-gaps" data-sources="db:staging, code:../upex-soloq@b13c2f64, map:business-domain-context" data-updated="2026-12-19">
+        <h2>Discovery gaps</h2>
+        <ul>
+          <li>Invoices with <code>deleted_at</code> (10 on staging): the invoice DELETE route hard deletes, so the writer of those soft deletes was not found.</li>
+          <li>RLS policy expressions were counted per table but not read one by one.</li>
+          <li>Application server-side validation limits of the payments amount versus invoice total: no check found; not exercised against the live API.</li>
+          <li>Invoice event types created, viewed, cancelled and reminder_sent have no writer in the API routes; frontend hooks were not fully traced.</li>
+          <li>Reminders: settings table exists, no sender or cron found (other repos or Supabase functions not verified; supabase/functions folder does not exist in the checkout).</li>
+          <li>Invoice currency values and rounding rules were not enumerated.</li>
+          <li>Diagrams capability not checked via the diagram-design tooling; figures are simple inline SVG.</li>
+          <li>Onboarding writes were read from the hook only; whether business profile and payment methods are required to complete was not verified.</li>
+        </ul>
       </section>
     </main>
   </body>

@@ -75,3 +75,11 @@ Environment variable names the app reads (names only, values live in `.env`): `N
 - [ ] `dbhub` and `openapi` MCP servers failed to connect during discovery; live schema and endpoint checks are pending.
 - [ ] Staging Supabase project identity vs local: the product `AGENTS.md` names one project id; whether local development points at the same project is unverified.
 - [ ] Monitoring and error tracking: none found; confirm none exists.
+
+## API spec source
+
+- Spec endpoint (served, generated from Zod): `https://staging-upexsoloq.vercel.app/api/openapi` (staging), 14 paths and 20 operations on 2026-12-19 (Clients including `check-email`, Invoices, Auth/forgot-password). The spec text names `/api/openapi.json` as canonical and `/api/openapi` as the legacy alias; only `/api/openapi` was fetched.
+- Generator in the product repo (commit b13c2f64): `src/lib/openapi/` (registry and security schemes in `registry.ts`; paths registered in `schemas/clients.ts`, `schemas/invoices.ts` and `schemas/operations.ts` with `@asteasolutions/zod-to-openapi`), built by `src/features/api-contract/index.ts` and served by `src/app/api/openapi/route.ts`, re-exported by `src/app/api/openapi.json/route.ts`.
+- Consumer here: `bun run api:sync` (reads this URL; not run in discovery) writes `api/openapi-types.ts`.
+- Spot-check: the local registry at b13c2f64 and the live staging spec list the same 14 paths and 20 operations, the same security schemes (`cookieAuth` named `sb-auth-token`, `bearerAuth`), servers, tags and version 1.1.0. Every path has a route file under `src/app/api/`. The earlier drift (commit e653b586) is resolved; the deployed SHA was not read. `/api/openapi` and `/api/openapi.json` are routes not listed in the spec. Details in the `infra-context` `discovery-gaps` section.
+- Business angle: `business-api-context` map still to be built with `project-context mode api` after discovery.

@@ -1,4 +1,4 @@
-import type { TestBooking, TestCredentials, TestHotel, TestUser } from '@data/types';
+import type { TestCredentials, TestUser } from '@data/types';
 
 import { faker } from '@faker-js/faker';
 
@@ -41,26 +41,6 @@ export class DataFactory {
 
   static createTestId(prefix = 'test'): string {
     return `${prefix}-${this.uniqueId()}`;
-  }
-
-  static createHotel(overrides?: Partial<TestHotel>): TestHotel {
-    return {
-      name: `Test Hotel ${faker.location.city()}`,
-      organizationId: faker.number.int({ min: 1, max: 100 }),
-      invoiceCap: faker.number.int({ min: 1000, max: 50000 }),
-      ...overrides,
-    };
-  }
-
-  static createBooking(overrides?: Partial<TestBooking>): TestBooking {
-    return {
-      confirmationNumber: `CONF-${faker.string.alphanumeric(8).toUpperCase()}`,
-      hotelId: faker.number.int({ min: 1, max: 1000 }),
-      stayValue: faker.number.float({ min: 100, max: 5000, fractionDigits: 2 }),
-      checkInDate: faker.date.future().toISOString().split('T')[0],
-      emailHash: faker.string.alphanumeric(32),
-      ...overrides,
-    };
   }
 }
 

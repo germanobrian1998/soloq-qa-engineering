@@ -54,7 +54,9 @@
  * `--help`, the empty-token check and the three output files stay the core's.
  */
 
-import type { ApiLoginContext, ExtractedToken } from './lib/api-login-core';
+import type { ApiLoginContext, ApiLoginIo, ExtractedToken } from './lib/api-login-core';
+
+import { config } from '../config/variables';
 
 /**
  * Environments accepted as the positional argument. MUST match the
@@ -80,7 +82,7 @@ export function buildAuthPayload(
  * Override if your API returns tokens in a different shape.
  *
  * Expected response format (default):
- *   { access_token: string, token_type: string, expires_in: number, refresh_token?: string }
+ *   Supabase: { access_token, token_type: 'bearer', expires_in: 3600, refresh_token, user }
  */
 export function extractTokenFromResponse(
   body: Record<string, unknown>,
@@ -88,8 +90,42 @@ export function extractTokenFromResponse(
 ): ExtractedToken {
   return {
     accessToken: String(body.access_token ?? ''),
-    tokenType: String(body.token_type ?? 'Bearer'),
-    expiresIn: Number(body.expires_in ?? 86400),
+    tokenType: String(body.token_type ?? 'bearer'),
+    expiresIn: Number(body.expires_in ?? 3600),
     refreshToken: body.refresh_token ? String(body.refresh_token) : null,
   };
+}
+
+/**
+ * Supabase Auth lives on its own host, but the core only builds
+ * `${config.apiUrl}${loginEndpoint}`, so the exchange runs here instead.
+ */
+export async function authenticate(
+  { email, password }: { email: string, password: string },
+  context: ApiLoginContext,
+  io: ApiLoginIo,
+): Promise<ExtractedToken | null> {
+  const { supabaseUrl, supabaseAnonKey, loginEndpoint } = config.auth;
+  if (!supabaseUrl || !supabaseAnonKey) {
+    io.log('SUPABASE_URL and SUPABASE_ANON_KEY must be set in .env', 'error');
+    return null;
+  }
+
+  const response = await io.fetch(`${supabaseUrl}${loginEndpoint}`, {
+    method: 'POST',
+    headers: {
+      'Accept': '*/*',
+      'Content-Type': 'application/json',
+      'apikey': supabaseAnonKey,
+    },
+    body: JSON.stringify(buildAuthPayload(email, password, context)),
+  });
+
+  if (!response.ok) {
+    io.log(`Authentication failed with status ${response.status}`, 'error');
+    io.log(`Response: ${await response.text()}`, 'error');
+    return null;
+  }
+
+  return extractTokenFromResponse((await response.json()) as Record<string, unknown>, context);
 }

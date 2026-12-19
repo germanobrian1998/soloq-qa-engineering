@@ -16,10 +16,10 @@ Adapt the KATA boilerplate to upex-soloq: Supabase auth, real env URLs, OpenAPI 
 
 ## Tasks
 
-- [ ] T1 Phase 3: `config/variables.ts`, `.env.schema`, `.env.example` (route: delegated writer; 3 non-trivial files)
-- [ ] T2 Phase 4: `api:sync`, facades `auth.types.ts`, `clients.types.ts`, `invoices.types.ts`
-- [ ] T3 Phase 5: `AuthApi`, `LoginPage`, `api-login.project.ts`, setups (blocked until the user fills `.env`)
-- [ ] T4 Phase 6: `ClientsApi`, `InvoicesApi`, fixtures, example deletions, data, smoke
+- [x] T1 Phase 3: `config/variables.ts`, `.env.schema`, `.env.example` (route: delegated writer; 3 non-trivial files)
+- [x] T2 Phase 4: `api:sync`, facades `auth.types.ts`, `clients.types.ts`, `invoices.types.ts`
+- [ ] T3 Phase 5: `AuthApi`, `LoginPage`, `api-login.project.ts`, setups (code landed with T2; runtime verification blocked until the user fills `.env`)
+- [ ] T4 Phase 6: `ClientsApi`, `InvoicesApi`, fixtures, data, smoke (example deletions landed with T2)
 - [ ] T5 Phase 7: `kata:manifest`, workflows, `allurerc.mjs`, MCP parity
 - [ ] T6 Phase 8: validation gate
 - [ ] T7 Phase 9: genericness scan, `agent-project.md`, docs scrub, plan `COMPLETED`
@@ -32,7 +32,14 @@ Completion gate of `.agents/skills/test-framework-adaptation/references/adaptati
 
 | Task | Route | Commit | Checks | Review |
 | --- | --- | --- | --- | --- |
+| T1 | delegated writer + inline fix | `7df7f2d` | `vars:check` 0, `vars:env:check` 0, `vars:schema:check` 0, `types:check` 0; `test:env:check` pending user values | medium, under_budget (70 lines) |
+
+Rationale T1: `SUPABASE_*` are commented in `.env.example` and not `@required` in `.env.schema`, the same pattern as `STAGING_BASE_URL` and the `*_USER_*` pair. A `@required` key broke `vars:schema:check` on every checkout without values (pre-commit and CI), and an uncommented key fails `vars:env:check` because `VAR_MANIFEST` is synced. Auth code must fail by name when they are empty.
+
+| T2 (+T3 code, T4 deletions) | delegated writers | see git log | `types:check` 0, `lint:check` 0, `oxlint:check` 0, `kata:manifest:check` 0 | pending assess |
+
+Rationale T2: the real Supabase user is flat, so the new facades broke `AuthApi`, two reference specs and `example.types.ts`. No split compiled alone, so the facades, the auth wiring and the example removal share one commit. `api-login.project.ts` uses the `authenticate` hook (last resort): the core only builds `apiUrl + loginEndpoint` and Supabase lives on its own host, so the project stops receiving upstream fixes to the request phase. Placeholder ATC ids `SQ-9001`+ until `/test-documentation` creates the real TCs.
 
 ## Next step
 
-T1.
+T4 (entity components) while the user fills credentials; then T3 runtime verification.

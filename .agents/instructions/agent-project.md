@@ -19,6 +19,20 @@ One row per skill this project authored: the `<aspect>-context` skills `project-
 | Skill | Trigger | Purpose |
 |---|---|---|
 
+## Context maps
+
+The system under test is described by generated maps, read through `bun run context:map <skill>` (`--list` for sections, `--section <id>` for one). Regenerate or refresh them with `/project-context`.
+
+| Map | Skill | Covers |
+|---|---|---|
+| Domain | `business-domain-context` | business vocabulary, actors, value proposition |
+| Infra | `infra-context` | architecture, environments, CI/CD, NFRs |
+| Data | `business-data-context` | entities, flows, state machines, triggers, integrations |
+| E2E | `business-e2e-context` | personas, journeys, feature inventory, business rules |
+| API | `business-api-context` | auth model, endpoint groups, error conventions, API journeys |
+
+The Master Test Plan lives in the `QA Master Test Plan` Epic description in Jira (key: `qa.qa_epics.master_test_plan_epic.key` in `.agents/project.yaml`), cached by `bun run jira:sync-issues`.
+
 ## Project Assessment (Phase 1)
 
 Assessment Date: 2026-12-15

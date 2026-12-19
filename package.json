@@ -128,7 +128,8 @@
     "xray": "bun cli/xray/index.ts",
     "xray:payload": "bun tests/utils/xrayResults.ts",
     "vars:schema": "bun scripts/env-schema.ts",
-    "vars:schema:check": "bun scripts/env-schema.ts --check"
+    "vars:schema:check": "bun scripts/env-schema.ts --check",
+    "jira:questions": "bun scripts/jira-questions.ts"
   },
   "dependencies": {
     "@clack/prompts": "^1.8.1",

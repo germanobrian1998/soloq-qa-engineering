@@ -1,11 +1,10 @@
-<!-- placeholder: run project-context mode api to generate this map -->
 <!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Business API map</title>
-    <meta name="description" content="What each endpoint group means to the business: who calls it, what it changes, which auth level it needs." />
+    <meta name="description" content="What the SoloQ API lets the business do: auth tiers, critical journeys, architecture, integrations and gaps." />
     <style>
       :root {
         --paper: #f5f5f5;
@@ -50,23 +49,247 @@
       .muted {
         color: var(--muted);
       }
+          table {
+        border-collapse: collapse;
+        width: 100%;
+        font-size: 14px;
+        margin: 12px 0;
+      }
+      th,
+      td {
+        border: 1px solid var(--rule);
+        padding: 6px 8px;
+        text-align: left;
+        vertical-align: top;
+      }
+      svg {
+        max-width: 100%;
+        height: auto;
+        margin: 12px 0;
+      }
+      svg text {
+        fill: var(--ink);
+        font: 12px system-ui, sans-serif;
+      }
+      svg rect,
+      svg path {
+        stroke: var(--muted);
+        fill: none;
+      }
     </style>
   </head>
   <body>
     <main>
-      <p class="eyebrow">business-api-context · placeholder</p>
+      <p class="eyebrow">business-api-context</p>
       <h1>Business API map</h1>
-      <p class="muted">What each endpoint group means to the business: who calls it, what it changes, which auth level it needs.</p>
-      <section id="placeholder" data-sources="" data-updated="">
-        <h2>Not generated yet</h2>
-        <p>
-          This project has no business API map yet. Run <code>project-context</code> mode <code>api</code>: it reads the
-          code, the database and the API contract and replaces this file with the real map, one section per fact unit (overview, auth model, one journey per business flow through the API, architecture, integrations, cross-references, discovery gaps).
-        </p>
-        <p>
-          Until then, <code>bun run context:map business-api-context</code> reports this placeholder and every skill that needs the map
-          treats it as missing.
-        </p>
+      <p class="muted">What the SoloQ API lets the business do: auth tiers, critical journeys, architecture, integrations and gaps.</p>
+
+      <section id="overview" data-sources="code:../upex-soloq@b13c2f64, openapi:staging, map:business-e2e-context, map:business-data-context" data-updated="2026-12-19">
+        <h2>Overview</h2>
+        <p>The API lets a signed-in freelancer run the whole billing cycle without a back office: keep a client list, draft an invoice with line items, email it as a PDF, record the payment when money arrives and read a dashboard of what is still owed. Every call acts only on the caller's own data.</p>
+        <p>One public call exists for the business: a visitor who forgot a password asks for a recovery link and always gets the same answer, so nobody can probe which emails have accounts. A second, environment-gated call opens a disposable QA practice session. The rest of the product (signup, login, onboarding, settings) is not an API route: it talks to Supabase from the browser or from page code.</p>
+        <p>Money moves in four calls on the happy path: create the invoice, send it, record the payment, and, if the payment was a mistake, revert it.</p>
+      </section>
+
+      <section id="auth-model" data-sources="code:../upex-soloq@b13c2f64, openapi:staging, map:infra-context" data-updated="2026-12-19">
+        <h2>Permission and auth model</h2>
+        <table>
+          <tr><th>Tier</th><th>Who it applies to</th><th>How to acquire</th><th>Where enforced</th></tr>
+          <tr><td>Public</td><td>Anyone</td><td>No credential</td><td><code>POST /api/auth/forgot-password</code>, <code>GET /api/openapi</code>, <code>GET /api/openapi.json</code> (no auth call in the handlers)</td></tr>
+          <tr><td>Authenticated (cookie)</td><td>A freelancer in the browser</td><td>Supabase session cookie set at login</td><td>Each handler calls <code>supabase.auth.getUser()</code> and answers 401 "No autorizado"; client built by <code>createServerFromRequest</code> in <code>src/platform/supabase/server.ts</code></td></tr>
+          <tr><td>Authenticated (Bearer)</td><td>Scripts and API tests</td><td>Supabase access token sent as <code>Authorization: Bearer</code></td><td>Same helper: a Bearer header builds a token client with no session persistence or refresh</td></tr>
+          <tr><td>Owner-scoped</td><td>Every authenticated resource</td><td>Implicit</td><td>Row level security of the database; handlers add explicit <code>user_id</code> filters only in some reads (see discovery-gaps)</td></tr>
+          <tr><td>Practice session</td><td>A visitor in a non-production environment</td><td><code>POST /api/qa/session</code> sets cookies for a disposable user</td><td><code>src/features/qa-session</code>: enabled flag, allowed origin, no real session already active, rate limits</td></tr>
+        </table>
+        <p>No role or admin tier exists: every authenticated user has the same rights over their own rows. Middleware (<code>middleware.ts</code>) refreshes the Supabase cookie on every path including <code>/api</code>, but its redirect rules cover only page prefixes (<code>/dashboard</code>, <code>/invoices</code>, <code>/clients</code>, <code>/settings</code>, <code>/onboarding</code>); API authorization is entirely inside each handler.</p>
+        <figure data-diagram>
+          <svg viewBox="0 0 640 170" role="img" aria-label="Token flow"><rect x="10" y="60" width="90" height="36"/><text x="30" y="83">Client</text><rect x="170" y="60" width="110" height="36"/><text x="185" y="83">Middleware</text><rect x="350" y="60" width="110" height="36"/><text x="372" y="83">Handler</text><rect x="520" y="60" width="110" height="36"/><text x="535" y="83">Supabase Auth</text><path d="M100 78H170M280 78H350M460 78H520"/><text x="105" y="52">cookie or Bearer</text><text x="285" y="52">refresh cookie</text><text x="470" y="52">getUser()</text><text x="350" y="130">no user: 401 No autorizado</text></svg>
+          <figcaption>Text equivalent: the client sends a session cookie or a Bearer token; middleware refreshes the cookie; the handler asks Supabase Auth who the user is and answers 401 when there is none.</figcaption>
+        </figure>
+        <p>Login itself is not an API route: the browser signs in against Supabase (see e2e <code>journey-login</code>).</p>
+      </section>
+
+      <section id="endpoint-groups" data-sources="code:../upex-soloq@b13c2f64, openapi:staging, map:business-e2e-context" data-updated="2026-12-19">
+        <h2>Endpoint groups</h2>
+        <p>20 operations are published in the staging spec; code holds 3 more routes the spec omits. Paths are under <code>/api</code>. Payload shapes live in the spec, not here.</p>
+        <table>
+          <tr><th>Group</th><th>Operations</th><th>What it means to the business</th><th>Called from</th><th>Auth</th></tr>
+          <tr><td>Auth</td><td><code>POST /auth/forgot-password</code></td><td>Starts password recovery; neutral answer for any email</td><td>e2e <code>journey-password-recovery</code></td><td>Public</td></tr>
+          <tr><td>Clients</td><td><code>GET, POST /clients</code>; <code>GET, PUT, DELETE /clients/{id}</code>; <code>POST /clients/check-email</code>; <code>GET /clients/{id}/invoices</code></td><td>The freelancer's customer list, soft delete, email quality hint, per-client invoice history</td><td><code>feature-clients</code></td><td>Authenticated</td></tr>
+          <tr><td>Invoices (CRUD)</td><td><code>GET, POST /invoices</code>; <code>GET, PUT, DELETE /invoices/{id}</code></td><td>Draft, list, view, edit and delete invoices; edit and delete only on drafts</td><td><code>journey-first-invoice</code></td><td>Authenticated</td></tr>
+          <tr><td>Invoice numbering</td><td><code>GET /invoices/next-number</code>; <code>GET /invoices/check-number</code></td><td>Suggested sequential number and uniqueness check</td><td><code>journey-first-invoice</code></td><td>Authenticated</td></tr>
+          <tr><td>Delivery</td><td><code>GET /invoices/{id}/pdf</code>; <code>POST /invoices/{id}/send</code></td><td>PDF download; email with PDF and payment methods, draft to sent</td><td><code>journey-send-invoice</code></td><td>Authenticated</td></tr>
+          <tr><td>Collection</td><td><code>POST /invoices/{id}/payments</code>; <code>POST /invoices/{id}/revert-payment</code></td><td>Record or undo a payment</td><td><code>journey-collect-payment</code></td><td>Authenticated</td></tr>
+          <tr><td>Dashboard</td><td><code>GET /invoices/dashboard</code></td><td>Pending total, overdue count, collected this month, recent invoices</td><td><code>journey-dashboard-review</code></td><td>Authenticated</td></tr>
+          <tr><td>QA practice</td><td><code>POST /qa/session</code> (not in spec)</td><td>Disposable practice account, presets "populated" or "empty"</td><td><code>journey-qa-practice</code></td><td>Public, gated by environment</td></tr>
+          <tr><td>Contract</td><td><code>GET, OPTIONS /openapi</code>; <code>GET, OPTIONS /openapi.json</code> (not in spec)</td><td>Serves the OpenAPI document</td><td>Tooling</td><td>Public</td></tr>
+        </table>
+        <p>Counts: 9 groups; 20 spec operations plus 3 route files outside the spec (<code>/qa/session</code>, <code>/openapi</code>, <code>/openapi.json</code>, which re-exports the second). Public or environment-gated: forgot-password, qa/session and the two contract routes. Authenticated: the other 19 spec operations.</p>
+      </section>
+
+      <section id="error-conventions" data-sources="code:../upex-soloq@b13c2f64, openapi:staging" data-updated="2026-12-19">
+        <h2>Error and validation conventions</h2>
+        <table>
+          <tr><th>Status</th><th>Meaning here</th><th>Seen on</th></tr>
+          <tr><td>400</td><td>Invalid body (<code>Datos inválidos</code> with flattened <code>details</code>), non-draft invoice on edit, delete or send, payment on a non-payable invoice, duplicate invoice number, missing <code>number</code> param, invalid invoice UUID on payments and revert</td><td>invoices, payments, revert, check-number, qa/session (bad preset or JSON)</td></tr>
+          <tr><td>401</td><td><code>No autorizado</code></td><td>every authenticated route</td></tr>
+          <tr><td>403</td><td>Origin not allowed for a practice session</td><td>qa/session</td></tr>
+          <tr><td>404</td><td>Not found, including another user's row and a malformed UUID on read, send and pdf; practice access disabled</td><td>id routes, qa/session</td></tr>
+          <tr><td>409</td><td>Duplicate client email; real session already active</td><td>clients, qa/session</td></tr>
+          <tr><td>413</td><td>Generated PDF over 5 MB (code <code>PDF_TOO_LARGE</code>)</td><td>send, pdf</td></tr>
+          <tr><td>429</td><td>Rate limit reached</td><td>forgot-password (per IP), qa/session</td></tr>
+          <tr><td>500</td><td>Generic Spanish message; PDF and email routes add a machine <code>code</code> (<code>PDF_GENERATION_FAILED</code>, <code>PDF_EMPTY</code>, <code>EMAIL_SEND_FAILED</code>, <code>RESEND_NOT_CONFIGURED</code>)</td><td>all</td></tr>
+          <tr><td>503</td><td>Practice capacity full or provisioning failed, with <code>Retry-After</code> on capacity</td><td>qa/session</td></tr>
+        </table>
+        <p>Error bodies are <code>{ error: string }</code>, with <code>details</code> on validation and <code>code</code> on PDF and email errors. Messages are in Spanish. Success bodies mostly wrap the result as <code>{ data }</code>; delete invoice returns <code>{ success: true }</code> and list clients returns a bare page object.</p>
+      </section>
+
+      <section id="journey-recover-password" data-sources="code:../upex-soloq@b13c2f64, openapi:/auth/forgot-password, map:business-e2e-context, map:business-data-context" data-updated="2026-12-19">
+        <h2>Journey: recover a password</h2>
+        <p>Purpose: a locked-out freelancer gets back in without revealing which emails are registered.</p>
+        <ol>
+          <li>The browser posts the email to <code>/api/auth/forgot-password</code>.</li>
+          <li>The handler checks an in-memory IP limit (20 per minute); over it answers 429.</li>
+          <li>It validates the email (400 "Email inválido.") and checks an in-memory email limit (3 per hour); over it answers the same neutral success silently, so the limit is not observable.</li>
+          <li>Otherwise Supabase sends the reset email with a redirect to <code>{origin}/reset-password</code>, after a random 0 to 200 ms delay.</li>
+          <li>Every non-error path returns 200 <code>{ success: true, message }</code>.</li>
+        </ol>
+        <p><strong>Endpoints:</strong> <code>POST /api/auth/forgot-password</code>. <strong>Entities touched:</strong> none directly (Supabase Auth); see data map <code>overview</code>. <strong>Features:</strong> e2e <code>journey-password-recovery</code>, <code>feature-auth</code>. Rule: BR-006.</p>
+      </section>
+
+      <section id="journey-create-invoice" data-sources="code:../upex-soloq@b13c2f64, openapi:/invoices, map:business-e2e-context, map:business-data-context" data-updated="2026-12-19">
+        <h2>Journey: create a draft invoice</h2>
+        <p>Purpose: turn a client and line items into a numbered draft with correct totals.</p>
+        <ol>
+          <li>Optionally <code>GET /api/invoices/next-number</code> suggests the next number (prefix from the business profile) and <code>GET /api/invoices/check-number</code> tests a custom one.</li>
+          <li><code>POST /api/invoices</code> verifies the user, validates the body (400 "Datos inválidos"), checks the client belongs to the user (404 "Cliente no encontrado").</li>
+          <li>A custom number already used answers 400; an empty one is auto-generated.</li>
+          <li>The server computes subtotal, discount, tax and total itself and strips HTML from notes and terms (SQ-156).</li>
+          <li>It inserts the invoice as draft, then the items; if items fail the invoice is rolled back and the call answers 500.</li>
+          <li>201 <code>{ data }</code>.</li>
+        </ol>
+        <p><strong>Endpoints:</strong> <code>POST /api/invoices</code>, <code>GET /api/invoices/next-number</code>, <code>GET /api/invoices/check-number</code>, <code>GET /api/invoices/{id}</code>, <code>PUT /api/invoices/{id}</code>. <strong>Entities:</strong> data map <code>entity-invoice</code>, <code>flow-create-invoice</code>. <strong>Features:</strong> <code>journey-first-invoice</code>, <code>feature-invoices</code>. Rules: BR-017 to BR-021.</p>
+      </section>
+
+      <section id="journey-send-invoice" data-sources="code:../upex-soloq@b13c2f64, openapi:/invoices/{id}/send, map:business-e2e-context, map:business-data-context, map:infra-context" data-updated="2026-12-19">
+        <h2>Journey: send an invoice</h2>
+        <p>Purpose: deliver the invoice to the client as a PDF and mark it sent only when the email really left.</p>
+        <figure data-diagram>
+          <svg viewBox="0 0 640 120" role="img" aria-label="Send invoice chain"><rect x="10" y="40" width="80" height="36"/><text x="28" y="63">Client</text><rect x="130" y="40" width="90" height="36"/><text x="148" y="63">send route</text><rect x="260" y="40" width="90" height="36"/><text x="280" y="63">PDF render</text><rect x="390" y="40" width="90" height="36"/><text x="415" y="63">Resend</text><rect x="520" y="40" width="110" height="36"/><text x="535" y="63">Supabase DB</text><path d="M90 58H130M220 58H260M350 58H390M480 58H520"/></svg>
+          <figcaption>Text equivalent: client calls the send route; it renders the PDF, calls Resend, then writes the email log, the invoice status and an invoice event in Supabase.</figcaption>
+        </figure>
+        <ol>
+          <li><code>POST /api/invoices/{id}/send</code> (no body) authenticates; a malformed UUID answers 404.</li>
+          <li>Loads the invoice with its client; 404 when missing; 400 when not draft, no client, client without email, or no items.</li>
+          <li>Loads business profile and up to 3 payment methods (default first) for the PDF and email.</li>
+          <li>Renders the PDF: 500 on failure or empty, 413 over 5 MB.</li>
+          <li>Calls Resend with the PDF attached; writes an <code>email_logs</code> row either way (sent or failed).</li>
+          <li>On email failure answers 500 with <code>code</code> and leaves the invoice draft (BR-023).</li>
+          <li>On success sets status sent and <code>sent_at</code>, inserts a <code>sent</code> invoice event and answers 200 <code>{ data }</code>. A failure of the status update or the event is logged only and still answers 200.</li>
+        </ol>
+        <p><strong>Endpoints:</strong> <code>POST /api/invoices/{id}/send</code>, <code>GET /api/invoices/{id}/pdf</code>. <strong>Entities:</strong> data map <code>flow-send-invoice</code>, <code>integration-resend</code>, <code>state-invoice</code>. <strong>Features:</strong> <code>journey-send-invoice</code>. Rules: BR-021 to BR-023.</p>
+      </section>
+
+      <section id="journey-collect-payment" data-sources="code:../upex-soloq@b13c2f64, openapi:/invoices/{id}/payments, map:business-e2e-context, map:business-data-context" data-updated="2026-12-19">
+        <h2>Journey: collect and revert a payment</h2>
+        <p>Purpose: close a receivable, and undo it if recorded by mistake.</p>
+        <ol>
+          <li><code>POST /api/invoices/{id}/payments</code>: 401, 400 on a non-UUID id, 404 when missing.</li>
+          <li>Rejects invoices not sent or overdue with 400 (message from <code>getPaymentRejection</code>).</li>
+          <li>Validates amount greater than 0, payment method type, payment date and notes (400 with details).</li>
+          <li>Inserts the payment, then updates the invoice to paid with a guard on the payable statuses; if no row changed (race) it deletes the payment and answers 400.</li>
+          <li>Inserts a <code>paid</code> event and answers 201 <code>{ data: payment }</code>. A failure of the status update answers 500 after the payment row exists.</li>
+          <li>Revert: <code>POST /api/invoices/{id}/revert-payment</code> accepts only paid invoices (400), soft deletes the payments, sets the invoice back to sent, or overdue when the due date is past, clears <code>paid_at</code>, and logs an event of type <code>updated</code> because the enum has no reverted value.</li>
+        </ol>
+        <p><strong>Endpoints:</strong> <code>POST /api/invoices/{id}/payments</code>, <code>POST /api/invoices/{id}/revert-payment</code>. <strong>Entities:</strong> data map <code>flow-register-payment</code>, <code>flow-revert-payment</code>. <strong>Features:</strong> <code>journey-collect-payment</code>. Rules: BR-024 to BR-027. The amount is not compared to the invoice total, which matches BR-026.</p>
+      </section>
+
+      <section id="journey-dashboard" data-sources="code:../upex-soloq@b13c2f64, openapi:/invoices/dashboard, map:business-e2e-context, map:business-data-context" data-updated="2026-12-19">
+        <h2>Journey: review the dashboard</h2>
+        <p>Purpose: show what is owed and what was collected.</p>
+        <ol>
+          <li><code>GET /api/invoices/dashboard</code> authenticates (401).</li>
+          <li>Reads invoices and paid rows, aggregates pending (sent plus overdue), overdue count, collected this month and recent invoices.</li>
+          <li>500 "Error al cargar el dashboard" on a query failure.</li>
+        </ol>
+        <p><strong>Endpoints:</strong> <code>GET /api/invoices/dashboard</code>, <code>GET /api/invoices</code>. <strong>Entities:</strong> data map <code>flow-dashboard</code>. <strong>Features:</strong> <code>journey-dashboard-review</code>, <code>feature-dashboard</code>. Rules: BR-027 to BR-029.</p>
+      </section>
+
+      <section id="journey-qa-practice-session" data-sources="code:../upex-soloq@b13c2f64, map:business-e2e-context, map:business-data-context, map:infra-context" data-updated="2026-12-19">
+        <h2>Journey: open a QA practice session</h2>
+        <p>Purpose: give a tester a disposable account with sample or empty data.</p>
+        <ol>
+          <li><code>POST /api/qa/session</code> reads an optional JSON body (<code>preset</code>); invalid JSON answers 400.</li>
+          <li>Disabled environment answers 404; disallowed origin 403; bad preset 400 ("populated" or "empty"; default populated).</li>
+          <li>A real active session answers 409.</li>
+          <li>Capacity full answers 503 and the per-IP limit 429, both with <code>Retry-After</code>.</li>
+          <li>Success sets session cookies and returns <code>{ redirectTo }</code> (default <code>/dashboard</code>); failure to provision answers 503. All responses are <code>Cache-Control: private, no-store</code>.</li>
+        </ol>
+        <p><strong>Endpoints:</strong> <code>POST /api/qa/session</code>. <strong>Entities:</strong> data map <code>flow-qa-practice-session</code>. <strong>Features:</strong> <code>journey-qa-practice</code>, <code>persona-qa-practice</code>. Rules: BR-033, BR-034. Defaults in code: 5 per IP and 30 global per 10 minutes.</p>
+      </section>
+
+      <section id="architecture" data-sources="code:../upex-soloq@b13c2f64, map:infra-context, map:business-data-context" data-updated="2026-12-19">
+        <h2>Architecture behind the API</h2>
+        <figure data-diagram>
+          <svg viewBox="0 0 640 130" role="img" aria-label="API architecture"><rect x="10" y="45" width="90" height="36"/><text x="30" y="68">Browser</text><rect x="140" y="45" width="110" height="36"/><text x="152" y="68">Next.js routes</text><rect x="290" y="45" width="110" height="36"/><text x="305" y="68">features, lib</text><rect x="450" y="10" width="170" height="36"/><text x="475" y="33">Supabase (Auth, DB)</text><rect x="450" y="80" width="170" height="36"/><text x="500" y="103">Resend</text><path d="M100 63H140M250 63H290M400 55L450 30M400 70L450 98"/></svg>
+          <figcaption>Text equivalent: the browser calls Next.js route handlers on Vercel; they delegate to feature modules and libraries, which use Supabase for auth and data and Resend for email.</figcaption>
+        </figure>
+        <table>
+          <tr><th>Component</th><th>Role</th><th>Persistence or integrations</th><th>Why it matters for QA</th></tr>
+          <tr><td>Route handlers (<code>src/app/api</code>)</td><td>HTTP shape, auth check, status codes</td><td>Supabase client per request</td><td>Many handlers carry their own logic, so behavior differs per route</td></tr>
+          <tr><td>Feature modules (<code>src/features/clients</code>, <code>qa-session</code>, <code>api-contract</code>)</td><td>Logic behind clients, practice sessions and the spec</td><td>Supabase; in-memory rate limit maps</td><td>Rate limits are per server instance and reset on restart</td></tr>
+          <tr><td>Email service (<code>src/lib/services/email-service.ts</code>)</td><td>Builds and sends the invoice email</td><td>Resend, needs <code>RESEND_API_KEY</code></td><td>Missing key gives <code>RESEND_NOT_CONFIGURED</code></td></tr>
+          <tr><td>PDF renderer (<code>@react-pdf/renderer</code>)</td><td>Builds invoice PDF in process</td><td>None</td><td>5 MB cap, logo size drives failures</td></tr>
+          <tr><td>Supabase database</td><td>Source of truth with row level security</td><td>PostgreSQL</td><td>Ownership is enforced here as much as in code</td></tr>
+        </table>
+        <p>Deployment shape (Vercel, staging <code>staging-upexsoloq.vercel.app</code>) is in <code>infra-context</code> <code>architecture</code>.</p>
+      </section>
+
+      <section id="integrations" data-sources="code:../upex-soloq@b13c2f64, map:business-data-context, map:infra-context" data-updated="2026-12-19">
+        <h2>External integrations</h2>
+        <table>
+          <tr><th>Service</th><th>Trigger</th><th>Direction</th><th>Failure mode (user-visible)</th><th>Journeys affected</th></tr>
+          <tr><td>Resend</td><td><code>POST /invoices/{id}/send</code></td><td>Outbound sync</td><td>500 with code, invoice stays draft, failed log row</td><td>send invoice</td></tr>
+          <tr><td>Supabase Auth</td><td>forgot-password; <code>getUser()</code> on every authenticated route</td><td>Outbound sync</td><td>401 on any auth error; forgot-password 500 on exception</td><td>all</td></tr>
+          <tr><td>Supabase Postgres</td><td>every data route</td><td>Outbound sync</td><td>Generic 500 messages</td><td>all</td></tr>
+          <tr><td>DNS MX lookup</td><td><code>POST /clients/check-email</code></td><td>Outbound sync</td><td>Per spec, DNS failures never produce a warning</td><td>client creation</td></tr>
+        </table>
+        <p>No inbound webhook route exists in <code>src/app/api</code>. The data map lists a Stripe integration; code has no Stripe call under the API (see discovery-gaps).</p>
+      </section>
+
+      <section id="cross-references" data-sources="map:business-data-context, map:business-e2e-context, openapi:staging" data-updated="2026-12-19">
+        <h2>Cross-references</h2>
+        <ul>
+          <li>Entities: <code>business-data-context</code> sections <code>entities</code>, <code>entity-invoice</code>, <code>entity-soft-delete</code>, <code>state-invoice</code>, <code>flow-*</code>, <code>integration-resend</code>, <code>integration-supabase</code>.</li>
+          <li>Features and journeys: <code>business-e2e-context</code> sections <code>feature-auth</code>, <code>feature-clients</code>, <code>feature-invoices</code>, <code>feature-dashboard</code>, <code>journey-*</code>, <code>api-pointer</code>.</li>
+          <li>Business rules: BR-001 to BR-034 in the e2e map; this map cites BR-006, BR-017 to BR-029, BR-033, BR-034.</li>
+          <li>OpenAPI: served at <code>/api/openapi</code> and read through the <code>openapi</code> MCP; the repo holds only a stub <code>api/openapi-types.ts</code>.</li>
+          <li><code>bun run api:sync</code> output: <code>api/schemas/</code> (currently stub types, see gaps).</li>
+        </ul>
+      </section>
+
+      <section id="discovery-gaps" data-sources="code:../upex-soloq@b13c2f64, openapi:staging, map:business-e2e-context, map:business-data-context" data-updated="2026-12-19">
+        <h2>Discovery gaps</h2>
+        <ul>
+          <li>Spec drift: <code>/qa/session</code>, <code>/openapi</code> and <code>/openapi.json</code> exist in code and are not in the spec.</li>
+          <li>Spec drift: <code>POST /invoices/{id}/send</code> documents a body (<code>SendInvoiceRequest</code>) and a 200 of <code>{ success, message }</code>; the route reads no body and returns <code>{ data: { id, invoice_number, status, sent_at, email_message_id } }</code>. It also omits the 400, 413 and 500 cases.</li>
+          <li>Spec drift: <code>POST /invoices/{id}/payments</code> documents 201 as <code>{ data, message }</code> (no message in code) and omits 500; forgot-password omits 429 and 500.</li>
+          
+          <li>Ownership relies on row level security: GET, PUT, DELETE of <code>/clients/{id}</code> and PUT, DELETE of <code>/invoices/{id}</code> filter by id only, with no explicit <code>user_id</code>; whether RLS fully protects them was not tested against another user's id.</li>
+          <li>Middleware matcher does not exclude <code>/api</code> although its comment says it does; effect is only a cookie refresh on API calls.</li>
+          <li>Rate limits are in-memory per instance (forgot-password, qa/session); behavior on multiple Vercel instances was not measured.</li>
+          <li>The e2e map (BR-027) calls overdue derived, but payments and revert accept and write a stored <code>overdue</code> status; how and when a stored overdue is set was not traced here.</li>
+          <li>Payment date rule (BR-024) lives in <code>paymentDateSchema</code>; its exact limits were taken from the e2e map, not re-read.</li>
+          <li>The data map lists a Stripe integration; no Stripe call was found in <code>src/app/api</code> or the email service (only generated Supabase types mention it).</li>
+          <li>Whether a Bearer token and a cookie conflict when both are sent was not tested; the Bearer path wins in <code>createServerFromRequest</code>.</li>
+          <li>Which client modules call which endpoint was taken from the e2e map, not traced through <code>fetch</code> calls in the frontend.</li>
+          <li>Resend delivery webhooks, retries and timeouts were not found in the API code; failure behavior beyond the logged error is unverified.</li>
+          <li>Only GET and schema reads were done against the live spec; no live API call was made, so status codes come from code reading.</li>
+          <li><code>GET /invoices</code> and <code>GET /clients</code> query parameters (status, search, sortBy, page, limit up to 50) were read from code only; spec parameters were not compared.</li>
+          <li>Journeys capped at 5 (recover password, create invoice, send, collect, dashboard) plus the practice session; signup and login are Supabase browser calls with no API route.</li>
+          <li>Diagrams: the diagram-design skill was not used; figures are simple inline SVG with a text equivalent.</li>
+          <li>Repo <code>api/openapi-types.ts</code> and <code>api/schemas/</code> are stubs; <code>bun run api:sync</code> has not populated them.</li>
+        </ul>
       </section>
     </main>
   </body>

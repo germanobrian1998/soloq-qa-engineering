@@ -24,7 +24,7 @@ Discovery (phases 1-4, PR #4) produced the domain and infra maps. The three busi
 
 - [x] T1 data map (`business-data-context/references/business-data-map.html`). Route: delegated (mapping trigger, 4+ files). Done: 18 sections, 11 entities, 8 flows, 1 state machine, 8 triggers, 3 integrations; context:map --list, docs:check, prettier green.
 - [x] T2 e2e map (`business-e2e-context/references/business-e2e-map.html`). Route: delegated. Done: 32 sections, 3 personas, 8 journeys, 4 cross-feature flows, 27 features, 34 business rules; context:map --list, docs:check, prettier green.
-- [ ] T3 api map (`business-api-context/references/business-api-map.html`). Route: delegated.
+- [x] T3 api map (`business-api-context/references/business-api-map.html`). Route: delegated. Done: 14 sections, 9 endpoint groups, 23 operations (4 public), 4 integrations; context:map --list, docs:check, prettier green.
 - [ ] T4 Master Test Plan in the MTP Epic (Jira). Route: delegated draft, user approval before the Jira write.
 
 ## Acceptance criteria

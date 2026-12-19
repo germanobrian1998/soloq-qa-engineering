@@ -56,6 +56,8 @@ const {
   LOCAL_USER_PASSWORD, // Used when TEST_ENV=local
   STAGING_USER_EMAIL, // Used when TEST_ENV=staging
   STAGING_USER_PASSWORD, // Used when TEST_ENV=staging
+  SUPABASE_URL,
+  SUPABASE_ANON_KEY,
 } = process.env;
 
 const userCredentialsMap: Record<Environment, { email: string, password: string }> = {
@@ -105,8 +107,8 @@ const envDataMap: Record<
     user: userCredentialsMap.local,
   },
   staging: {
-    base: STAGING_BASE_URL || 'https://dojo.upexgalaxy.com',
-    api: STAGING_API_URL || 'https://dojo.upexgalaxy.com/api',
+    base: STAGING_BASE_URL || 'https://staging-upexsoloq.vercel.app',
+    api: STAGING_API_URL || 'https://staging-upexsoloq.vercel.app/api',
     user: userCredentialsMap.staging,
   },
 };
@@ -158,12 +160,14 @@ export const config = {
   baseUrl: envData.base,
   apiUrl: envData.api,
 
-  // Authentication config (UPEX Dojo endpoints - relative to apiUrl)
+  // Authentication config (Supabase Auth, called directly by the browser)
   auth: {
-    loginEndpoint: '/auth/login',
-    tokenEndpoint: '/auth/login', // Endpoint to intercept for token (used by page.waitForResponse)
-    meEndpoint: '/auth/me',
-    tokenLifetimeSeconds: 86400, // 24 hours (1 day)
+    supabaseUrl: SUPABASE_URL ?? '',
+    supabaseAnonKey: SUPABASE_ANON_KEY ?? '',
+    loginEndpoint: '/auth/v1/token?grant_type=password',
+    tokenEndpoint: '/auth/v1/token', // Endpoint to intercept for token (used by page.waitForResponse)
+    meEndpoint: '/auth/v1/user',
+    tokenLifetimeSeconds: 3600, // 1 hour
     // Storage paths for authenticated sessions
     storageStatePath: '.auth/user.json',
     apiStatePath: '.auth/api-state.json',

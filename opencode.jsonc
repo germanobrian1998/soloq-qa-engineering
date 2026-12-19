@@ -46,36 +46,6 @@
       "command": ["bun", "x", "-y", "@upstash/context7-mcp@4.0.3"],
       "enabled": true
     },
-    // The Slack bot MCP (Aurora). Its token and the reaction-channel allowlist
-    // live in .env only; the channel ids are workspace identity and are never
-    // committed. An empty SLACK_MCP_REACTION_TOOL leaves reactions off.
-    "slack-aurora": {
-      "type": "local",
-      "command": [
-        "bun",
-        "x",
-        "-p",
-        "varlock@1.20.0",
-        "varlock",
-        "run",
-        "--no-redact-stdout",
-        "--inject",
-        "vars",
-        "--filter",
-        "SLACK_MCP_XOXP_TOKEN,SLACK_MCP_REACTION_TOOL",
-        "--",
-        "bun",
-        "x",
-        "-y",
-        "slack-mcp-server@latest",
-        "--transport",
-        "stdio"
-      ],
-      "enabled": true,
-      "environment": {
-        "SLACK_MCP_ADD_MESSAGE_TOOL": "true"
-      }
-    },
     // dbhub.toml reads these six through ${VAR} interpolation, but only from the
     // environment the server is LAUNCHED with: the loader's filter puts them
     // there. An EMPTY value leaves the variable empty and dbhub then fails on

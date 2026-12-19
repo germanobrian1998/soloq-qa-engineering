@@ -261,3 +261,6 @@ dbhub.local.toml
 !skills-lock.json
 !**/skills-lock.json
 
+# ===== Synced from boilerplate v8.5 =====
+# ----- 2026-12-19 (sync) -----
+.github/copilot/settings.local.json

@@ -91,7 +91,7 @@ export function extractTokenFromResponse(
   return {
     accessToken: String(body.access_token ?? ''),
     tokenType: String(body.token_type ?? 'bearer'),
-    expiresIn: Number(body.expires_in ?? 3600),
+    expiresIn: Number(body.expires_in ?? config.auth.tokenLifetimeSeconds),
     refreshToken: body.refresh_token ? String(body.refresh_token) : null,
   };
 }
@@ -127,5 +127,12 @@ export async function authenticate(
     return null;
   }
 
-  return extractTokenFromResponse((await response.json()) as Record<string, unknown>, context);
+  const raw = await response.text();
+  try {
+    return extractTokenFromResponse(JSON.parse(raw) as Record<string, unknown>, context);
+  }
+  catch {
+    io.log(`Authentication returned an unparseable ${response.status} body: ${raw.slice(0, 200)}`, 'error');
+    return null;
+  }
 }

@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-19T15:42:46.120Z",
+  "generatedAt": "2026-12-19T15:53:23.421Z",
   "components": {
     "api": [
       {
@@ -11,12 +11,12 @@
           {
             "id": "SQ-9001",
             "method": "authenticateSuccessfully",
-            "line": 57
+            "line": 72
           },
           {
             "id": "SQ-9002",
             "method": "loginWithInvalidCredentials",
-            "line": 78
+            "line": 93
           }
         ]
       }

@@ -22,18 +22,32 @@ export class AuthApi extends ApiBase {
     return { 'Accept': '*/*', 'Content-Type': 'application/json', 'apikey': supabaseAnonKey };
   }
 
+  private redactTokens<TBody>(body: TBody): TBody {
+    if (typeof body !== 'object' || body === null) {
+      return body;
+    }
+    const redacted = { ...body } as Record<string, unknown>;
+    for (const key of ['access_token', 'refresh_token']) {
+      if (key in redacted) {
+        redacted[key] = '***';
+      }
+    }
+    return redacted as TBody;
+  }
+
   private async supabasePostLogin<TBody>(credentials: LoginPayload): Promise<[APIResponse, TBody]> {
     const headers = this.supabaseHeaders();
-    const response = await this.request.post(`${this.config.auth.supabaseUrl}${this.config.auth.loginEndpoint}`, {
+    const url = `${this.config.auth.supabaseUrl}${this.config.auth.loginEndpoint}`;
+    const response = await this.request.post(url, {
       headers,
       data: credentials,
       timeout: this.config.browser.defaultTimeout,
     });
     const body = await this.getResponseJsonObject<TBody>(response);
     await attachRequestResponseToAllure({
-      url: this.config.auth.loginEndpoint,
+      url,
       method: 'POST',
-      responseBody: body,
+      responseBody: this.redactTokens(body),
       requestBody: { email: credentials.email, password: '***' },
     });
     return [response, body];
@@ -45,12 +59,13 @@ export class AuthApi extends ApiBase {
     if (this.authToken) {
       headers.Authorization = `Bearer ${this.authToken}`;
     }
-    const response = await this.request.get(`${this.config.auth.supabaseUrl}${this.config.auth.meEndpoint}`, {
+    const url = `${this.config.auth.supabaseUrl}${this.config.auth.meEndpoint}`;
+    const response = await this.request.get(url, {
       headers,
       timeout: this.config.browser.defaultTimeout,
     });
     const body = await this.getResponseJsonObject<UserInfoResponse>(response);
-    await attachRequestResponseToAllure({ url: this.config.auth.meEndpoint, method: 'GET', responseBody: body });
+    await attachRequestResponseToAllure({ url, method: 'GET', responseBody: body });
     return [response, body];
   }
 
@@ -62,7 +77,7 @@ export class AuthApi extends ApiBase {
 
     expect(response.status()).toBe(200);
     expect(body.access_token).toBeDefined();
-    expect(body.token_type.toLowerCase()).toBe('bearer');
+    expect(body.token_type).toMatch(/^bearer$/i);
     expect(body.expires_in).toBeGreaterThan(0);
 
     this.setAuthToken(body.access_token);

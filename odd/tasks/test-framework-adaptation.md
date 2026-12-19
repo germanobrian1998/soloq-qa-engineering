@@ -33,10 +33,11 @@ Completion gate of `.agents/skills/test-framework-adaptation/references/adaptati
 | Task | Route | Commit | Checks | Review |
 | --- | --- | --- | --- | --- |
 | T1 | delegated writer + inline fix | `7df7f2d` | `vars:check` 0, `vars:env:check` 0, `vars:schema:check` 0, `types:check` 0; `test:env:check` pending user values | medium, under_budget (70 lines) |
+| T2 (+T3 code, T4 deletions) | delegated writers | `c23a852` | `types:check` 0, `lint:check` 0, `oxlint:check` 0, `kata:manifest:check` 0 | high, granted: approved + acknowledged (lineage `review-1fda5deb3e48f8f2`); boundary now `c23a852` |
 
 Rationale T1: `SUPABASE_*` are commented in `.env.example` and not `@required` in `.env.schema`, the same pattern as `STAGING_BASE_URL` and the `*_USER_*` pair. A `@required` key broke `vars:schema:check` on every checkout without values (pre-commit and CI), and an uncommented key fails `vars:env:check` because `VAR_MANIFEST` is synced. Auth code must fail by name when they are empty.
 
-| T2 (+T3 code, T4 deletions) | delegated writers | see git log | `types:check` 0, `lint:check` 0, `oxlint:check` 0, `kata:manifest:check` 0 | pending assess |
+Review follow-ups (advisory, from the T2 review): fixed now: Allure attachment leaks `access_token`/`refresh_token` (R1), relative URL in attachments (R2), duplicated TTL (R2), schema consumer docs (R2), `token_type` TypeError (R3), unguarded JSON parse (R3). Deferred to T3 runtime verification: pin the invalid-login status and `error_code` (R3/R4, 429 must not pass), pin the no-token status (R3), confirm `dashboard-page` exists (R3).
 
 Rationale T2: the real Supabase user is flat, so the new facades broke `AuthApi`, two reference specs and `example.types.ts`. No split compiled alone, so the facades, the auth wiring and the example removal share one commit. `api-login.project.ts` uses the `authenticate` hook (last resort): the core only builds `apiUrl + loginEndpoint` and Supabase lives on its own host, so the project stops receiving upstream fixes to the request phase. Placeholder ATC ids `SQ-9001`+ until `/test-documentation` creates the real TCs.
 

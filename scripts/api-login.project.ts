@@ -56,7 +56,7 @@
 
 import type { ApiLoginContext, ApiLoginIo, ExtractedToken } from './lib/api-login-core';
 
-import { config } from '../config/variables';
+const loadConfig = async () => (await import('../config/variables')).config;
 
 /**
  * Environments accepted as the positional argument. MUST match the
@@ -87,11 +87,12 @@ export function buildAuthPayload(
 export function extractTokenFromResponse(
   body: Record<string, unknown>,
   _context: ApiLoginContext,
+  defaultExpiresIn = 3600,
 ): ExtractedToken {
   return {
     accessToken: String(body.access_token ?? ''),
     tokenType: String(body.token_type ?? 'bearer'),
-    expiresIn: Number(body.expires_in ?? config.auth.tokenLifetimeSeconds),
+    expiresIn: Number(body.expires_in ?? defaultExpiresIn),
     refreshToken: body.refresh_token ? String(body.refresh_token) : null,
   };
 }
@@ -105,7 +106,7 @@ export async function authenticate(
   context: ApiLoginContext,
   io: ApiLoginIo,
 ): Promise<ExtractedToken | null> {
-  const { supabaseUrl, supabaseAnonKey, loginEndpoint } = config.auth;
+  const { supabaseUrl, supabaseAnonKey, loginEndpoint, tokenLifetimeSeconds } = (await loadConfig()).auth;
   if (!supabaseUrl || !supabaseAnonKey) {
     io.log('SUPABASE_URL and SUPABASE_ANON_KEY must be set in .env', 'error');
     return null;
@@ -138,5 +139,5 @@ export async function authenticate(
     );
     return null;
   }
-  return extractTokenFromResponse(parsed, context);
+  return extractTokenFromResponse(parsed, context, tokenLifetimeSeconds);
 }

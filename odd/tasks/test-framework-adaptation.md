@@ -38,6 +38,11 @@ Completion gate of `.agents/skills/test-framework-adaptation/references/adaptati
 | T4 code | delegated writer | `0e16321` | `types:check` 0, `lint:check` 0, `oxlint:check` 0, `kata:manifest:check` 0; `playwright --list` shows SQ-9121 in smoke-api | medium, under_budget (264 lines) |
 | T5 | inline (mechanical: env lines in 4 workflows, one string in `allurerc.mjs`) | `b0a308e` | `format:check` 0, `edd:workflows:check` 0, `agents:compat:check` 0, `harness:env:check` 0, `kata:manifest:check` 0 | high, granted: approved + acknowledged (lineage `review-110bfb4a58e75cda`, range `6acf30f..b0a308e`); boundary now `b0a308e` |
 | T7 part: `agent-project.md` | inline | `f7fff52` | `instructions:check` 0 | medium, under_budget |
+| Second review fixes | delegated writer | `64283fb` | `types:check` 0, `lint:check` 0, `oxlint:check` 0, `kata:manifest:check` 0, `playwright --list` 0 | medium, under_budget |
+| Steps folder kept | inline | `94c652c` | `docs:check` 0 (README names `tests/components/steps/`), `repo:check` 0 | under_budget |
+| T6 part: unit suite | inline | see git log | `bun test --parallel` 93/93 (was 10 failing on the branch, 0 on main) | pending assess |
+
+Rationale unit fix: two synced tests assumed shipped project files. `scripts/api-login.test.ts` imported the project adapter, which now imported `config/variables` before the test set its credentials, and drove the core POST path that `authenticate` replaces; `tests/utils/stepReport.test.ts` expected the shipped `PROJ-112` id. The adapter now loads config lazily, the test runs the core path with `authenticate: undefined`, the id expectation is `SQ-9012`, and both test files are in `updater.protected_paths` so `bun sync` does not revert them (drift rows will show upstream changes).
 
 Review follow-ups (second review, advisory): fixing now: smoke cleanup leaks records when a post-create assertion fails and teardown ignores DELETE results (R3/R4), `authenticate` hook catch wraps token extraction and logs up to 200 chars of a token body (R1/R2/R3), vacuous item-count and `client.id` TypeError in `InvoicesApi` (R3), duplicated status assert in the smoke (R2), unexplained hand-written invoice types and `taxRate` constant (R2). Not taken: smoke round-trip of every field (R3, the smoke stays a thin `@critical` check; field-level checks belong to the invoice suite).
 

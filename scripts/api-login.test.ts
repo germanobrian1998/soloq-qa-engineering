@@ -36,6 +36,9 @@ import { afterEach, describe, expect, test } from 'bun:test';
 import * as projectAdapter from './api-login.project';
 import { parseApiLoginArgs, renderHelp, renderTokenUsage, resolveRoleCredentials, runApiLogin, upsertTokenEnvLine, upsertTokenMeta } from './lib/api-login-core';
 
+// The project adapter exports `authenticate` (Supabase lives on its own host); these tests drive the core path.
+const coreAdapter: ApiLoginAdapter = { ...projectAdapter, authenticate: undefined };
+
 // Credentials must exist BEFORE config/variables.ts is evaluated (it reads
 // process.env at module-evaluation time), and which environment is active
 // depends on the developer's own TEST_ENV — so both sets get a fallback and
@@ -161,7 +164,7 @@ describe('token storage helpers', () => {
 
 describe('runApiLogin', () => {
   async function run(argv: string[], root: string, calls: FetchCall[], overrides: Partial<ApiLoginAdapter> = {}, status = 200, payload?: Record<string, unknown>) {
-    return runApiLogin({ ...projectAdapter, ...overrides }, {
+    return runApiLogin({ ...coreAdapter, ...overrides }, {
       argv,
       authDir: root,
       apiStatePath: join(root, 'api-state.json'),
@@ -234,7 +237,7 @@ describe('runApiLogin', () => {
     const root = scratch();
     const calls: FetchCall[] = [];
     const lines: string[] = [];
-    const code = await runApiLogin(projectAdapter, {
+    const code = await runApiLogin(coreAdapter, {
       argv: ['--role', 'auditor'],
       authDir: root,
       apiStatePath: join(root, 'api-state.json'),
@@ -296,7 +299,7 @@ describe('runApiLogin', () => {
     const root = scratch();
     const calls: FetchCall[] = [];
     const lines: string[] = [];
-    const code = await runApiLogin(projectAdapter, { argv: ['--help'], authDir: root, fetchImpl: stubFetch(calls), log: l => lines.push(l) });
+    const code = await runApiLogin(coreAdapter, { argv: ['--help'], authDir: root, fetchImpl: stubFetch(calls), log: l => lines.push(l) });
     expect(code).toBe(0);
     expect(calls).toHaveLength(0);
     const help = lines.join('\n');
@@ -326,7 +329,7 @@ describe('the authenticate escape hatch', () => {
   }
 
   async function runWith(argv: string[], root: string, calls: FetchCall[], adapter: Partial<ApiLoginAdapter>) {
-    return runApiLogin({ ...projectAdapter, ...adapter }, {
+    return runApiLogin({ ...coreAdapter, ...adapter }, {
       argv,
       authDir: root,
       apiStatePath: join(root, 'api-state.json'),

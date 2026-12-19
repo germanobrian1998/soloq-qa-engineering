@@ -258,7 +258,7 @@ describe('what the decorators and knownDefect() write into the Allure results', 
       expect(everything).not.toContain(secret);
     }
     const titles = names(byName('secret fill').steps);
-    expect(titles).toContain('ATC [PROJ-112]: loginWithInvalidCredentials({ email: "i@j.test", password: "***" })');
+    expect(titles).toContain('ATC [SQ-9012]: loginWithInvalidCredentials({ email: "i@j.test", password: "***" })');
     expect(titles).toContain('Fill "i@j.test"');
     expect(titles).toContain('Evaluate');
   });

@@ -385,7 +385,7 @@ orchestration:
 # ignored. Empty by default. Read directly by the updater (not a {{VAR}} source): the
 # nested list is skipped by vars:check like git_strategy and qa.qa_epics.
 updater:
-  protected_paths: [] # e.g. [scripts/lint-vars.ts, .agents/skills/acli/SKILL.md]
+  protected_paths: [scripts/api-login.test.ts, tests/utils/stepReport.test.ts] # e.g. [scripts/lint-vars.ts, .agents/skills/acli/SKILL.md]
   # Upstream deny rules this project does NOT want appended to `.claude/settings.json`.
   # `bun sync` appends every upstream `permissions.deny` entry the project lacks (after a
   # backup; nothing removed or reordered); an entry listed here, by its exact text, is left

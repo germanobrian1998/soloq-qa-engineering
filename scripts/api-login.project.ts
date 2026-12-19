@@ -82,12 +82,15 @@ export function buildAuthPayload(
  * Override if your API returns tokens in a different shape.
  *
  * Expected response format (default):
- *   Supabase: { access_token, token_type: 'bearer', expires_in: 3600, refresh_token, user }
+ *   Supabase: { access_token, token_type: 'bearer', expires_in: 604800, refresh_token, user }
  */
+// Mirrors config.auth.tokenLifetimeSeconds: importing config here would evaluate it before the api-login tests set credentials.
+const SUPABASE_TOKEN_LIFETIME_SECONDS = 604800;
+
 export function extractTokenFromResponse(
   body: Record<string, unknown>,
   _context: ApiLoginContext,
-  defaultExpiresIn = 3600,
+  defaultExpiresIn = SUPABASE_TOKEN_LIFETIME_SECONDS,
 ): ExtractedToken {
   return {
     accessToken: String(body.access_token ?? ''),
@@ -128,16 +131,19 @@ export async function authenticate(
     return null;
   }
 
-  let parsed: Record<string, unknown>;
+  let parsed: unknown;
   try {
-    parsed = JSON.parse(await response.text()) as Record<string, unknown>;
+    parsed = JSON.parse(await response.text());
   }
   catch {
+    parsed = undefined;
+  }
+  if (typeof parsed !== 'object' || parsed === null) {
     io.log(
       `Authentication returned an unparseable body (status ${response.status}, content-type ${response.headers.get('content-type') ?? 'unknown'})`,
       'error',
     );
     return null;
   }
-  return extractTokenFromResponse(parsed, context, tokenLifetimeSeconds);
+  return extractTokenFromResponse(parsed as Record<string, unknown>, context, tokenLifetimeSeconds);
 }

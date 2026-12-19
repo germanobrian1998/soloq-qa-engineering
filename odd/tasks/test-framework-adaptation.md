@@ -40,7 +40,7 @@ Completion gate of `.agents/skills/test-framework-adaptation/references/adaptati
 | T7 part: `agent-project.md` | inline | `f7fff52` | `instructions:check` 0 | medium, under_budget |
 | Second review fixes | delegated writer | `64283fb` | `types:check` 0, `lint:check` 0, `oxlint:check` 0, `kata:manifest:check` 0, `playwright --list` 0 | medium, under_budget |
 | Steps folder kept | inline | `94c652c` | `docs:check` 0 (README names `tests/components/steps/`), `repo:check` 0 | under_budget |
-| T6 part: unit suite | inline | see git log | `bun test --parallel` 93/93 (was 10 failing on the branch, 0 on main) | pending assess |
+| T6 part: unit suite | inline | `7c5d473` | `bun test --parallel` 93/93 (was 10 failing on the branch, 0 on main), `lint:check` 0, `types:check` 0 | medium, under_budget (166 lines since `b0a308e`) |
 
 Rationale unit fix: two synced tests assumed shipped project files. `scripts/api-login.test.ts` imported the project adapter, which now imported `config/variables` before the test set its credentials, and drove the core POST path that `authenticate` replaces; `tests/utils/stepReport.test.ts` expected the shipped `PROJ-112` id. The adapter now loads config lazily, the test runs the core path with `authenticate: undefined`, the id expectation is `SQ-9012`, and both test files are in `updater.protected_paths` so `bun sync` does not revert them (drift rows will show upstream changes).
 
@@ -48,10 +48,10 @@ Review follow-ups (second review, advisory): fixing now: smoke cleanup leaks rec
 
 Rationale T1: `SUPABASE_*` are commented in `.env.example` and not `@required` in `.env.schema`, the same pattern as `STAGING_BASE_URL` and the `*_USER_*` pair. A `@required` key broke `vars:schema:check` on every checkout without values (pre-commit and CI), and an uncommented key fails `vars:env:check` because `VAR_MANIFEST` is synced. Auth code must fail by name when they are empty.
 
-Review follow-ups (advisory, from the T2 review): fixed now: Allure attachment leaks `access_token`/`refresh_token` (R1), relative URL in attachments (R2), duplicated TTL (R2), schema consumer docs (R2), `token_type` TypeError (R3), unguarded JSON parse (R3). Deferred to T3 runtime verification: pin the invalid-login status and `error_code` (R3/R4, 429 must not pass), pin the no-token status (R3), confirm `dashboard-page` exists (R3).
+Review follow-ups (advisory, from the T2 review): fixed now: Allure attachment leaks `access_token`/`refresh_token` (R1), relative URL in attachments (R2), duplicated TTL (R2), schema consumer docs (R2), `token_type` TypeError (R3), unguarded JSON parse (R3). Deferred to T3 runtime verification: pin the invalid-login status and `error_code` (R3/R4, 429 must not pass), pin the no-token status (R3). `dashboard-page` confirmed in `upex-soloq/src/app/(app)/dashboard/page.tsx`.
 
 Rationale T2: the real Supabase user is flat, so the new facades broke `AuthApi`, two reference specs and `example.types.ts`. No split compiled alone, so the facades, the auth wiring and the example removal share one commit. `api-login.project.ts` uses the `authenticate` hook (last resort): the core only builds `apiUrl + loginEndpoint` and Supabase lives on its own host, so the project stops receiving upstream fixes to the request phase. Placeholder ATC ids `SQ-9001`+ until `/test-documentation` creates the real TCs.
 
 ## Next step
 
-T4 (entity components) while the user fills credentials; then T3 runtime verification.
+Blocked on the user: `STAGING_USER_EMAIL`, `STAGING_USER_PASSWORD`, `SUPABASE_URL`, `SUPABASE_ANON_KEY` in `.env`, then an agent session restart. Then: T3 runtime (api-setup, ui-setup, `api:login staging`, curl smoke; pin invalid-login and no-token statuses), T4 smoke run, T6 gate steps 8-13 (setups, `api:login`, `test:smoke` twice for session reuse, `repo:check`), T7 genericness scan and plan `COMPLETED`, then push and PR into `main`. Static gate already green: `repo:check` 0 at `94c652c`, unit 93/93 at `7c5d473`.

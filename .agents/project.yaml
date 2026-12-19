@@ -104,6 +104,7 @@ qa:
   # Doctrine: .agents/skills/sprint-testing/references/shift-right-deferral.md
   deferral:
     label: not-fully-tested # no spaces (Jira label); added next to the Story's labels and read back
+  critical_components: null
   # QA process epics — buckets that hold QA artifacts so they never pollute product epics/roadmap.
   # FOUR QA-process epics form the QA-governance cluster: Test Plans parent to `master_test_plan_epic`;
   # Test (TC) issues parent to `test_repository_epic`; Test Executions/Preconditions/Test Sets parent to

@@ -49,7 +49,7 @@ Assessment Date: 2026-12-15
 | Risk | Severity | Evidence (path only) | Mitigation |
 |------|----------|----------------------|------------|
 | Thin automated coverage of money-handling logic (invoice totals, payments, status transitions) | HIGH | upex-soloq/src/lib/utils/invoice-calculations.ts, upex-soloq/src/app/api/invoices/ | Prioritize API and integration tests for invoices and payments in the master test plan |
-| Base database schema and RLS policies not versioned; only 6 incremental migrations | HIGH | upex-soloq/supabase/migrations/ | Read live schema through the DB MCP and record it in the data map; ask owners to export the baseline |
+| Base database schema and RLS policies not versioned; only 6 incremental migrations | HIGH | upex-soloq/supabase/migrations/ | Live staging checked 2026-12-18: RLS on in all 11 tables, policies present. Still ask owners to export the baseline. QA DB roles bypass RLS, so isolation is tested only with real user sessions |
 | Overdue status is derived, never written by any job; DB enum value `overdue` is unused by code | MEDIUM | upex-soloq/src/lib/utils/overdue.ts | Test overdue as a derived rule at API and UI level |
 | Recurring reminders and Pro billing are marketed but have no server implementation (schema columns only) | MEDIUM | upex-soloq/src/components/landing/reminders-section.tsx, upex-soloq/src/types/supabase.ts | Confirm scope with the product owner before writing tests against them |
 | App not built, linted or type-checked by CI | MEDIUM | upex-soloq/.github/workflows/build.yml | Raise with the product team; add a PR gate in the QA pipeline |

@@ -289,17 +289,17 @@
         </table>
       </section>
 
-      <section id="discovery-gaps" data-sources="src/types/supabase.ts,supabase/migrations/,src/app/api/,src/components/landing/" data-updated="2026-12-15">
+      <section id="discovery-gaps" data-sources="src/types/supabase.ts,supabase/migrations/,src/app/api/,src/components/landing/,db:pg_catalog" data-updated="2026-12-18">
         <h2>Discovery gaps</h2>
         <ul>
           <li>Cost Structure block of the business model: Unknown, requires user input.</li>
           <li>Pro features and billing: the landing page and schema describe reminders, premium templates, analytics and export, but no reminder sender, checkout or Stripe webhook was found. Ask the owner whether they are in scope before testing.</li>
-          <li>Base schema and RLS policies are not in <code>supabase/migrations/</code> (six incremental migrations only); table structure here comes from the generated types. Verify against the live database once the DB MCP connects.</li>
+          <li>Base schema and RLS policies are not in <code>supabase/migrations/</code> (six incremental migrations only); table structure here comes from the generated types. Checked against the live staging database on 2026-12-18: the 11 <code>public</code> tables and the 6 enums match this map, every table has RLS enabled, and <code>email_logs</code> has only INSERT and SELECT policies. The baseline is still unversioned in the repo.</li>
           <li>The <code>business-data-context</code> map is still a placeholder, so each term's structure and the invoice status state machine are not documented. Generate it with <code>project-context</code> mode <code>data</code>.</li>
           <li>Payment amount is not compared with the invoice total in the payment handler; whether partial payments are intended is a product decision.</li>
-          <li><code>overdue</code> exists in the database enum but is derived in code; confirm no scheduled job is expected to write it.</li>
+          <li><code>overdue</code> exists in the database enum but is derived in code. The live database has no <code>cron</code> schema and no trigger on <code>invoices</code> other than <code>updated_at</code>, so nothing in the database writes it; whether a job is expected is a product question.</li>
           <li>Spanish UI labels for settings, items, history and profile were not extracted (no i18n files; labels sit in components). Entries marked "not verified" need a pass over <code>src/components/</code>.</li>
-          <li>Event writers: only <code>sent</code>, <code>paid</code> and <code>updated</code> (payment revert) were found in the API handlers; <code>created</code>, <code>viewed</code>, <code>reminder_sent</code> and <code>cancelled</code> have no writer, and no code path sets invoice status <code>cancelled</code>.</li>
+          <li>Event writers: only <code>sent</code>, <code>paid</code> and <code>updated</code> (payment revert) were found in the API handlers; <code>created</code>, <code>viewed</code>, <code>reminder_sent</code> and <code>cancelled</code> have no writer, and no code path sets invoice status <code>cancelled</code>. No database trigger writes <code>invoice_events</code> either (live check, 2026-12-18).</li>
           <li>Marketing figures (time saved, income lost) in <code>README.md</code> are claims without evidence in code.</li>
         </ul>
       </section>

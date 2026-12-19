@@ -4,6 +4,8 @@ import type { CreateInvoiceRequest } from '@schemas/invoices.types';
 
 import { faker } from '@faker-js/faker';
 
+const DEFAULT_TAX_RATE = 21;
+
 export class DataFactory {
   private static uniqueId(): string {
     return `${Date.now()}-${faker.string.alphanumeric(6)}`;
@@ -54,14 +56,18 @@ export class DataFactory {
     return {
       clientId,
       dueDate: faker.date.soon({ days: 30 }).toISOString().slice(0, 10),
-      taxRate: 21,
+      taxRate: DEFAULT_TAX_RATE,
       items: [
         {
           description: `QA service ${faker.string.alphanumeric(6)}`,
           quantity: faker.number.int({ min: 1, max: 10 }),
           unitPrice: faker.number.int({ min: 10, max: 500 }),
         },
-        { description: `QA support ${faker.string.alphanumeric(6)}`, quantity: 1, unitPrice: 100 },
+        {
+          description: `QA support ${faker.string.alphanumeric(6)}`,
+          quantity: faker.number.int({ min: 1, max: 10 }),
+          unitPrice: faker.number.int({ min: 10, max: 500 }),
+        },
       ],
       ...overrides,
     };

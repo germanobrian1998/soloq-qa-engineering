@@ -127,12 +127,16 @@ export async function authenticate(
     return null;
   }
 
-  const raw = await response.text();
+  let parsed: Record<string, unknown>;
   try {
-    return extractTokenFromResponse(JSON.parse(raw) as Record<string, unknown>, context);
+    parsed = JSON.parse(await response.text()) as Record<string, unknown>;
   }
   catch {
-    io.log(`Authentication returned an unparseable ${response.status} body: ${raw.slice(0, 200)}`, 'error');
+    io.log(
+      `Authentication returned an unparseable body (status ${response.status}, content-type ${response.headers.get('content-type') ?? 'unknown'})`,
+      'error',
+    );
     return null;
   }
+  return extractTokenFromResponse(parsed, context);
 }

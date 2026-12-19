@@ -16,9 +16,8 @@ export interface InvoiceErrorResponse {
   details?: unknown
 }
 
+// The OpenAPI create response omits `items` although the route returns them: drop these once the spec is fixed.
 export type CreatedInvoice = NonNullable<CreateInvoiceResponse['data']> & { items?: InvoiceItem[] };
-export interface CreateInvoiceBody {
+export interface CreateInvoiceBody extends Partial<InvoiceErrorResponse> {
   data?: CreatedInvoice
-  error?: string
-  details?: unknown
 }

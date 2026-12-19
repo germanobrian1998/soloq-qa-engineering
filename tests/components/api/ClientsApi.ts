@@ -7,6 +7,8 @@ import { expect } from '@playwright/test';
 import { atc } from '@utils/decorators';
 
 export class ClientsApi extends ApiBase {
+  private readonly createdIds: string[] = [];
+
   constructor(options: TestContextOptions) {
     super(options);
   }
@@ -16,6 +18,10 @@ export class ClientsApi extends ApiBase {
     payload: CreateClientRequest,
   ): Promise<[APIResponse, Client, CreateClientRequest]> {
     const [response, body] = await this.apiPOST<CreateClientResponse, CreateClientRequest>('/clients', payload);
+
+    if (body.data?.id) {
+      this.createdIds.push(body.data.id);
+    }
 
     expect(response.status()).toBe(201);
     expect(body.data?.id).toBeDefined();
@@ -34,8 +40,19 @@ export class ClientsApi extends ApiBase {
     return [response, body.data as Client];
   }
 
-  async deleteClient(id: string): Promise<APIResponse> {
-    const [response] = await this.apiDELETE(`/clients/${id}`);
-    return response;
+  async cleanup(): Promise<string[]> {
+    const failures: string[] = [];
+    for (const id of this.createdIds.splice(0)) {
+      try {
+        const [response] = await this.apiDELETE(`/clients/${id}`);
+        if (!response.ok() && response.status() !== 404) {
+          failures.push(`DELETE /clients/${id} returned ${response.status()}`);
+        }
+      }
+      catch (error) {
+        failures.push(`DELETE /clients/${id} threw ${error instanceof Error ? error.message : String(error)}`);
+      }
+    }
+    return failures;
   }
 }

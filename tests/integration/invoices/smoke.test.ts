@@ -2,31 +2,23 @@ import { DataFactory } from '@DataFactory';
 import { expect, test } from '@TestFixture';
 
 test.describe('SQ-9121: Invoice creation API smoke', { tag: ['@critical'] }, () => {
+  test.afterEach(async ({ api }) => {
+    const failures = [...await api.invoices.cleanup(), ...await api.clients.cleanup()];
+    for (const failure of failures) {
+      console.warn(`Teardown: ${failure}`);
+      test.info().annotations.push({ type: 'teardown-failure', description: failure });
+    }
+  });
+
   test('SQ-9121: should create a client and an invoice and read the invoice back', async ({ api }) => {
-    let clientId: string | undefined;
-    let invoiceId: string | undefined;
+    const [, client] = await api.clients.createClientSuccessfully(DataFactory.createClient());
 
-    try {
-      const [, client] = await api.clients.createClientSuccessfully(DataFactory.createClient());
-      clientId = client.id;
+    const payload = DataFactory.createInvoice({ clientId: client.id });
+    const [, created] = await api.invoices.createInvoiceSuccessfully(payload);
 
-      const payload = DataFactory.createInvoice({ clientId });
-      const [, created] = await api.invoices.createInvoiceSuccessfully(payload);
-      invoiceId = created.id;
+    const [, invoice] = await api.invoices.getInvoiceSuccessfully(created.id);
 
-      const [response, invoice] = await api.invoices.getInvoiceSuccessfully(invoiceId);
-
-      expect(response.status()).toBe(200);
-      expect(invoice.client.id).toBe(clientId);
-      expect(invoice.items).toHaveLength(payload.items?.length ?? 0);
-    }
-    finally {
-      if (invoiceId) {
-        await api.invoices.deleteInvoice(invoiceId);
-      }
-      if (clientId) {
-        await api.clients.deleteClient(clientId);
-      }
-    }
+    expect(invoice.client.id).toBe(client.id);
+    expect(invoice.items).toHaveLength(payload.items?.length ?? 0);
   });
 });

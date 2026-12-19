@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-19T15:54:43.178Z",
+  "generatedAt": "2026-12-19T16:04:39.091Z",
   "components": {
     "api": [
       {
@@ -28,12 +28,12 @@
           {
             "id": "SQ-9021",
             "method": "createClientSuccessfully",
-            "line": 14
+            "line": 16
           },
           {
             "id": "SQ-9022",
             "method": "getClientSuccessfully",
-            "line": 27
+            "line": 33
           }
         ]
       },
@@ -45,12 +45,12 @@
           {
             "id": "SQ-9031",
             "method": "createInvoiceSuccessfully",
-            "line": 20
+            "line": 22
           },
           {
             "id": "SQ-9032",
             "method": "getInvoiceSuccessfully",
-            "line": 34
+            "line": 41
           }
         ]
       }

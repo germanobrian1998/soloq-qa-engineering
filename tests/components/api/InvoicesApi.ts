@@ -13,6 +13,8 @@ import { expect } from '@playwright/test';
 import { atc } from '@utils/decorators';
 
 export class InvoicesApi extends ApiBase {
+  private readonly createdIds: string[] = [];
+
   constructor(options: TestContextOptions) {
     super(options);
   }
@@ -23,10 +25,15 @@ export class InvoicesApi extends ApiBase {
   ): Promise<[APIResponse, CreatedInvoice, CreateInvoiceRequest]> {
     const [response, body] = await this.apiPOST<CreateInvoiceBody, CreateInvoiceRequest>('/invoices', payload);
 
+    if (body.data?.id) {
+      this.createdIds.push(body.data.id);
+    }
+
     expect(response.status()).toBe(201);
     expect(body.data?.id).toBeDefined();
-    expect(body.data?.client.id).toBe(payload.clientId);
-    expect(body.data?.items?.length).toBe(payload.items?.length);
+    expect(body.data?.client?.id).toBe(payload.clientId);
+    expect(Array.isArray(body.data?.items)).toBe(true);
+    expect(body.data?.items).toHaveLength(payload.items?.length ?? 0);
 
     return [response, body.data as CreatedInvoice, payload];
   }
@@ -41,8 +48,19 @@ export class InvoicesApi extends ApiBase {
     return [response, body.data as InvoiceWithDetails];
   }
 
-  async deleteInvoice(id: string): Promise<APIResponse> {
-    const [response] = await this.apiDELETE(`/invoices/${id}`);
-    return response;
+  async cleanup(): Promise<string[]> {
+    const failures: string[] = [];
+    for (const id of this.createdIds.splice(0)) {
+      try {
+        const [response] = await this.apiDELETE(`/invoices/${id}`);
+        if (!response.ok() && response.status() !== 404) {
+          failures.push(`DELETE /invoices/${id} returned ${response.status()}`);
+        }
+      }
+      catch (error) {
+        failures.push(`DELETE /invoices/${id} threw ${error instanceof Error ? error.message : String(error)}`);
+      }
+    }
+    return failures;
   }
 }

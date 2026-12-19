@@ -36,7 +36,10 @@ Completion gate of `.agents/skills/test-framework-adaptation/references/adaptati
 | T2 (+T3 code, T4 deletions) | delegated writers | `c23a852` | `types:check` 0, `lint:check` 0, `oxlint:check` 0, `kata:manifest:check` 0 | high, granted: approved + acknowledged (lineage `review-1fda5deb3e48f8f2`); boundary now `c23a852` |
 | Review fixes | delegated writer | `6acf30f` | `types:check` 0, `lint:check` 0, `oxlint:check` 0, `kata:manifest:check` 0, `vars:schema:check` 0 | medium, under_budget (51 lines) |
 | T4 code | delegated writer | `0e16321` | `types:check` 0, `lint:check` 0, `oxlint:check` 0, `kata:manifest:check` 0; `playwright --list` shows SQ-9121 in smoke-api | medium, under_budget (264 lines) |
-| T5 | inline (mechanical: env lines in 4 workflows, one string in `allurerc.mjs`) | see git log | `format:check` 0, `edd:workflows:check` 0, `agents:compat:check` 0, `harness:env:check` 0, `kata:manifest:check` 0 | pending assess |
+| T5 | inline (mechanical: env lines in 4 workflows, one string in `allurerc.mjs`) | `b0a308e` | `format:check` 0, `edd:workflows:check` 0, `agents:compat:check` 0, `harness:env:check` 0, `kata:manifest:check` 0 | high, granted: approved + acknowledged (lineage `review-110bfb4a58e75cda`, range `6acf30f..b0a308e`); boundary now `b0a308e` |
+| T7 part: `agent-project.md` | inline | `f7fff52` | `instructions:check` 0 | medium, under_budget |
+
+Review follow-ups (second review, advisory): fixing now: smoke cleanup leaks records when a post-create assertion fails and teardown ignores DELETE results (R3/R4), `authenticate` hook catch wraps token extraction and logs up to 200 chars of a token body (R1/R2/R3), vacuous item-count and `client.id` TypeError in `InvoicesApi` (R3), duplicated status assert in the smoke (R2), unexplained hand-written invoice types and `taxRate` constant (R2). Not taken: smoke round-trip of every field (R3, the smoke stays a thin `@critical` check; field-level checks belong to the invoice suite).
 
 Rationale T1: `SUPABASE_*` are commented in `.env.example` and not `@required` in `.env.schema`, the same pattern as `STAGING_BASE_URL` and the `*_USER_*` pair. A `@required` key broke `vars:schema:check` on every checkout without values (pre-commit and CI), and an uncommented key fails `vars:env:check` because `VAR_MANIFEST` is synced. Auth code must fail by name when they are empty.
 

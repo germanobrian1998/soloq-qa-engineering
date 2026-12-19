@@ -125,7 +125,7 @@
       </section>
       <section id="flow-client-management" data-sources="db:staging, code:../upex-soloq@b13c2f64, map:business-domain-context" data-updated="2026-12-19">
         <h2>Flow: client management</h2>
-        <p>Create (POST <code>/api/clients</code>), list, read, update, check-email and DELETE. Rules: DB checks require name of at least 2 characters, email format, phone digits only, address max 500, notes max 1000; email unique per user. DELETE sets <code>deleted_at</code>, preserving history for existing invoices.</p>
+        <p>Create (POST <code>/api/clients</code>), list, read, update, check-email and DELETE. Rules: DB checks require name of at least 2 characters, email format, phone limited to digits, <code>+</code>, <code>-</code>, spaces and parentheses (<code>clients_phone_format</code>, same charset as the frontend), address max 500, notes max 1000; email unique per user. DELETE sets <code>deleted_at</code>, preserving history for existing invoices.</p>
       </section>
       <section id="flow-create-invoice" data-sources="db:staging, code:../upex-soloq@b13c2f64, map:business-domain-context" data-updated="2026-12-19">
         <h2>Flow: create and edit a draft invoice</h2>

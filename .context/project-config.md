@@ -47,9 +47,9 @@ The product repo also carries its own `qa/` folder (a KATA-style Playwright suit
 |-------------|-----|---------|--------|
 | Local | {{environments.local.web_url}} | Development (`bun dev`) | Direct |
 | Staging | {{environments.staging.web_url}} | Pre-production testing, current QA target | Supabase Auth account; credentials by `.env` key name only |
-| Production | Unknown | Live | Not declared in `.agents/project.yaml` or the product repo |
+| Production | https://soloq.upexgalaxy.com (declared in the product repo `.agents/project.yaml`, not verified) | Live | Not declared in this repo's `.agents/project.yaml`; no access assumed |
 
-Environment variable names the app reads (names only, values live in `.env`): `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`, `SUPABASE_SERVICE_ROLE_KEY`, `NEXT_PUBLIC_APP_URL`, `RESEND_API_KEY`, `VERCEL_ENV`. The product `.env.example` lists `SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`, `SUPABASE_SERVICE_ROLE_KEY`, `NEXT_PUBLIC_APP_URL` and AI tooling keys, and does not list `RESEND_API_KEY` or `NEXT_PUBLIC_SUPABASE_URL`.
+Environment variable names the app reads (names only, values live in `.env`): `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`, `SUPABASE_SERVICE_ROLE_KEY`, `NEXT_PUBLIC_APP_URL`, `RESEND_API_KEY`, `QA_PRACTICE_ENABLED`, `VERCEL_ENV`. The product `.env.example` lists all of those except `VERCEL_ENV`, and does not list `QA_PRACTICE_ENABLED`; it also lists names the app code does not read (see the infra map `backend` section).
 
 ## Tools and Access
 
@@ -69,12 +69,14 @@ Environment variable names the app reads (names only, values live in `.env`): `N
 
 ## Discovery Gaps
 
-- [ ] Production URL and deployment topology: not in `.agents/project.yaml` or the product repo. Ask the owner.
+- [ ] Production: `https://soloq.upexgalaxy.com` is declared in the product `.agents/project.yaml` with the same Supabase project ref as staging and local. Unverified; ask the owner whether production shares the database before any destructive test.
 - [ ] Default branch of the product repo: local checkout is on `staging`; confirm with `gh repo view`.
-- [ ] Base database schema, RLS policies and the `profiles` auto-creation mechanism: not in `supabase/migrations/`. Read through `dbhub` once it connects.
-- [ ] `dbhub` and `openapi` MCP servers failed to connect during discovery; live schema and endpoint checks are pending.
-- [ ] Staging Supabase project identity vs local: the product `AGENTS.md` names one project id; whether local development points at the same project is unverified.
+- [ ] Base database schema not versioned in `supabase/migrations/`. RLS was checked live on 2026-12-18 (enabled on all 11 tables); `profiles` creation goes through the `handle_new_user` function, whose trigger on `auth.users` was not read.
+- [x] `dbhub` and `openapi` MCP servers: both connected and checked on 2026-12-18.
+- [x] Staging and local use the same Supabase project (`czuusjchqpgvanvbdrnz`), declared in the product `.agents/project.yaml` for both, and the QA database roles connect to that project. Test data from either environment lands in the same database.
 - [ ] Monitoring and error tracking: none found; confirm none exists.
+- [ ] Jira epic SQ-249 holds the QA database credentials in its description and carries no `QA-Artifact` label, so a plain `bun run jira:sync-issues pull` would write it into `.context/PBI/epics/` on disk. Ask the owner to label it `QA-Artifact` (or move the values out of Jira) before the first full sync.
+- [ ] Jira `Task` issues in SQ (QA sub-tasks such as SQ-243) map to the `subtask` work type with `sync: never`; they are not cached locally by design.
 
 ## API spec source
 

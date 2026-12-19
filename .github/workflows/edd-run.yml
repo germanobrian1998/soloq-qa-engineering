@@ -194,6 +194,8 @@ jobs:
           TEST_ENV: staging
           STAGING_USER_EMAIL: ${{ secrets.STAGING_USER_EMAIL }}
           STAGING_USER_PASSWORD: ${{ secrets.STAGING_USER_PASSWORD }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
           STAGING_BASE_URL: ${{ vars.STAGING_BASE_URL }}
           STAGING_API_URL: ${{ vars.STAGING_API_URL }}
         run: |

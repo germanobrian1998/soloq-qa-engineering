@@ -118,8 +118,8 @@ qa:
       reason: Settles receivables; any positive amount marks an invoice paid and revert re-derives status, so a failure misstates what each client owes
       proposed_by: project-context test-plan
       proposed_on: 2026-12-19
-      signed_by: null
-      signed_on: null
+      signed_by: Brian Germano
+      signed_on: 2026-12-20
     - name: Invoice amounts
       match:
         - Invoice Creation
@@ -131,8 +131,8 @@ qa:
       reason: Subtotal comes from a DB trigger and discount, tax and total from the app; if they disagree every invoice, PDF and dashboard figure is wrong
       proposed_by: project-context test-plan
       proposed_on: 2026-12-19
-      signed_by: null
-      signed_on: null
+      signed_by: Brian Germano
+      signed_on: 2026-12-20
     - name: Invoice sending
       match:
         - Invoice Sending
@@ -143,8 +143,8 @@ qa:
       reason: The email leaves the system and cannot be recalled; send reports success even when the status update fails, so the client and the app can disagree
       proposed_by: project-context test-plan
       proposed_on: 2026-12-19
-      signed_by: null
-      signed_on: null
+      signed_by: Brian Germano
+      signed_on: 2026-12-20
     - name: Per-user data isolation
       match:
         - RLS
@@ -156,8 +156,8 @@ qa:
       reason: Every row is private to its freelancer and several routes filter by id only, relying on RLS; a gap exposes one user's clients and invoices to another
       proposed_by: project-context test-plan
       proposed_on: 2026-12-19
-      signed_by: null
-      signed_on: null
+      signed_by: Brian Germano
+      signed_on: 2026-12-20
   # QA process epics — buckets that hold QA artifacts so they never pollute product epics/roadmap.
   # FOUR QA-process epics form the QA-governance cluster: Test Plans parent to `master_test_plan_epic`;
   # Test (TC) issues parent to `test_repository_epic`; Test Executions/Preconditions/Test Sets parent to

@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-14T23:40:43.086Z",
+  "generatedAt": "2026-12-19T22:13:10.868Z",
   "components": {
     "api": [
       {
@@ -9,89 +9,78 @@
         "relativePath": "tests/components/api/AuthApi.ts",
         "atcs": [
           {
-            "id": "PROJ-101",
+            "id": "SQ-9001",
             "method": "authenticateSuccessfully",
-            "line": 22
+            "line": 72
           },
           {
-            "id": "PROJ-102",
+            "id": "SQ-9002",
             "method": "loginWithInvalidCredentials",
-            "line": 46
+            "line": 93
           }
         ]
       },
       {
-        "name": "ExampleApi",
-        "file": "ExampleApi.ts",
-        "relativePath": "tests/components/api/ExampleApi.ts",
+        "name": "ClientsApi",
+        "file": "ClientsApi.ts",
+        "relativePath": "tests/components/api/ClientsApi.ts",
         "atcs": [
           {
-            "id": "PROJ-121",
-            "method": "createResourceSuccessfully",
-            "line": 18
+            "id": "SQ-9021",
+            "method": "createClientSuccessfully",
+            "line": 16
           },
           {
-            "id": "PROJ-122",
-            "method": "createResourceWithInvalidData",
-            "line": 38
+            "id": "SQ-9022",
+            "method": "getClientSuccessfully",
+            "line": 33
+          }
+        ]
+      },
+      {
+        "name": "InvoicesApi",
+        "file": "InvoicesApi.ts",
+        "relativePath": "tests/components/api/InvoicesApi.ts",
+        "atcs": [
+          {
+            "id": "SQ-9031",
+            "method": "createInvoiceSuccessfully",
+            "line": 22
+          },
+          {
+            "id": "SQ-9032",
+            "method": "getInvoiceSuccessfully",
+            "line": 41
           }
         ]
       }
     ],
     "ui": [
       {
-        "name": "ExamplePage",
-        "file": "ExamplePage.ts",
-        "relativePath": "tests/components/ui/ExamplePage.ts",
-        "atcs": [
-          {
-            "id": "PROJ-131",
-            "method": "submitFormWithValidData",
-            "line": 42
-          },
-          {
-            "id": "PROJ-132",
-            "method": "submitFormWithInvalidEmail",
-            "line": 54
-          }
-        ]
-      },
-      {
         "name": "LoginPage",
         "file": "LoginPage.ts",
         "relativePath": "tests/components/ui/LoginPage.ts",
         "atcs": [
           {
-            "id": "PROJ-111",
+            "id": "SQ-9011",
             "method": "loginSuccessfully",
             "line": 29
           },
           {
-            "id": "PROJ-112",
+            "id": "SQ-9012",
             "method": "loginWithInvalidCredentials",
-            "line": 37
+            "line": 38
           }
         ]
       }
     ]
   },
-  "steps": [
-    {
-      "name": "ExampleSteps",
-      "file": "ExampleSteps.ts",
-      "relativePath": "tests/components/steps/ExampleSteps.ts",
-      "methods": [
-        "authenticateUser",
-        "createTestResource",
-        "navigateAsAuthenticatedUser"
-      ]
-    }
-  ],
+  "steps": [],
   "summary": {
     "totalComponents": 4,
     "totalATCs": 8,
-    "apiComponents": 2,
-    "uiComponents": 2,
-    "stepsModules": 1
+    "apiComponents": 3,
+    "uiComponents": 1,
+    "stepsModules": 0
   }
 }

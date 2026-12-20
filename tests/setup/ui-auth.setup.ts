@@ -20,7 +20,7 @@ setup('UI Setup: authenticate via UI', async ({ ui, page }) => {
     password: config.testUser.password,
   };
 
-  // Register interception before login: the UI calls /api/auth/login right after the NextAuth sign-in.
+  // Register interception before login: the browser calls Supabase /auth/v1/token on submit.
   const tokenPromise = page.waitForResponse(
     resp => resp.url().includes(config.auth.tokenEndpoint)
       && resp.request().method() === 'POST'

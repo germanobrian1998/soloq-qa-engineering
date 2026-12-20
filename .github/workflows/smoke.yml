@@ -45,6 +45,8 @@ env:
   LOCAL_USER_PASSWORD: ${{ secrets.LOCAL_USER_PASSWORD }}
   STAGING_USER_EMAIL: ${{ secrets.STAGING_USER_EMAIL }}
   STAGING_USER_PASSWORD: ${{ secrets.STAGING_USER_PASSWORD }}
+  SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+  SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
   # TMS write-back (optional, opt-in). Mirrors regression.yml so a project that
   # turns AUTO_SYNC on gets the same behaviour from every suite. This workflow
   # has no separate Xray JUnit-import job, so the sync step below covers both

@@ -33,6 +33,18 @@ The system under test is described by generated maps, read through `bun run cont
 
 The Master Test Plan lives in the `QA Master Test Plan` Epic description in Jira (key: `qa.qa_epics.master_test_plan_epic.key` in `.agents/project.yaml`), cached by `bun run jira:sync-issues`.
 
+## Test framework adaptation
+
+The KATA framework is adapted to upex-soloq by `/test-framework-adaptation`. The plan and its discovery gaps live in `.context/reports/test-framework-adaptation-plan.md` (local, gitignored); `bun run kata:manifest` lists the components.
+
+- Auth: Supabase Auth, token in the response body. API login posts to `{SUPABASE_URL}/auth/v1/token?grant_type=password` with the `apikey` header (`SUPABASE_ANON_KEY`); the app API takes `Authorization: Bearer <access_token>`. The app has no login route of its own. The token is minted per run; its lifetime is `config.auth.tokenLifetimeSeconds` in `config/variables.ts`.
+- `scripts/api-login.project.ts` uses the `authenticate` hook because the core builds only `apiUrl + loginEndpoint` and Supabase lives on its own host. Upstream fixes to the core's request phase do not reach this project.
+- `AuthApi` calls Supabase with `this.request` directly: `ApiBase` helpers always prefix `apiUrl`. Allure attachments of auth responses redact `access_token` and `refresh_token`.
+- `SUPABASE_URL` and `SUPABASE_ANON_KEY` are project variables: declared in `.env.schema` without `@required` and commented in `.env.example`, because `cli/lib/variables-manifest.ts` is synced and `vars:schema:check` loads the schema in pre-commit and CI. Auth code fails by name when they are empty.
+- First entities: `ClientsApi` and `InvoicesApi`, with the `@critical` smoke in `tests/integration/invoices/`. Facades come from the OpenAPI spec the app serves at `/api/openapi` (`bun run api:sync`); every response body is wrapped as `{ data, error, details }`.
+- ATC ids in the `SQ-9xxx` range are placeholders until `/test-documentation` creates the real Test issues.
+- Local and staging share one Supabase project: data a test creates in one is visible in the other, so tests clean up what they create.
+
 ## Project Assessment (Phase 1)
 
 Assessment Date: 2026-12-15

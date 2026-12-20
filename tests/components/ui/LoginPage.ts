@@ -26,15 +26,16 @@ export class LoginPage extends UiBase {
   }
 
   // ATCs do not navigate: call goto() first.
-  @atc('PROJ-111')
+  @atc('SQ-9011')
   async loginSuccessfully(credentials: LoginCredentials): Promise<void> {
     await this.fillAndSubmitLoginForm(credentials);
 
-    await this.page.waitForURL(url => !url.pathname.includes('/login'), { timeout: 15000 });
-    await expect(this.page).not.toHaveURL(/.*\/login.*/);
+    await this.page.waitForURL(/\/dashboard/, { timeout: 15000 });
+    await expect(this.page).toHaveURL(/\/dashboard/);
+    await expect(this.page.getByTestId('dashboard-page')).toBeVisible();
   }
 
-  @atc('PROJ-112')
+  @atc('SQ-9012')
   async loginWithInvalidCredentials(credentials: LoginCredentials): Promise<void> {
     await this.fillAndSubmitLoginForm(credentials);
 

@@ -2,29 +2,35 @@ import type { TestContextOptions } from '@TestContext';
 
 import { ApiBase } from '@api/ApiBase';
 import { AuthApi } from '@api/AuthApi';
-import { ExampleApi } from '@api/ExampleApi';
+import { ClientsApi } from '@api/ClientsApi';
+import { InvoicesApi } from '@api/InvoicesApi';
 
 export class ApiFixture extends ApiBase {
   readonly auth: AuthApi;
 
-  readonly example: ExampleApi;
+  readonly clients: ClientsApi;
+
+  readonly invoices: InvoicesApi;
 
   constructor(options: TestContextOptions) {
     super(options);
 
     this.auth = new AuthApi(options);
-    this.example = new ExampleApi(options);
+    this.clients = new ClientsApi(options);
+    this.invoices = new InvoicesApi(options);
   }
 
   override setAuthToken(token: string) {
     super.setAuthToken(token);
     this.auth.setAuthToken(token);
-    this.example.setAuthToken(token);
+    this.clients.setAuthToken(token);
+    this.invoices.setAuthToken(token);
   }
 
   override clearAuthToken() {
     super.clearAuthToken();
     this.auth.clearAuthToken();
-    this.example.clearAuthToken();
+    this.clients.clearAuthToken();
+    this.invoices.clearAuthToken();
   }
 }

@@ -4,6 +4,7 @@ import type { TestContextOptions } from '@TestContext';
 
 import { ApiBase } from '@api/ApiBase';
 import { expect } from '@playwright/test';
+import { attachRequestResponseToAllure } from '@utils/allure';
 import { atc, step } from '@utils/decorators';
 
 export type { AuthErrorResponse, LoginPayload, TokenResponse, UserInfoResponse } from '@schemas/auth.types';
@@ -13,57 +14,92 @@ export class AuthApi extends ApiBase {
     super(options);
   }
 
-  @step
-  async getCurrentUser(): Promise<[APIResponse, UserInfoResponse]> {
-    const [response, body] = await this.apiGET<UserInfoResponse>(this.config.auth.meEndpoint);
+  private supabaseHeaders(): Record<string, string> {
+    const { supabaseUrl, supabaseAnonKey } = this.config.auth;
+    if (!supabaseUrl || !supabaseAnonKey) {
+      throw new Error('SUPABASE_URL and SUPABASE_ANON_KEY must be set in .env');
+    }
+    return { 'Accept': '*/*', 'Content-Type': 'application/json', 'apikey': supabaseAnonKey };
+  }
+
+  private redactTokens<TBody>(body: TBody): TBody {
+    if (typeof body !== 'object' || body === null) {
+      return body;
+    }
+    const redacted = { ...body } as Record<string, unknown>;
+    for (const key of ['access_token', 'refresh_token']) {
+      if (key in redacted) {
+        redacted[key] = '***';
+      }
+    }
+    return redacted as TBody;
+  }
+
+  private async supabasePostLogin<TBody>(credentials: LoginPayload): Promise<[APIResponse, TBody]> {
+    const headers = this.supabaseHeaders();
+    const url = `${this.config.auth.supabaseUrl}${this.config.auth.loginEndpoint}`;
+    const response = await this.request.post(url, {
+      headers,
+      data: credentials,
+      timeout: this.config.browser.defaultTimeout,
+    });
+    const body = await this.getResponseJsonObject<TBody>(response);
+    await attachRequestResponseToAllure({
+      url,
+      method: 'POST',
+      responseBody: this.redactTokens(body),
+      requestBody: { email: credentials.email, password: '***' },
+    });
     return [response, body];
   }
 
-  @atc('PROJ-101')
+  @step
+  async getCurrentUser(): Promise<[APIResponse, UserInfoResponse]> {
+    const headers = this.supabaseHeaders();
+    if (this.authToken) {
+      headers.Authorization = `Bearer ${this.authToken}`;
+    }
+    const url = `${this.config.auth.supabaseUrl}${this.config.auth.meEndpoint}`;
+    const response = await this.request.get(url, {
+      headers,
+      timeout: this.config.browser.defaultTimeout,
+    });
+    const body = await this.getResponseJsonObject<UserInfoResponse>(response);
+    await attachRequestResponseToAllure({ url, method: 'GET', responseBody: body });
+    return [response, body];
+  }
+
+  @atc('SQ-9001')
   async authenticateSuccessfully(
     credentials: LoginPayload,
   ): Promise<[APIResponse, TokenResponse, LoginPayload]> {
-    const [response, body, sentPayload] = await this.apiPOST<TokenResponse, LoginPayload>(
-      this.config.auth.loginEndpoint,
-      credentials,
-    );
+    const [response, body] = await this.supabasePostLogin<TokenResponse>(credentials);
 
     expect(response.status()).toBe(200);
     expect(body.access_token).toBeDefined();
-    expect(body.token_type).toBe('Bearer');
+    expect(body.token_type).toMatch(/^bearer$/i);
     expect(body.expires_in).toBeGreaterThan(0);
 
     this.setAuthToken(body.access_token);
 
     const [meResponse, meBody] = await this.getCurrentUser();
     expect(meResponse.status()).toBe(200);
-    expect(meBody.user).toBeDefined();
-    expect(meBody.user.email).toBe(credentials.email);
+    expect(meBody.id).toBeDefined();
+    expect(meBody.email).toBe(credentials.email);
 
-    return [response, body, sentPayload];
+    return [response, body, credentials];
   }
 
-  @atc('PROJ-102')
+  @atc('SQ-9002')
   async loginWithInvalidCredentials(
     credentials: LoginPayload,
   ): Promise<[APIResponse, AuthErrorResponse, LoginPayload]> {
-    const [response, body, sentPayload] = await this.apiPOST<AuthErrorResponse, LoginPayload>(
-      this.config.auth.loginEndpoint,
-      credentials,
-    );
+    const [response, body] = await this.supabasePostLogin<AuthErrorResponse & { access_token?: string }>(credentials);
 
-    expect(response.status()).toBe(401);
-    expect(response.ok()).toBe(false);
-    expect(body.error).toBeDefined();
+    expect(response.status()).toBe(400);
+    expect(body.error_code).toBe('invalid_credentials');
+    expect(body.access_token).toBeUndefined();
 
-    const savedToken = this.authToken;
-    this.clearAuthToken();
-    const [meResponse] = await this.getCurrentUser();
-    expect(meResponse.status()).toBe(401);
-    if (savedToken) {
-      this.setAuthToken(savedToken);
-    }
-
-    return [response, body, sentPayload];
+    return [response, body, credentials];
   }
 }

@@ -9,7 +9,7 @@ const apiStateFile = config.auth.apiStatePath;
 
 setup('API Setup: authenticate via API', async ({ api }) => {
   console.log('[API Setup] Starting API authentication...');
-  console.log(`[API Setup] Target: ${config.apiUrl}${config.auth.loginEndpoint}`);
+  console.log(`[API Setup] Target: ${config.auth.supabaseUrl}${config.auth.loginEndpoint}`);
 
   const credentials = {
     email: config.testUser.email,

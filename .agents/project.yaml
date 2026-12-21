@@ -174,13 +174,13 @@ qa:
       key: SQ-250 # discovered/created at runtime, then cached here (e.g. PROJ-100)
     test_repository_epic:
       name: QA Test Repository # convention name; holds every Test (TC) issue
-      key: null # discovered/created at runtime, then cached here (e.g. PROJ-456)
+      key: SQ-254 # discovered/created at runtime, then cached here (e.g. PROJ-456)
     test_artifacts_epic:
       name: QA Test Artifacts # holds every Test Execution (STR/ATR and the per-verdict RTR), Precondition, Test Set
-      key: null # discovered/created at runtime, then cached here (e.g. PROJ-789)
+      key: SQ-255 # discovered/created at runtime, then cached here (e.g. PROJ-789)
     defect_epic:
       name: QA Defect Management # convention name; the `QA ` prefix marks a process epic, not product
-      key: null # discovered/created at runtime, then cached here (e.g. PROJ-123)
+      key: SQ-292 # discovered/created at runtime, then cached here (e.g. PROJ-123)
   # How THIS project runs the IQL. Read by the shipped `iql-context` skill (the methodology
   # index) and, through it, by every workflow skill that asks "which stages does this project
   # run and how strict are its gates". The skill body syncs verbatim from upstream; these

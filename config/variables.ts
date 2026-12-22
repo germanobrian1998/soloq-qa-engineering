@@ -56,6 +56,10 @@ const {
   LOCAL_USER_PASSWORD, // Used when TEST_ENV=local
   STAGING_USER_EMAIL, // Used when TEST_ENV=staging
   STAGING_USER_PASSWORD, // Used when TEST_ENV=staging
+  LOCAL_USER_B_EMAIL,
+  LOCAL_USER_B_PASSWORD,
+  STAGING_USER_B_EMAIL,
+  STAGING_USER_B_PASSWORD,
   SUPABASE_URL,
   SUPABASE_ANON_KEY,
 } = process.env;
@@ -78,6 +82,16 @@ const userCredentialsMap: Record<Environment, { email: string, password: string 
 const userCredentialVarNames: Record<Environment, { email: string, password: string }> = {
   local: { email: 'LOCAL_USER_EMAIL', password: 'LOCAL_USER_PASSWORD' },
   staging: { email: 'STAGING_USER_EMAIL', password: 'STAGING_USER_PASSWORD' },
+};
+
+const secondUserCredentialsMap: Record<Environment, { email: string, password: string }> = {
+  local: { email: LOCAL_USER_B_EMAIL ?? '', password: LOCAL_USER_B_PASSWORD ?? '' },
+  staging: { email: STAGING_USER_B_EMAIL ?? '', password: STAGING_USER_B_PASSWORD ?? '' },
+};
+
+const secondUserCredentialVarNames: Record<Environment, { email: string, password: string }> = {
+  local: { email: 'LOCAL_USER_B_EMAIL', password: 'LOCAL_USER_B_PASSWORD' },
+  staging: { email: 'STAGING_USER_B_EMAIL', password: 'STAGING_USER_B_PASSWORD' },
 };
 
 // ============================================
@@ -151,6 +165,18 @@ function readTestUser(): { email: string, password: string } {
   );
 }
 
+function readTestUserB(): { email: string, password: string } {
+  const user = secondUserCredentialsMap[env.current];
+  if (user.email !== '' && user.password !== '') { return user; }
+  const names = secondUserCredentialVarNames[env.current];
+  const missing = [user.email === '' ? names.email : null, user.password === '' ? names.password : null]
+    .filter((n): n is string => n !== null);
+  throw new Error(
+    `Second test user for TEST_ENV=${env.current} is not set: ${missing.join(', ')} `
+    + '(declared in .env.schema, values in .env). Only cross-user isolation tests read it.',
+  );
+}
+
 // ============================================
 // Main Configuration Object
 // ============================================
@@ -176,6 +202,10 @@ export const config = {
   // Test User (configure in .env). A getter: validated on first read, by name.
   get testUser(): { email: string, password: string } {
     return readTestUser();
+  },
+
+  get testUserB(): { email: string, password: string } {
+    return readTestUserB();
   },
 
   // TMS / Browser / Reporting — synced (config/variables.core.ts)

@@ -49,6 +49,14 @@ export class ApiBase extends TestContext {
     this.authToken = null;
   }
 
+  protected supabaseRestHeaders(): Record<string, string> {
+    const { supabaseUrl, supabaseAnonKey } = this.config.auth;
+    if (!supabaseUrl || !supabaseAnonKey) {
+      throw new Error('SUPABASE_URL and SUPABASE_ANON_KEY must be set in .env');
+    }
+    return { 'Accept': '*/*', 'Content-Type': 'application/json', 'apikey': supabaseAnonKey };
+  }
+
   async getResponseJsonObject<T = Record<string, unknown>>(response: APIResponse): Promise<T> {
     const status = response.status();
     const endpoint = response.url().split('?')[0];

@@ -723,10 +723,7 @@ export const MUTATIONS = {
 
   removeTestsFromTestExecution: `
     mutation RemoveTestsFromTestExecution($issueId: String!, $testIssueIds: [String!]!) {
-      removeTestsFromTestExecution(issueId: $issueId, testIssueIds: $testIssueIds) {
-        removedTests
-        warning
-      }
+      removeTestsFromTestExecution(issueId: $issueId, testIssueIds: $testIssueIds)
     }
   `,
 
@@ -759,10 +756,7 @@ export const MUTATIONS = {
 
   removeTestsFromTestSet: `
     mutation RemoveTestsFromTestSet($issueId: String!, $testIssueIds: [String!]!) {
-      removeTestsFromTestSet(issueId: $issueId, testIssueIds: $testIssueIds) {
-        removedTests
-        warning
-      }
+      removeTestsFromTestSet(issueId: $issueId, testIssueIds: $testIssueIds)
     }
   `,
 

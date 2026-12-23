@@ -16,6 +16,7 @@ import { appendFileSync, existsSync, mkdirSync, readFileSync, unlinkSync, writeF
 import { dirname, relative } from 'node:path';
 
 import { ATC_PARTIAL_PATH } from '@utils/decorators';
+import { maskErrorHeaders } from '@utils/networkErrors';
 import {
   actionItemLines,
   buildOutcomeRecords,
@@ -146,7 +147,9 @@ class KataReporter implements Reporter {
     console.log(`${colors.white}%s${colors.reset}`, `---- ✓ ${step.title}${testName}`);
   }
 
+  // Masked in place, before any filter: the reporters listed after this one read the same step object.
   onStepEnd(test: TestCase, _result: TestResult, step: TestStep) {
+    maskErrorHeaders(step.error);
     if (step.category !== 'test.step') {
       return;
     }
@@ -190,6 +193,7 @@ class KataReporter implements Reporter {
   }
 
   onTestEnd(test: TestCase, result: TestResult) {
+    result.errors.forEach(maskErrorHeaders);
     const testRun = this.testResults.find(({ testID }) => testID === test.id);
     if (!testRun) {
       throw new Error('Test not found in testResults');
@@ -252,6 +256,7 @@ class KataReporter implements Reporter {
   }
 
   onError(error: TestError) {
+    maskErrorHeaders(error);
     console.group();
     if (error.message !== undefined && error.message !== '') {
       console.log(`${colors.red}%s${colors.reset}`, '---- 🔴 Error Exception:', error.message);

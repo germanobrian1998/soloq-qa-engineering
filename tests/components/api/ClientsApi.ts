@@ -1,16 +1,35 @@
 import type { APIResponse } from '@playwright/test';
-import type { Client, CreateClientRequest, CreateClientResponse, GetClientResponse } from '@schemas/clients.types';
+import type {
+  Client,
+  ClientErrorResponse,
+  CreateClientRequest,
+  CreateClientResponse,
+  GetClientResponse,
+  UpdateClientRequest,
+} from '@schemas/clients.types';
 import type { TestContextOptions } from '@TestContext';
 
 import { ApiBase } from '@api/ApiBase';
 import { expect } from '@playwright/test';
-import { atc } from '@utils/decorators';
+import { atc, step } from '@utils/decorators';
 
 export class ClientsApi extends ApiBase {
   private readonly createdIds: string[] = [];
 
   constructor(options: TestContextOptions) {
     super(options);
+  }
+
+  @step
+  async deleteClient(id: string): Promise<[APIResponse, Partial<ClientErrorResponse>]> {
+    return this.apiDELETE<Partial<ClientErrorResponse>>(`/clients/${id}`);
+  }
+
+  @step
+  async updateClient(
+    { id, payload }: { id: string, payload: UpdateClientRequest },
+  ): Promise<[APIResponse, GetClientResponse, UpdateClientRequest]> {
+    return this.apiPUT<GetClientResponse, UpdateClientRequest>(`/clients/${id}`, payload);
   }
 
   @atc('SQ-9021')

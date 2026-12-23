@@ -15,14 +15,15 @@
 #
 # SECRETS. Only the Staging job sees any: it runs the checks whose contract
 # `ci_env` is staging, bound to the GitHub environment edd-staging, and gets
-# that environment's STAGING_USER_EMAIL and STAGING_USER_PASSWORD secrets and
+# that environment's STAGING_USER_EMAIL and STAGING_USER_PASSWORD secrets, the
+# second user's STAGING_USER_B_EMAIL and STAGING_USER_B_PASSWORD, and
 # its STAGING_BASE_URL and STAGING_API_URL variables (the staging host, never
 # production) through `env:`. A pull request from a fork gets the secrets empty
 # and fails closed, and so does a run whose environment lacks either variable.
 # Run and Collect hold no secret. The artifacts are public on a public
 # repository and masking does not reach them: the Staging job strips
 # <system-out> and <system-err> from its junit and refuses to upload its part
-# when any file in it holds the staging password. Only the run dir is uploaded, never test-results,
+# when any file in it holds a staging password. Only the run dir is uploaded, never test-results,
 # traces, videos, the HTML report or a storage state.
 
 name: EDD Run
@@ -194,6 +195,8 @@ jobs:
           TEST_ENV: staging
           STAGING_USER_EMAIL: ${{ secrets.STAGING_USER_EMAIL }}
           STAGING_USER_PASSWORD: ${{ secrets.STAGING_USER_PASSWORD }}
+          STAGING_USER_B_EMAIL: ${{ secrets.STAGING_USER_B_EMAIL }}
+          STAGING_USER_B_PASSWORD: ${{ secrets.STAGING_USER_B_PASSWORD }}
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
           STAGING_BASE_URL: ${{ vars.STAGING_BASE_URL }}
@@ -239,16 +242,19 @@ jobs:
         if: always()
         env:
           STAGING_USER_PASSWORD: ${{ secrets.STAGING_USER_PASSWORD }}
+          STAGING_USER_B_PASSWORD: ${{ secrets.STAGING_USER_B_PASSWORD }}
         run: |
           root="$RUNNER_TEMP/edd-run"
           [ -d "$root" ] || exit 0
-          [ -n "$STAGING_USER_PASSWORD" ] || exit 0
-          code=0
-          grep -rqF -e "$STAGING_USER_PASSWORD" "$root" || code=$?
-          if [ "$code" -ne 1 ]; then
-            echo "::error::a file the staging checks wrote holds the staging password, or the run dir could not be read (grep exit $code): this part is not uploaded, so the staging checks fail"
-            exit 1
-          fi
+          for password in "$STAGING_USER_PASSWORD" "$STAGING_USER_B_PASSWORD"; do
+            [ -n "$password" ] || continue
+            code=0
+            grep -rqF -e "$password" "$root" || code=$?
+            if [ "$code" -ne 1 ]; then
+              echo "::error::a file the staging checks wrote holds a staging password, or the run dir could not be read (grep exit $code): this part is not uploaded, so the staging checks fail"
+              exit 1
+            fi
+          done
 
       - name: Upload this job's part
         if: always() && steps.leak.outcome == 'success'

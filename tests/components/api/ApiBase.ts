@@ -3,6 +3,7 @@ import type { TestContextOptions } from '@TestContext';
 
 import { TestContext } from '@TestContext';
 import { attachRequestResponseToAllure } from '@utils/allure';
+import { guardNetworkErrors } from '@utils/networkErrors';
 
 export interface RequestOptions {
   headers?: Record<string, string>
@@ -29,7 +30,7 @@ export class ApiBase extends TestContext {
   get request(): APIRequestContext {
     // page.request shares cookies and storage with the browser; standalone request otherwise.
     if (this._page) {
-      return this._page.request;
+      return guardNetworkErrors(this._page.request);
     }
 
     if (!this._request) {
@@ -38,7 +39,7 @@ export class ApiBase extends TestContext {
         + 'Make sure you are using an API fixture (api or test).',
       );
     }
-    return this._request;
+    return guardNetworkErrors(this._request);
   }
 
   setAuthToken(token: string) {

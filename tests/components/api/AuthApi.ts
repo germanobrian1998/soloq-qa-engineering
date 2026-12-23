@@ -14,14 +14,6 @@ export class AuthApi extends ApiBase {
     super(options);
   }
 
-  private supabaseHeaders(): Record<string, string> {
-    const { supabaseUrl, supabaseAnonKey } = this.config.auth;
-    if (!supabaseUrl || !supabaseAnonKey) {
-      throw new Error('SUPABASE_URL and SUPABASE_ANON_KEY must be set in .env');
-    }
-    return { 'Accept': '*/*', 'Content-Type': 'application/json', 'apikey': supabaseAnonKey };
-  }
-
   private redactTokens<TBody>(body: TBody): TBody {
     if (typeof body !== 'object' || body === null) {
       return body;
@@ -36,7 +28,7 @@ export class AuthApi extends ApiBase {
   }
 
   private async supabasePostLogin<TBody>(credentials: LoginPayload): Promise<[APIResponse, TBody]> {
-    const headers = this.supabaseHeaders();
+    const headers = this.supabaseRestHeaders();
     const url = `${this.config.auth.supabaseUrl}${this.config.auth.loginEndpoint}`;
     const response = await this.request.post(url, {
       headers,
@@ -55,7 +47,7 @@ export class AuthApi extends ApiBase {
 
   @step
   async getCurrentUser(): Promise<[APIResponse, UserInfoResponse]> {
-    const headers = this.supabaseHeaders();
+    const headers = this.supabaseRestHeaders();
     if (this.authToken) {
       headers.Authorization = `Bearer ${this.authToken}`;
     }

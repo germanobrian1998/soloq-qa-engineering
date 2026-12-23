@@ -3,6 +3,7 @@ import type { components, paths } from '@openapi';
 export type Invoice = components['schemas']['Invoice'];
 export type InvoiceItem = components['schemas']['InvoiceItem'];
 export type InvoiceWithDetails = components['schemas']['InvoiceWithDetails'];
+export type RecordPaymentRequest = components['schemas']['RecordPaymentRequest'];
 
 type CreateInvoicePath = paths['/invoices']['post'];
 export type CreateInvoiceRequest = NonNullable<CreateInvoicePath['requestBody']>['content']['application/json'];

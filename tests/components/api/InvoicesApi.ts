@@ -4,19 +4,160 @@ import type {
   CreateInvoiceBody,
   CreateInvoiceRequest,
   GetInvoiceResponse,
+  InvoiceErrorResponse,
   InvoiceWithDetails,
+  RecordPaymentRequest,
 } from '@schemas/invoices.types';
 import type { TestContextOptions } from '@TestContext';
 
+import { randomUUID } from 'node:crypto';
+
 import { ApiBase } from '@api/ApiBase';
 import { expect } from '@playwright/test';
-import { atc } from '@utils/decorators';
+import { atc, step } from '@utils/decorators';
+
+// Hand-written: the OpenAPI spec declares `{ success, message }` for this route, which it does not return.
+export interface SendInvoiceBody extends Partial<InvoiceErrorResponse> {
+  data?: {
+    id: string
+    invoice_number: string
+    status: string
+    sent_at: string | null
+    email_message_id?: string
+  }
+  code?: string
+}
+
+export type SendInvoicePayload = Record<string, never>;
+
+export type SendResult = [APIResponse, SendInvoiceBody, SendInvoicePayload];
+
+export interface InvoiceRow {
+  status: string
+  sent_at: string | null
+  deleted_at: string | null
+}
+
+export interface EmailLogRow {
+  id: string
+  status: string
+  recipient_email: string
+  resend_message_id: string | null
+  attachment_name: string | null
+  attachment_size_bytes: number | null
+  error_message: string | null
+}
+
+export interface InvoiceEventRow {
+  id: string
+  event_type: string
+}
+
+export interface InvoiceResidue {
+  id: string
+  reason: string
+}
+
+export interface InvoiceSendState {
+  invoice: InvoiceRow
+  emailLogs: EmailLogRow[]
+  events: InvoiceEventRow[]
+}
+
+interface RestRequestOptions {
+  method?: 'GET' | 'PATCH'
+  params: Record<string, string>
+  data?: Record<string, string>
+  prefer?: string
+  authToken?: string | null
+}
 
 export class InvoicesApi extends ApiBase {
   private readonly createdIds: string[] = [];
 
   constructor(options: TestContextOptions) {
     super(options);
+  }
+
+  @step
+  async postSend(invoiceId: string): Promise<SendResult> {
+    return this.apiPOST<SendInvoiceBody, SendInvoicePayload>(`/invoices/${invoiceId}/send`, {});
+  }
+
+  @step
+  async recordPayment(
+    { invoiceId, amount }: { invoiceId: string, amount: number },
+  ): Promise<[APIResponse, Partial<InvoiceErrorResponse>, RecordPaymentRequest]> {
+    return this.apiPOST<Partial<InvoiceErrorResponse>, RecordPaymentRequest>(
+      `/invoices/${invoiceId}/payments`,
+      { amount_received: amount, payment_method: 'cash', payment_date: new Date().toISOString().slice(0, 10) },
+    );
+  }
+
+  // Throws on an invisible invoice: under RLS empty lists would make "no rows" assertions pass vacuously.
+  @step
+  async getSendState(invoiceId: string, authToken = this.authToken): Promise<InvoiceSendState> {
+    const [invoices, emailLogs, events] = await Promise.all([
+      this.restSelect<InvoiceRow>(
+        'invoices',
+        { params: { id: `eq.${invoiceId}`, select: 'status,sent_at,deleted_at' }, authToken },
+      ),
+      this.restSelect<EmailLogRow>('email_logs', {
+        params: {
+          invoice_id: `eq.${invoiceId}`,
+          select: 'id,status,recipient_email,resend_message_id,attachment_name,attachment_size_bytes,error_message',
+        },
+        authToken,
+      }),
+      this.restSelect<InvoiceEventRow>(
+        'invoice_events',
+        { params: { invoice_id: `eq.${invoiceId}`, select: 'id,event_type' }, authToken },
+      ),
+    ]);
+
+    if (invoices.length !== 1) {
+      throw new Error(`Invoice ${invoiceId} is not visible to the reading user`);
+    }
+    return { invoice: invoices[0], emailLogs, events };
+  }
+
+  @step
+  async countEmailLogs(filter: Record<string, string>): Promise<number> {
+    const response = await this.restRequest('email_logs', {
+      prefer: 'count=exact',
+      params: { ...filter, select: 'id', limit: '1' },
+    });
+    const total = response.headers()['content-range']?.split('/')[1];
+    if (!response.ok() || total === undefined || total === '*') {
+      throw new Error(`Counting email_logs failed with status ${response.status()}`);
+    }
+    return Number(total);
+  }
+
+  @step
+  async getServerTime(): Promise<string> {
+    const response = await this.restRequest('email_logs', { params: { select: 'id', limit: '1' } });
+    const date = response.headers().date;
+    if (!response.ok() || !date) {
+      throw new Error(`Reading the server time failed with status ${response.status()}`);
+    }
+    return new Date(date).toISOString();
+  }
+
+  // PostgREST on purpose: no product route soft-deletes an invoice (DELETE /invoices/{id} is a hard delete).
+  @step
+  async softDeleteInvoiceRecord(invoiceId: string): Promise<number> {
+    const response = await this.restRequest('invoices', {
+      method: 'PATCH',
+      prefer: 'return=headers-only,count=exact',
+      params: { id: `eq.${invoiceId}` },
+      data: { deleted_at: new Date().toISOString() },
+    });
+    const total = response.headers()['content-range']?.split('/')[1];
+    if (!response.ok() || total === undefined || total === '*') {
+      throw new Error(`Soft delete of invoice ${invoiceId} failed with status ${response.status()}`);
+    }
+    return Number(total);
   }
 
   @atc('SQ-9031')
@@ -48,6 +189,204 @@ export class InvoicesApi extends ApiBase {
     return [response, body.data as InvoiceWithDetails];
   }
 
+  @atc('SQ-258')
+  async sendInvoiceSuccessfully(
+    { invoiceId, invoiceNumber, recipientEmail }: { invoiceId: string, invoiceNumber: string, recipientEmail: string },
+  ): Promise<SendResult> {
+    const [response, body, payload] = await this.postSend(invoiceId);
+
+    expect(response.status()).toBe(200);
+    expect(body.data?.status).toBe('sent');
+    expect(body.data?.sent_at).toBeTruthy();
+    expect(body.data?.email_message_id).toBeTruthy();
+
+    const state = await this.getSendState(invoiceId);
+    expect(state.invoice.status).toBe('sent');
+    expect(Date.parse(state.invoice.sent_at ?? '')).toBe(Date.parse(body.data?.sent_at ?? ''));
+    expect(state.emailLogs).toHaveLength(1);
+    expect(state.emailLogs[0]).toMatchObject({
+      status: 'sent',
+      recipient_email: recipientEmail,
+      resend_message_id: body.data?.email_message_id,
+      attachment_name: `Invoice-${invoiceNumber}.pdf`,
+    });
+    expect(state.emailLogs[0].attachment_size_bytes).toBeGreaterThan(0);
+    expect(state.events.filter(event => event.event_type === 'sent')).toHaveLength(1);
+
+    return [response, body, payload];
+  }
+
+  @atc('SQ-268')
+  async sendInvoiceConcurrently(invoiceId: string): Promise<SendResult[]> {
+    const results = await Promise.all([this.postSend(invoiceId), this.postSend(invoiceId)]);
+
+    const [winner, loser] = [...results].sort(([a], [b]) => a.status() - b.status());
+    expect(winner[0].status()).toBe(200);
+    expect(`${loser[0].status()}:${loser[1].code ?? ''}:${loser[1].error}`)
+      .toMatch(/^(?:409:ALREADY_SENT:|400:[^:]*:Solo se pueden enviar facturas en borrador\. Estado actual: (?!draft)\w+)/);
+
+    const state = await this.getSendState(invoiceId);
+    expect(state.invoice.status).toBe('sent');
+    expect(state.emailLogs.map(log => log.status)).toEqual(['sent']);
+    expect(state.events.filter(event => event.event_type === 'sent')).toHaveLength(1);
+
+    return results;
+  }
+
+  @atc('SQ-269')
+  async rejectSendForNonDraftInvoice(
+    { invoiceId, status }: { invoiceId: string, status: 'sent' | 'paid' },
+  ): Promise<SendResult> {
+    const before = await this.getSendState(invoiceId);
+    expect(before.invoice.status).toBe(status);
+    expect(before.emailLogs.map(log => log.status)).toEqual(['sent']);
+
+    const [response, body, payload] = await this.postSend(invoiceId);
+
+    expect(response.status()).toBe(400);
+    expect(body.error).toContain(`Solo se pueden enviar facturas en borrador. Estado actual: ${status}`);
+
+    const after = await this.getSendState(invoiceId);
+    expect(after.invoice.status).toBe(status);
+    expect(after.invoice.sent_at).toBe(before.invoice.sent_at);
+    expect(after.emailLogs.map(log => log.id).sort()).toEqual(before.emailLogs.map(log => log.id).sort());
+    expect(after.events.map(event => event.id).sort()).toEqual(before.events.map(event => event.id).sort());
+
+    return [response, body, payload];
+  }
+
+  @atc('SQ-272')
+  async rejectSendForDeletedClient(invoiceId: string): Promise<SendResult> {
+    const [response, body, payload] = await this.postSend(invoiceId);
+
+    expect(response.status()).toBe(400);
+    expect(body.code).toBe('CLIENT_DELETED');
+
+    const state = await this.getSendState(invoiceId);
+    expect(state.invoice.status).toBe('draft');
+    expect(state.invoice.sent_at).toBeNull();
+    expect(state.emailLogs).toHaveLength(0);
+
+    return [response, body, payload];
+  }
+
+  @atc('SQ-277')
+  async rejectSendForUnavailableInvoice(invoiceId: string): Promise<SendResult> {
+    const scope = { created_at: `gte.${await this.getServerTime()}` };
+    const logsBefore = await this.countEmailLogs(scope);
+
+    const [response, body, payload] = await this.postSend(invoiceId);
+
+    expect(response.status()).toBe(404);
+    expect(body.error).toBe('Factura no encontrada');
+    expect(await this.countEmailLogs(scope)).toBe(logsBefore);
+
+    return [response, body, payload];
+  }
+
+  @atc('SQ-278')
+  async rejectSendForForeignInvoice(
+    { invoiceId, ownerToken }: { invoiceId: string, ownerToken: string },
+  ): Promise<SendResult> {
+    // Counted as the caller: the route logs a send under the sender's id, which RLS hides from the owner.
+    const scope = { created_at: `gte.${await this.getServerTime()}` };
+    const logsBefore = await this.countEmailLogs(scope);
+
+    const [response, body, payload] = await this.postSend(invoiceId);
+
+    expect(response.status()).toBe(404);
+    expect(body).toEqual({ error: 'Factura no encontrada' });
+    expect(await this.countEmailLogs(scope)).toBe(logsBefore);
+
+    const state = await this.getSendState(invoiceId, ownerToken);
+    expect(state.invoice.status).toBe('draft');
+    expect(state.invoice.sent_at).toBeNull();
+
+    const [unknownResponse, unknownBody] = await this.postSend(randomUUID());
+    expect(unknownResponse.status()).toBe(404);
+    expect(body).toEqual(unknownBody);
+
+    return [response, body, payload];
+  }
+
+  @atc('SQ-279')
+  async rejectSendWithoutSession(
+    { invoiceId, ownerToken }: { invoiceId: string, ownerToken: string },
+  ): Promise<SendResult> {
+    const [response, body, payload] = await this.postSend(invoiceId);
+
+    expect(response.status()).toBe(401);
+    expect(body.error).toBe('No autorizado');
+
+    const state = await this.getSendState(invoiceId, ownerToken);
+    expect(state.invoice.status).toBe('draft');
+    expect(state.invoice.sent_at).toBeNull();
+    expect(state.emailLogs).toHaveLength(0);
+
+    return [response, body, payload];
+  }
+
+  @atc('SQ-281')
+  async failSendWhenProviderRejects(invoiceId: string): Promise<SendResult> {
+    const [response, body, payload] = await this.postSend(invoiceId);
+
+    expect(response.status()).toBe(500);
+    expect(body.code).toBe('EMAIL_SEND_FAILED');
+    expect(body.error).toBeTruthy();
+
+    const state = await this.getSendState(invoiceId);
+    expect(state.invoice.status).toBe('draft');
+    expect(state.invoice.sent_at).toBeNull();
+    expect(state.emailLogs.map(log => log.status)).toEqual(['failed']);
+    expect(state.emailLogs[0].error_message).toBeTruthy();
+    expect(body.error).toBe(state.emailLogs[0].error_message);
+    expect(state.events.filter(event => event.event_type === 'sent')).toHaveLength(0);
+
+    return [response, body, payload];
+  }
+
+  @atc('SQ-282')
+  async resendInvoiceAfterFailureSuccessfully(
+    { invoiceId, recipientEmail }: { invoiceId: string, recipientEmail: string },
+  ): Promise<SendResult> {
+    const [response, body, payload] = await this.postSend(invoiceId);
+
+    expect(response.status()).toBe(200);
+    expect(body.data?.status).toBe('sent');
+
+    const state = await this.getSendState(invoiceId);
+    expect(state.invoice.status).toBe('sent');
+    expect(state.invoice.sent_at).toBeTruthy();
+    expect(state.emailLogs.map(log => log.status).sort()).toEqual(['failed', 'sent']);
+    expect(state.emailLogs.find(log => log.status === 'sent')?.recipient_email).toBe(recipientEmail);
+    expect(state.events.filter(event => event.event_type === 'sent')).toHaveLength(1);
+
+    return [response, body, payload];
+  }
+
+  async keepUndeletableAsResidue(): Promise<InvoiceResidue[]> {
+    const residue: InvoiceResidue[] = [];
+    for (const id of [...this.createdIds]) {
+      try {
+        const [invoice] = await this.restSelect<Pick<InvoiceRow, 'status' | 'deleted_at'>>(
+          'invoices',
+          { params: { id: `eq.${id}`, select: 'status,deleted_at' }, authToken: this.authToken },
+        );
+        if (invoice && (invoice.deleted_at || invoice.status !== 'draft')) {
+          this.createdIds.splice(this.createdIds.indexOf(id), 1);
+          residue.push({
+            id,
+            reason: invoice.deleted_at ? 'stays as a soft-deleted row' : 'cannot be deleted once sent',
+          });
+        }
+      }
+      catch {
+        // An unread id stays listed, so cleanup() still tries it and reports the refusal.
+      }
+    }
+    return residue;
+  }
+
   async cleanup(): Promise<string[]> {
     const failures: string[] = [];
     for (const id of this.createdIds.splice(0)) {
@@ -62,5 +401,32 @@ export class InvoicesApi extends ApiBase {
       }
     }
     return failures;
+  }
+
+  private async restRequest(table: string, options: RestRequestOptions): Promise<APIResponse> {
+    const { method = 'GET', authToken = this.authToken, prefer, params, data } = options;
+    if (!authToken) {
+      throw new Error('Calling PostgREST requires the user token');
+    }
+    const headers: Record<string, string> = { ...this.supabaseRestHeaders(), Authorization: `Bearer ${authToken}` };
+    if (prefer) {
+      headers.Prefer = prefer;
+    }
+    const url = `${this.config.auth.supabaseUrl}/rest/v1/${table}`;
+    // Playwright prints the request headers, token included, in its network error message.
+    return this.request.fetch(url, { method, headers, params, data }).catch(() => {
+      throw new Error(`${method} ${table} failed without a response`);
+    });
+  }
+
+  private async restSelect<TRow>(
+    table: string,
+    { params, authToken }: { params: Record<string, string>, authToken: string | null },
+  ): Promise<TRow[]> {
+    const response = await this.restRequest(table, { params, authToken });
+    if (!response.ok()) {
+      throw new Error(`Reading ${table} failed with status ${response.status()}`);
+    }
+    return (await response.json()) as TRow[];
   }
 }

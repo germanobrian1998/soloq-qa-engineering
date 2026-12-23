@@ -6,6 +6,8 @@ import type {
   GetInvoiceResponse,
   InvoiceErrorResponse,
   InvoiceWithDetails,
+  ListInvoicesBody,
+  ListInvoicesQuery,
   RecordPaymentRequest,
 } from '@schemas/invoices.types';
 import type { TestContextOptions } from '@TestContext';
@@ -64,6 +66,14 @@ export interface InvoiceSendState {
   events: InvoiceEventRow[]
 }
 
+export interface ListOwnInvoicesArgs {
+  query: ListInvoicesQuery
+  ownerId: string
+  ownInvoiceId: string
+  foreignInvoiceId: string
+  foreignOwnerToken: string
+}
+
 interface RestRequestOptions {
   method?: 'GET' | 'PATCH'
   params: Record<string, string>
@@ -71,6 +81,8 @@ interface RestRequestOptions {
   prefer?: string
   authToken?: string | null
 }
+
+const MAX_PAGE_SIZE = 50;
 
 export class InvoicesApi extends ApiBase {
   private readonly createdIds: string[] = [];
@@ -158,6 +170,26 @@ export class InvoicesApi extends ApiBase {
       throw new Error(`Soft delete of invoice ${invoiceId} failed with status ${response.status()}`);
     }
     return Number(total);
+  }
+
+  @step
+  async listInvoices(query: ListInvoicesQuery): Promise<[APIResponse, ListInvoicesBody]> {
+    const params = Object.fromEntries(
+      Object.entries(query)
+        .filter(([, value]) => value !== undefined)
+        .map(([name, value]) => [name, String(value)]),
+    );
+    return this.apiGET<ListInvoicesBody>('/invoices', { params });
+  }
+
+  @step
+  async listEveryInvoicePage(query: ListInvoicesQuery): Promise<[APIResponse, ListInvoicesBody][]> {
+    const pages = [await this.listInvoices({ ...query, page: 1, limit: MAX_PAGE_SIZE })];
+    const totalPages = pages[0][1].pagination?.totalPages ?? 1;
+    for (let page = 2; page <= totalPages; page++) {
+      pages.push(await this.listInvoices({ ...query, page, limit: MAX_PAGE_SIZE }));
+    }
+    return pages;
   }
 
   @atc('SQ-9031')
@@ -362,6 +394,48 @@ export class InvoicesApi extends ApiBase {
     expect(state.events.filter(event => event.event_type === 'sent')).toHaveLength(1);
 
     return [response, body, payload];
+  }
+
+  @atc('SQ-399')
+  async rejectListWithoutSession(query: ListInvoicesQuery): Promise<[APIResponse, ListInvoicesBody]> {
+    const [response, body] = await this.listInvoices(query);
+
+    expect(response.status()).toBe(401);
+    expect(body).toEqual({ error: 'No autorizado' });
+
+    return [response, body];
+  }
+
+  @atc('SQ-393')
+  async listOwnInvoicesOnly(
+    { query, ownerId, ownInvoiceId, foreignInvoiceId, foreignOwnerToken }: ListOwnInvoicesArgs,
+  ): Promise<[APIResponse, ListInvoicesBody][]> {
+    const pages = await this.listEveryInvoicePage(query);
+    for (const [response] of pages) {
+      expect(response.status()).toBe(200);
+    }
+
+    const invoices = pages.flatMap(([, body]) => body.data ?? []);
+    const ids = new Set(invoices.map(invoice => invoice.id));
+
+    expect([...ids]).not.toContain(foreignInvoiceId);
+    expect(invoices.filter(invoice => invoice.user_id !== ownerId).map(invoice => invoice.id)).toEqual([]);
+
+    for (const [, body] of pages) {
+      expect(body.pagination?.total).toBe(ids.size);
+    }
+    expect([...ids]).toContain(ownInvoiceId);
+
+    const search = query.search ?? '';
+    for (const invoice of invoices) {
+      expect(invoice.invoice_number).toContain(search);
+    }
+
+    const foreign = await this.getSendState(foreignInvoiceId, foreignOwnerToken);
+    expect(foreign.invoice.status).toBe('draft');
+    expect(foreign.invoice.deleted_at).toBeNull();
+
+    return pages;
   }
 
   async keepUndeletableAsResidue(): Promise<InvoiceResidue[]> {

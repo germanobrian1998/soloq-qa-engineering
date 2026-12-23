@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-23T00:05:55.788Z",
+  "generatedAt": "2026-12-23T16:37:50.101Z",
   "components": {
     "api": [
       {
@@ -45,57 +45,67 @@
           {
             "id": "SQ-258",
             "method": "sendInvoiceSuccessfully",
-            "line": 192
+            "line": 224
           },
           {
             "id": "SQ-268",
             "method": "sendInvoiceConcurrently",
-            "line": 219
+            "line": 251
           },
           {
             "id": "SQ-269",
             "method": "rejectSendForNonDraftInvoice",
-            "line": 236
+            "line": 268
           },
           {
             "id": "SQ-272",
             "method": "rejectSendForDeletedClient",
-            "line": 258
+            "line": 290
           },
           {
             "id": "SQ-277",
             "method": "rejectSendForUnavailableInvoice",
-            "line": 273
+            "line": 305
           },
           {
             "id": "SQ-278",
             "method": "rejectSendForForeignInvoice",
-            "line": 287
+            "line": 319
           },
           {
             "id": "SQ-279",
             "method": "rejectSendWithoutSession",
-            "line": 312
+            "line": 344
           },
           {
             "id": "SQ-281",
             "method": "failSendWhenProviderRejects",
-            "line": 329
+            "line": 361
           },
           {
             "id": "SQ-282",
             "method": "resendInvoiceAfterFailureSuccessfully",
-            "line": 348
+            "line": 380
+          },
+          {
+            "id": "SQ-393",
+            "method": "listOwnInvoicesOnly",
+            "line": 409
+          },
+          {
+            "id": "SQ-399",
+            "method": "rejectListWithoutSession",
+            "line": 399
           },
           {
             "id": "SQ-9031",
             "method": "createInvoiceSuccessfully",
-            "line": 163
+            "line": 195
           },
           {
             "id": "SQ-9032",
             "method": "getInvoiceSuccessfully",
-            "line": 182
+            "line": 214
           }
         ]
       }
@@ -120,12 +130,21 @@
       }
     ]
   },
-  "steps": [],
+  "steps": [
+    {
+      "name": "InvoicesSteps",
+      "file": "InvoicesSteps.ts",
+      "relativePath": "tests/components/steps/InvoicesSteps.ts",
+      "methods": [
+        "createDraftsForTwoUsers"
+      ]
+    }
+  ],
   "summary": {
     "totalComponents": 4,
-    "totalATCs": 17,
+    "totalATCs": 19,
     "apiComponents": 3,
     "uiComponents": 1,
-    "stepsModules": 0
+    "stepsModules": 1
   }
 }

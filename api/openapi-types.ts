@@ -1216,6 +1216,12 @@ export interface operations {
             query?: {
                 status?: components["schemas"]["InvoiceStatus"];
                 search?: string;
+                /** @description Issue date lower bound, YYYY-MM-DD, inclusive */
+                dateFrom?: string;
+                /** @description Issue date upper bound, YYYY-MM-DD, inclusive */
+                dateTo?: string;
+                sortBy?: "created_at" | "updated_at" | "issue_date" | "due_date" | "total" | "invoice_number" | "status" | "urgency";
+                sortOrder?: "asc" | "desc";
                 page?: number;
                 limit?: number;
             };
@@ -1232,6 +1238,15 @@ export interface operations {
                 };
                 content: {
                     "application/json": components["schemas"]["ListInvoicesResponse"];
+                };
+            };
+            /** @description Datos inválidos */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Unauthorized */

@@ -92,9 +92,9 @@ The existing `getSendState(invoiceId, authToken)` helper reads A's draft inside 
 
 ### Types (`api/schemas/invoices.types.ts`)
 
-The OpenAPI spec is wrong for this route: it declares `{ invoices, total, page, totalPages }` and omits `sortBy`, `sortOrder`, `user_id` and `invoiceNumber`. Hand-written, each with the one-line reason the file already uses:
+The OpenAPI spec is wrong for this route: it declares `{ invoices, total, page, totalPages }` and omits `user_id` and `invoiceNumber`. Hand-written, each with the one-line reason the file already uses:
 
-- `ListInvoicesQuery`: the generated query type plus `sortBy` and `sortOrder`
+- `ListInvoicesQuery`: the generated query type. The spec declares `sortBy` and `sortOrder` since SQ-358, so the hand-written fields were removed on 2026-12-24
 - `ListedInvoice`: `Invoice & { user_id: string }`
 - `ListInvoicesBody`: `Partial<InvoiceErrorResponse>` plus optional `data` and `pagination`
 - `CreateInvoiceRequest`: add optional `invoiceNumber`
@@ -126,12 +126,12 @@ The OpenAPI spec is wrong for this route: it declares `{ invoices, total, page, 
 
 ### File: tests/integration/invoices/sortInvoices.test.ts
 
-`describe('SQ-247: Validate invoice list sorting')`. Both TCs spread over two tests, so each variant declares its `atc` annotation in the test details (same reason as SQ-42).
+`describe('SQ-247: Validate invoice list sorting')`. SQ-399 has two tests and SQ-393 has three, so each variant declares its `atc` annotation in the test details (same reason as SQ-42).
 
 | Test title | Rows | Test-level assertions |
 |------------|------|-----------------------|
 | `SQ-399: should answer 401 with no data when a sorted list is requested with <credentials>` | no credentials + `total asc`; an invalid bearer token + `due_date asc` | none |
-| `SQ-393: should return only the own invoices when another user requests the same sorted list with <query>` | standard query, `total desc`; search query, `due_date asc`, `search=<prefix>` | B's email differs from A's |
+| `SQ-393: should return only the own invoices when another user requests the same sorted list with <query>` | standard query, `total desc`; search query, `due_date asc`, `search=<prefix>`; date range query, `issue_date desc`, `dateFrom=2000-01-01` | B's email differs from A's |
 
 **Tags**: SQ-399 `@critical`. SQ-393 has none, although its Gherkin says `@critical`: that tag puts a test in `smoke.yml`, which does not pass user B's variables, and `config.testUserB` would throw. SQ-278 is untagged as well. SQ-393 runs in regression (`test:integration`).
 
@@ -142,12 +142,12 @@ The OpenAPI spec is wrong for this route: it declares `{ invoices, total, page, 
 | P1, P2, P5 | Yes: both cases are risks beyond "the list sorts" |
 | P3 | Yes: concrete users, data and queries |
 | P4 | Yes: AC5 has further Tests in SQ-247, outside this scope |
-| EP | Yes. Credentials: none, invalid. Query: standard branch, search branch. Gap note: an expired but well-formed token is not covered |
+| EP | Yes. Credentials: none, invalid. Query: standard branch, standard branch with `dateFrom`, search branch. Gap note: an expired but well-formed token is not covered |
 | BVA, BVA-D | N/A: no range or rounded value is under test |
 | ST | N/A: a read, no transition |
 | DT, PW | Reduced on purpose: sort field and direction do not interact with the session or owner check, so one sort per partition |
-| PARAM | Yes: one ATC per TC, two rows each |
-| RISK | Yes: both P0. Gap note: isolation is not checked with `status` or date filters, which add to the same two queries |
+| PARAM | Yes: one ATC per TC, two rows for SQ-399 and three for SQ-393 |
+| RISK | Yes: both P0. The date range row (2026-12-24) covers isolation with `dateFrom` on the standard query only (the risk of SQ-340, SQ-245); it does not show that the filter works. Gap note: isolation is not checked with a range plus a search, nor with `status` |
 | OBS | Yes: every state is created by the test |
 | SEED | Yes: data goes through the product's own API |
 

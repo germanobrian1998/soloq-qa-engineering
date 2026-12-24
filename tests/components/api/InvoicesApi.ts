@@ -12,10 +12,11 @@ import type {
 } from '@schemas/invoices.types';
 import type { TestContextOptions } from '@TestContext';
 
-import { randomUUID } from 'node:crypto';
+import { randomInt, randomUUID } from 'node:crypto';
+import { setTimeout as delay } from 'node:timers/promises';
 
 import { ApiBase } from '@api/ApiBase';
-import { expect } from '@playwright/test';
+import { expect, test } from '@playwright/test';
 import { atc, step } from '@utils/decorators';
 
 // Hand-written: the OpenAPI spec declares `{ success, message }` for this route, which it does not return.
@@ -74,6 +75,11 @@ export interface ListOwnInvoicesArgs {
   foreignOwnerToken: string
 }
 
+export interface ListBeyondLastPageArgs {
+  query: Omit<ListInvoicesQuery, 'page' | 'limit'>
+  page?: number
+}
+
 interface RestRequestOptions {
   method?: 'GET' | 'PATCH'
   params: Record<string, string>
@@ -82,6 +88,8 @@ interface RestRequestOptions {
   authToken?: string | null
 }
 
+const DEFAULT_PAGE_SIZE = 20;
+const STABLE_READ_LIMIT_MS = 30_000;
 const MAX_PAGE_SIZE = 50;
 
 export class InvoicesApi extends ApiBase {
@@ -190,6 +198,15 @@ export class InvoicesApi extends ApiBase {
       pages.push(await this.listInvoices({ ...query, page, limit: MAX_PAGE_SIZE }));
     }
     return pages;
+  }
+
+  @step
+  async readPagination(query: ListInvoicesQuery): Promise<NonNullable<ListInvoicesBody['pagination']>> {
+    const [response, body] = await this.listInvoices(query);
+    if (!response.ok() || !body.pagination) {
+      throw new Error(`Reading the invoice list totals failed with status ${response.status()}`);
+    }
+    return body.pagination;
   }
 
   @atc('SQ-9031')
@@ -436,6 +453,48 @@ export class InvoicesApi extends ApiBase {
     expect(foreign.invoice.deleted_at).toBeNull();
 
     return pages;
+  }
+
+  // Other pipelines write as the same user, so the readings repeat, for up to STABLE_READ_LIMIT_MS, until the totals agree.
+  @atc('SQ-351')
+  async listNoRowsBeyondLastPage(
+    { query, page }: ListBeyondLastPageArgs,
+  ): Promise<[APIResponse, ListInvoicesBody]> {
+    const firstPage = { ...query, page: 1, limit: DEFAULT_PAGE_SIZE };
+
+    const deadline = Date.now() + STABLE_READ_LIMIT_MS;
+
+    for (;;) {
+      const before = await this.readPagination(firstPage);
+      const requestedPage = page ?? Math.max(before.totalPages, 1) + 1;
+      const [response, body] = await this.listInvoices({ ...firstPage, page: requestedPage });
+
+      expect(response.status()).toBe(200);
+
+      const after = await this.readPagination(firstPage);
+      const isStable = before.total === after.total && body.pagination?.total === before.total;
+      if (!isStable && Date.now() < deadline) {
+        test.info().annotations.push({
+          type: 'unstable-totals',
+          description: `page 1: ${before.total}, page ${requestedPage}: ${body.pagination?.total}, page 1 again: ${after.total}`,
+        });
+        await delay(randomInt(100, 1500));
+        continue;
+      }
+
+      expect(body.data).toEqual([]);
+      expect(after.total).toBe(before.total);
+      expect(before.totalPages).toBe(Math.ceil(before.total / DEFAULT_PAGE_SIZE));
+      expect(body.pagination).toEqual({
+        page: requestedPage,
+        limit: DEFAULT_PAGE_SIZE,
+        total: before.total,
+        totalPages: before.totalPages,
+      });
+      expect(requestedPage).toBeGreaterThan(Math.max(before.totalPages, 1));
+
+      return [response, body];
+    }
   }
 
   async keepUndeletableAsResidue(): Promise<InvoiceResidue[]> {

@@ -4,7 +4,7 @@
 |-------|-------|
 | **Priority** | P0 |
 | **Phase** | Standalone |
-| **Items** | 2 TCs, 2 partitions each |
+| **Items** | 2 TCs: 2 rows for SQ-399, 3 rows for SQ-393 |
 | **Dependencies** | None |
 | **Requires** | Staging QA user A, staging user B (`STAGING_USER_B_EMAIL`, `STAGING_USER_B_PASSWORD`), `SUPABASE_URL`, `SUPABASE_ANON_KEY` |
 | **Source** | Story: SQ-247 (Epic SQ-38), AC5 |
@@ -21,7 +21,7 @@ Automates the two signed Candidate Tests of SQ-247 at API level against `GET /ap
 | TMS ID | Title | Type | Priority |
 |--------|-------|------|----------|
 | SQ-399 | should answer 401 with no data when a sorted list is requested without a session (no credentials, invalid bearer) | Negative | P0 |
-| SQ-393 | should return only the own invoices when another user requests the same sorted list (standard query, search query) | Security / Isolation | P0 |
+| SQ-393 | should return only the own invoices when another user requests the same sorted list (standard query, search query, date range query) | Security / Isolation | P0 |
 
 Out of scope: every other SQ-247 Test (Deferred, or not scored until the retest of SQ-404, SQ-405 and SQ-406), and the page checks of SQ-393, which its signed scope leaves out.
 

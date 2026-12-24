@@ -26,11 +26,7 @@ export interface CreateInvoiceBody extends Partial<InvoiceErrorResponse> {
   data?: CreatedInvoice
 }
 
-// The OpenAPI query omits the sort parameters although the route reads them.
-export type ListInvoicesQuery = NonNullable<paths['/invoices']['get']['parameters']['query']> & {
-  sortBy: 'created_at' | 'updated_at' | 'issue_date' | 'due_date' | 'total' | 'invoice_number' | 'status' | 'urgency'
-  sortOrder: 'asc' | 'desc'
-};
+export type ListInvoicesQuery = NonNullable<paths['/invoices']['get']['parameters']['query']>;
 
 // The OpenAPI invoice omits `user_id` although the list returns it.
 export type ListedInvoice = Invoice & { user_id: string };

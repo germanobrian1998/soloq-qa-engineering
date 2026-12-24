@@ -37,6 +37,10 @@ const sortedQueries: { label: string, buildQuery: (prefix: string) => ListInvoic
     label: 'a search query',
     buildQuery: prefix => ({ sortBy: 'due_date', sortOrder: 'asc', search: prefix }),
   },
+  {
+    label: 'a date range query',
+    buildQuery: () => ({ sortBy: 'issue_date', sortOrder: 'desc', dateFrom: '2000-01-01' }),
+  },
 ];
 
 test.describe('SQ-247: Validate invoice list sorting', () => {

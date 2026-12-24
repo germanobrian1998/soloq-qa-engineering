@@ -80,6 +80,12 @@ export interface ListBeyondLastPageArgs {
   page?: number
 }
 
+export interface ListInOrderArgs {
+  query: Omit<ListInvoicesQuery, 'page' | 'limit'>
+  limit: number
+  expectedIds: string[]
+}
+
 interface RestRequestOptions {
   method?: 'GET' | 'PATCH'
   params: Record<string, string>
@@ -451,6 +457,31 @@ export class InvoicesApi extends ApiBase {
     const foreign = await this.getSendState(foreignInvoiceId, foreignOwnerToken);
     expect(foreign.invoice.status).toBe('draft');
     expect(foreign.invoice.deleted_at).toBeNull();
+
+    return pages;
+  }
+
+  // The query must select exactly the invoices of expectedIds, which come in the expected order.
+  @atc('SQ-371')
+  async listWholeSetInOrder(
+    { query, limit, expectedIds }: ListInOrderArgs,
+  ): Promise<[APIResponse, ListInvoicesBody][]> {
+    if (expectedIds.length === 0) {
+      throw new Error('expectedIds is empty: the ATC would pass without a request');
+    }
+    const total = expectedIds.length;
+    const totalPages = Math.ceil(total / limit);
+    const pages: [APIResponse, ListInvoicesBody][] = [];
+
+    for (let page = 1; page <= totalPages; page++) {
+      const [response, body] = await this.listInvoices({ ...query, page, limit });
+
+      expect(response.status()).toBe(200);
+      expect(body.data?.map(invoice => invoice.id)).toEqual(expectedIds.slice((page - 1) * limit, page * limit));
+      expect(body.pagination).toEqual({ page, limit, total, totalPages });
+
+      pages.push([response, body]);
+    }
 
     return pages;
   }

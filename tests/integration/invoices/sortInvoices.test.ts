@@ -1,4 +1,5 @@
 import type { ListInvoicesQuery } from '@schemas/invoices.types';
+import type { DraftLetter, DraftsToSort } from '@steps/InvoicesSteps';
 
 import { InvoicesSteps } from '@steps/InvoicesSteps';
 import { ApiFixture, config, expect, test } from '@TestFixture';
@@ -43,6 +44,48 @@ const sortedQueries: { label: string, buildQuery: (prefix: string) => ListInvoic
   },
 ];
 
+// Two drafts per page, so every row splits a tie between two pages.
+const PAGE_SIZE = 2;
+
+const wholeSetRows: {
+  label: string
+  filter: (drafts: DraftsToSort) => ListInvoicesQuery
+  rows: { sortBy: ListInvoicesQuery['sortBy'], sortOrder: ListInvoicesQuery['sortOrder'], order: DraftLetter[] }[]
+}[] = [
+  {
+    label: 'total with the client filter',
+    filter: ({ clientId }) => ({ clientId }),
+    rows: [
+      { sortBy: 'total', sortOrder: 'asc', order: ['E', 'D', 'B', 'C', 'F', 'A'] },
+      { sortBy: 'total', sortOrder: 'desc', order: ['A', 'F', 'C', 'D', 'B', 'E'] },
+    ],
+  },
+  {
+    label: 'due date with the client filter',
+    filter: ({ clientId }) => ({ clientId }),
+    rows: [
+      { sortBy: 'due_date', sortOrder: 'asc', order: ['E', 'A', 'F', 'D', 'C', 'B'] },
+      { sortBy: 'due_date', sortOrder: 'desc', order: ['B', 'F', 'D', 'C', 'A', 'E'] },
+    ],
+  },
+  {
+    label: 'issue date with the client filter',
+    filter: ({ clientId }) => ({ clientId }),
+    rows: [
+      { sortBy: 'issue_date', sortOrder: 'asc', order: ['F', 'E', 'D', 'C', 'B', 'A'] },
+      { sortBy: 'issue_date', sortOrder: 'desc', order: ['F', 'E', 'D', 'C', 'B', 'A'] },
+    ],
+  },
+  {
+    label: 'total and due date with the search filter',
+    filter: ({ prefix }) => ({ search: prefix }),
+    rows: [
+      { sortBy: 'total', sortOrder: 'asc', order: ['E', 'D', 'B', 'C', 'F', 'A'] },
+      { sortBy: 'due_date', sortOrder: 'desc', order: ['B', 'F', 'D', 'C', 'A', 'E'] },
+    ],
+  },
+];
+
 test.describe('SQ-247: Validate invoice list sorting', () => {
   let otherApi: ApiFixture | undefined;
 
@@ -76,6 +119,20 @@ test.describe('SQ-247: Validate invoice list sorting', () => {
       const { prefix, ...drafts } = await new InvoicesSteps().createDraftsForTwoUsers({ api, otherApi });
 
       await otherApi.invoices.listOwnInvoicesOnly({ query: buildQuery(prefix), ...drafts });
+    });
+  }
+
+  for (const { label, filter, rows } of wholeSetRows) {
+    test(`SQ-371: should order the whole set when it is sorted by ${label}`, { tag: ['@critical'], ...atcDetails('SQ-371') }, async ({ api }) => {
+      const drafts = await new InvoicesSteps().createDraftsToSort(api);
+
+      for (const { sortBy, sortOrder, order } of rows) {
+        await api.invoices.listWholeSetInOrder({
+          query: { ...filter(drafts), sortBy, sortOrder },
+          limit: PAGE_SIZE,
+          expectedIds: order.map(letter => drafts.ids[letter]),
+        });
+      }
     });
   }
 });

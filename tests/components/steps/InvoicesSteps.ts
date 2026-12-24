@@ -17,13 +17,32 @@ export interface TwoUserDrafts {
   foreignOwnerToken: string
 }
 
+export type DraftLetter = 'A' | 'B' | 'C' | 'D' | 'E' | 'F';
+
+export interface DraftsToSort {
+  clientId: string
+  prefix: string
+  ids: Record<DraftLetter, string>
+}
+
+const DRAFTS_TO_SORT: { letter: DraftLetter, total: number, dueInDays: number }[] = [
+  { letter: 'A', total: 1000, dueInDays: 10 },
+  { letter: 'B', total: 50, dueInDays: 30 },
+  { letter: 'C', total: 99.99, dueInDays: 20 },
+  { letter: 'D', total: 50, dueInDays: 20 },
+  { letter: 'E', total: 9, dueInDays: 5 },
+  { letter: 'F', total: 100, dueInDays: 20 },
+];
+
+const DAY_MS = 86_400_000;
+
 export class InvoicesSteps extends TestContext {
   // Both fixtures come from the caller, so its teardown reaches user B's rows even when this setup throws.
   async createDraftsForTwoUsers({ api, otherApi }: TwoUserFixtures): Promise<TwoUserDrafts> {
     if (!api.authToken) {
       throw new Error('User A has no token: the api-setup project must run first');
     }
-    const prefix = this.uniquePrefix();
+    const prefix = this.uniquePrefix('SQ393');
 
     const [, foreignClient] = await api.clients.createClientSuccessfully(this.data.createClient());
     const [, foreignInvoice] = await api.invoices.createInvoiceSuccessfully(
@@ -38,7 +57,7 @@ export class InvoicesSteps extends TestContext {
     );
     // A search by prefix must leave this draft out, which exposes a search that is ignored.
     await otherApi.invoices.createInvoiceSuccessfully(
-      this.data.createInvoice({ clientId: ownClient.id, invoiceNumber: `${this.uniquePrefix()}-B` }),
+      this.data.createInvoice({ clientId: ownClient.id, invoiceNumber: `${this.uniquePrefix('SQ393')}-B` }),
     );
 
     return {
@@ -50,7 +69,33 @@ export class InvoicesSteps extends TestContext {
     };
   }
 
-  private uniquePrefix(): string {
-    return `SQ393-${randomUUID().slice(0, 8)}`;
+  // Created one after the other: the order of creation decides the ties.
+  async createDraftsToSort(api: ApiFixture): Promise<DraftsToSort> {
+    const prefix = this.uniquePrefix('SQ371');
+    const today = Date.now();
+    const [, client] = await api.clients.createClientSuccessfully(this.data.createClient());
+
+    const ids: Partial<Record<DraftLetter, string>> = {};
+    const issueDates = new Set<string | undefined>();
+    for (const { letter, total, dueInDays } of DRAFTS_TO_SORT) {
+      const [, invoice] = await api.invoices.createInvoiceSuccessfully(this.data.createInvoice({
+        clientId: client.id,
+        invoiceNumber: `${prefix}-${letter}`,
+        dueDate: new Date(today + dueInDays * DAY_MS).toISOString().slice(0, 10),
+        taxRate: 0,
+        items: [{ description: `QA draft ${letter}`, quantity: 1, unitPrice: total }],
+      }));
+      ids[letter] = invoice.id;
+      issueDates.add(invoice.issue_date);
+    }
+
+    if (issueDates.size !== 1 || issueDates.has(undefined)) {
+      throw new Error(`The drafts must share one issue date, got ${[...issueDates].join(', ')}: the run may have crossed midnight`);
+    }
+    return { clientId: client.id, prefix, ids: ids as Record<DraftLetter, string> };
+  }
+
+  private uniquePrefix(testKey: string): string {
+    return `${testKey}-${randomUUID().slice(0, 8)}`;
   }
 }

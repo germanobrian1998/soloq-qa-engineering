@@ -197,10 +197,7 @@ only the fields present in the input change.
 ```graphql
 mutation UpdateTestStep($stepId: String!, $step: UpdateStepInput!) {
   updateTestStep(stepId: $stepId, step: $step) {
-    id
-    action
-    data
-    result
+    warnings
   }
 }
 ```

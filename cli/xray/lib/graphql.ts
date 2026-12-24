@@ -525,10 +525,7 @@ export const MUTATIONS = {
   updateTestStep: `
     mutation UpdateTestStep($stepId: String!, $step: UpdateStepInput!) {
       updateTestStep(stepId: $stepId, step: $step) {
-        id
-        action
-        data
-        result
+        warnings
       }
     }
   `,

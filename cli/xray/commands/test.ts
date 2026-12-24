@@ -263,19 +263,26 @@ export async function updateStep(flags: Flags, positional: string[]): Promise<vo
 
   log.dim(`Updating step ${stepId}${testRef ? ` of test ${testRef}` : ''}...`);
 
-  const response = await graphql<{ updateTestStep: TestStepResponse }>(MUTATIONS.updateTestStep, {
+  const response = await graphql<{ updateTestStep: { warnings: string[] | null } }>(MUTATIONS.updateTestStep, {
     stepId,
     step,
   });
 
-  const updated = response.updateTestStep;
-  log.success(`Step updated (ID: ${updated.id})`);
-  console.log(`  Action: ${updated.action}`);
-  if (updated.data) {
-    console.log(`  Data: ${updated.data}`);
+  log.success(`Step updated (ID: ${stepId})`);
+  if (step.action) {
+    console.log(`  Action: ${step.action}`);
   }
-  if (updated.result) {
-    console.log(`  Expected: ${updated.result}`);
+  if (step.data) {
+    console.log(`  Data: ${step.data}`);
+  }
+  if (step.result) {
+    console.log(`  Expected: ${step.result}`);
+  }
+
+  const warnings = response.updateTestStep.warnings;
+  if (warnings && warnings.length > 0) {
+    log.warn('Warnings:');
+    warnings.forEach((w: string) => console.log(`  - ${w}`));
   }
 }
 

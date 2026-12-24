@@ -26,7 +26,8 @@ export interface CreateInvoiceBody extends Partial<InvoiceErrorResponse> {
   data?: CreatedInvoice
 }
 
-export type ListInvoicesQuery = NonNullable<paths['/invoices']['get']['parameters']['query']>;
+// The OpenAPI query omits `clientId` although the route filters by it.
+export type ListInvoicesQuery = NonNullable<paths['/invoices']['get']['parameters']['query']> & { clientId?: string };
 
 // The OpenAPI invoice omits `user_id` although the list returns it.
 export type ListedInvoice = Invoice & { user_id: string };

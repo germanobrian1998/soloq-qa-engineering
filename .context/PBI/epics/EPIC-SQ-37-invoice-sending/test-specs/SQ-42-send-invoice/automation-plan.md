@@ -267,7 +267,7 @@ Closes divergence 3 and the owner decision in section 11: both TCs reach AUTOMAT
 | Item count | 2 items in the UI test | Repeating the 1-item boundary: the dialog does not depend on it, and the API test covers it |
 | Tag | No `@critical` | Tagging it: smoke already sends SQ-258 through the API, so it would spend one more email per run |
 
-Known limit: a passing E2E run adds no Xray result of its own. The PASSED comes from the API ATC, also when `ui-setup` fails or the E2E artifact is missing, so the E2E test never ran. The E2E job is red in that case.
+Known limit: a passing E2E run adds no Xray result of its own. The PASSED comes from the API ATC, also when `ui-setup` fails or the E2E artifact is missing, so the E2E test never ran. The E2E job is then red or skipped, or `XrayImport` warns that the artifact is missing.
 
 ### Components
 
@@ -304,7 +304,7 @@ Per run: 1 more accepted send, 1 more rejected attempt, 1 more sent invoice left
 - [x] SQ-281 test, then SQ-258 (quota is spent last)
 - [x] Prove that the UI and row assertions can fail (table below)
 - [x] `kata:manifest`, both files on staging with zero retries, types, lint, `repo:gates`
-- [ ] Review: three verifiers, spec and standards reviewers, separate verifier
+- [x] Review: three verifiers, spec and standards reviewers, separate verifier
 - [ ] PR to `main`; after merge and green CI: `merged` transition, `+automated -automation-candidate` on both TCs
 
 ### Risks

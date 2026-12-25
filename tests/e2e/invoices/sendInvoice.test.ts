@@ -4,7 +4,7 @@ import { expect, test } from '@TestFixture';
 
 const steps = new InvoicesSteps();
 
-// The InvoicesApi ATCs own these ids and an id decorates one method only: the annotation reports a UI failure to the same TC.
+// Declared up front, so a test that fails before its ATC starts, or that has no ATC of its own, still reports to the TC.
 function atcDetails(testId: string) {
   return { annotation: { type: 'atc', description: testId } };
 }
@@ -86,12 +86,12 @@ test.describe('SQ-459: Validate send invoice from the list', () => {
     await steps.removeCreatedData(api);
   });
 
-  test('SQ-459: should show the error toast and keep the dialog open when the send from the list is rejected', async ({ test: { api, ui } }) => {
+  test('SQ-459: should show the error toast and keep the dialog open when the send from the list is rejected', atcDetails('SQ-459'), async ({ test: { api, ui } }) => {
     const { invoice, email } = await steps.createDraftToSend(api, { email: DataFactory.createClient().email, itemCount: 1 });
     await ui.invoices.gotoFilteredBy(invoice.invoice_number);
     await ui.invoices.expectStatus(invoice.id, 'draft');
 
-    const { error } = await ui.invoices.sendFromList({
+    const { responseBody } = await ui.invoices.sendInvoiceFromList({
       invoiceId: invoice.id,
       invoiceNumber: invoice.invoice_number,
       recipientEmail: email,
@@ -100,15 +100,15 @@ test.describe('SQ-459: Validate send invoice from the list', () => {
 
     const state = await api.invoices.getSendState(invoice.id);
     expect(state.invoice).toMatchObject({ status: 'draft', sent_at: null });
-    expect(state.emailLogs.map(log => [log.status, log.error_message])).toEqual([['failed', error]]);
+    expect(state.emailLogs.map(log => [log.status, log.error_message])).toEqual([['failed', responseBody?.error]]);
   });
 
-  test('SQ-459: should show the success toast and close the dialog when the send from the list is accepted', async ({ test: { api, ui } }) => {
+  test('SQ-459: should show the success toast and close the dialog when the send from the list is accepted', atcDetails('SQ-459'), async ({ test: { api, ui } }) => {
     const { invoice, email } = await steps.createDraftToSend(api, { itemCount: 1 });
     await ui.invoices.gotoFilteredBy(invoice.invoice_number);
     await ui.invoices.expectStatus(invoice.id, 'draft');
 
-    await ui.invoices.sendFromList({
+    await ui.invoices.sendInvoiceFromList({
       invoiceId: invoice.id,
       invoiceNumber: invoice.invoice_number,
       recipientEmail: email,

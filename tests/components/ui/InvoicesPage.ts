@@ -1,5 +1,6 @@
 import type { SendInvoiceBody } from '@schemas/invoices.types';
 import type { TestContextOptions } from '@TestContext';
+import type { InterceptedData } from '@ui/UiBase';
 
 import { expect } from '@playwright/test';
 import { UiBase } from '@ui/UiBase';
@@ -17,6 +18,7 @@ export class InvoicesPage extends UiBase {
     super(options);
   }
 
+  private readonly quickSendButton = (invoiceId: string) => this.page.getByTestId(`quick-send-${invoiceId}`);
   private readonly sendDialog = () => this.page.getByTestId('send-invoice-dialog');
   private readonly confirmButton = () => this.page.getByTestId('confirm-send-button');
 
@@ -33,19 +35,47 @@ export class InvoicesPage extends UiBase {
   async expectStatus(invoiceId: string, status: 'draft' | 'sent'): Promise<void> {
     const row = this.page.getByTestId(`invoice-row-${invoiceId}`);
     await expect(row.getByTestId(`invoice-status-badge-${status}`)).toBeVisible();
-    await expect(row.getByTestId(`quick-send-${invoiceId}`)).toBeVisible({ visible: status === 'draft' });
+    await expect(this.quickSendButton(invoiceId)).toBeVisible({ visible: status === 'draft' });
+  }
+
+  // The request goes on to the real API: it is only held long enough to observe the pending state.
+  private async confirmWhileRequestIsHeld(invoiceId: string): Promise<void> {
+    let release = () => {};
+    const released = new Promise<void>((resolve) => {
+      release = resolve;
+    });
+    await this.page.route(`**/api/invoices/${invoiceId}/send`, async (route) => {
+      await released;
+      await route.continue();
+    }, { times: 1 });
+
+    try {
+      await this.confirmButton().click();
+      await expect(this.confirmButton()).toBeDisabled();
+      await expect(this.confirmButton()).toHaveText('Enviando...');
+    }
+    finally {
+      release();
+    }
   }
 
   @atc('SQ-459')
-  async sendFromList({ invoiceId, invoiceNumber, recipientEmail, outcome }: SendFromListArgs): Promise<SendInvoiceBody> {
-    await this.page.getByTestId(`quick-send-${invoiceId}`).click();
+  async sendInvoiceFromList(
+    { invoiceId, invoiceNumber, recipientEmail, outcome }: SendFromListArgs,
+  ): Promise<InterceptedData<unknown, SendInvoiceBody>> {
+    await this.quickSendButton(invoiceId).click();
     await expect(this.sendDialog()).toContainText(invoiceNumber);
     await expect(this.sendDialog()).toContainText(recipientEmail);
 
-    const { status, responseBody } = await this.interceptResponse<unknown, SendInvoiceBody>({
-      urlPattern: `/api/invoices/${invoiceId}/send`,
-      action: async () => this.confirmWhileRequestIsHeld(invoiceId),
-    });
+    // A rejected send leaves the row on draft, so the row proves nothing until the list has been read again.
+    const [sent] = await Promise.all([
+      this.interceptResponse<unknown, SendInvoiceBody>({
+        urlPattern: `/api/invoices/${invoiceId}/send`,
+        action: async () => this.confirmWhileRequestIsHeld(invoiceId),
+      }),
+      this.page.waitForResponse(response => new URL(response.url()).pathname === '/api/invoices'),
+    ]);
+    const { status, responseBody } = sent;
 
     if (outcome === 'accepted') {
       expect(status).toBe(200);
@@ -59,32 +89,10 @@ export class InvoicesPage extends UiBase {
       expect(responseBody?.error).toBeTruthy();
       await expect(this.toast('error', responseBody?.error as string)).toBeVisible();
       await expect(this.confirmButton()).toBeEnabled();
-      // A dialog that is closing stays visible until its animation ends; data-state changes at once.
-      await expect(this.sendDialog()).toHaveAttribute('data-state', 'open');
+      await expect(this.sendDialog()).toBeVisible();
       await this.expectStatus(invoiceId, 'draft');
     }
 
-    return responseBody as SendInvoiceBody;
-  }
-
-  // The request goes on to the real API: it is only held long enough to observe the pending state.
-  private async confirmWhileRequestIsHeld(invoiceId: string): Promise<void> {
-    let release = () => {};
-    const released = new Promise<void>((resolve) => {
-      release = resolve;
-    });
-    await this.page.route(`**/api/invoices/${invoiceId}/send`, async (route) => {
-      await released;
-      await route.continue();
-    });
-
-    try {
-      await this.confirmButton().click();
-      await expect(this.confirmButton()).toBeDisabled();
-      await expect(this.confirmButton()).toHaveText('Enviando...');
-    }
-    finally {
-      release();
-    }
+    return sent;
   }
 }

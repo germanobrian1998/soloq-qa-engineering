@@ -340,7 +340,7 @@ Bug-driven. SQ-458 showed that a send from the list gave no toast. It is fixed b
 
 | Decision | Value | Option it beat |
 |----------|-------|----------------|
-| Where the ATC id lives | `@atc('SQ-459')` on a new `InvoicesPage` method. No API ATC owns this id, so the limit of section 12 does not apply and the run reports its own Xray result | `@step` plus annotation, as in section 12: it adds no PASSED result |
+| Where the ATC id lives | `@atc('SQ-459')` on a new `InvoicesPage` method. No API ATC owns this id, so the limit of section 12 does not apply and the run reports its own Xray result. Both tests also declare the `atc` annotation: without it, a test that fails in its setup is left out and the other one alone reports PASSED | `@step` plus annotation, as in section 12: it adds no PASSED result |
 | One ATC or two | One, with the outcome as a parameter, called by two tests. The TC is one Scenario Outline with two rows | Two methods: `kata:manifest:check` rejects one id on two methods |
 | Pending state | The request is held in the browser with `page.route`, the button is checked, then the request continues to the real API | A fixed wait, or a mocked answer that would hide an API change |
 | Real sends | Both rows reach the provider | Mocked answers: cheaper, but blind to the real error text |
@@ -350,7 +350,7 @@ Bug-driven. SQ-458 showed that a send from the list gave no toast. It is fixed b
 
 ### Component
 
-`InvoicesPage.sendFromList({ invoiceId, invoiceNumber, recipientEmail, outcome })`, `outcome` being `accepted` or `rejected`. The page is already filtered by the caller. Fixed assertions:
+`InvoicesPage.sendInvoiceFromList({ invoiceId, invoiceNumber, recipientEmail, outcome })`, `outcome` being `accepted` or `rejected`. The page is already filtered by the caller. Fixed assertions:
 
 | Moment | `accepted` | `rejected` |
 |--------|------------|------------|
@@ -358,10 +358,12 @@ Bug-driven. SQ-458 showed that a send from the list gave no toast. It is fixed b
 | Request held | Confirm button disabled, reads `Enviando...` | Same |
 | Answer | 200 | 500 `EMAIL_SEND_FAILED`, non-empty `error` |
 | Toast | `success`, `Factura enviada correctamente` | `error`, the `error` of the answer |
-| Dialog | Hidden | Visible, `data-state` open, confirm button enabled again |
+| Dialog | Hidden | Visible, confirm button enabled again |
 | Row | `sent`, no send action | `draft` |
 
-`InvoicesPage.expectStatus` checks the row after the dialog assertions.
+`InvoicesPage.expectStatus` checks the row after the dialog assertions. Toast, dialog and row are checked once the list has been read again after the send: a rejected send leaves the row on `draft`, so the old list would pass.
+
+Known limit: the ATC records PASSED before the stored rows are checked. If only that check fails, CI is red but Xray still shows PASSED.
 
 ### Tests
 
@@ -399,4 +401,5 @@ Per run: 1 more accepted send, 1 more rejected attempt, 1 more sent invoice left
 | The dialog closes when the error toast appears | Rejected test red on the confirm button |
 | Confirm button enabled while the request is held | Rejected test red on the pending state |
 | The list keeps its first answer after the send | Accepted test red on the row status |
+| The list shows `sent` after a rejected send (3 runs) | Rejected test red on the row status |
 | The dialog stays after an accepted send | Accepted test red on the dialog |

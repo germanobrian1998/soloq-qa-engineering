@@ -1,6 +1,6 @@
 # Skill Registry (auto-generated)
 
-> Generated: `2026-12-19T14:54:52.119Z`
+> Generated: `2026-12-25T00:24:55.357Z`
 > Generator: `bun scripts/build-skill-registry.ts`
 > Protocol: `.agents/skills/agentic-qa-core/references/skill-resolver.md`
 
@@ -8,7 +8,7 @@ This file is the per-session compact-rules cache for the Skill Resolver protocol
 The orchestrator copies one or more `## Skill: <slug>` blocks below into every subagent briefing under `## Project Standards (auto-resolved)`.
 Subagents trust those compact rules and only read the full SKILL.md when explicitly instructed.
 
-Skills indexed: 31
+Skills indexed: 35
 
 ---
 ## Skill: acli
@@ -81,6 +81,7 @@ Skills indexed: 31
 - Ask before opening a how-it-works deck, because it launches the user's default browser. Open exactly one, then let them come back with questions before offering the next.
 - Prefer the published GitHub Pages URL over the local file: a project scaffolded from this boilerplate may not carry the HTML. Use the local copy offline or on explicit request.
 - Route a brand-new project through the ordered 4-phase setup path (foundation, Jira catalogs, discovery + adapt, git Strategy Setup). The joining-an-adapted-project checklist covers phase 1 only.
+- When the user creates the GitHub repository or sets up CI, recommend a **public** repository on GitHub Free and run the secret pre-flight before the first push or a switch to public (`## GitHub repository and CI secrets`). CI credentials live only in GitHub Secrets.
 - State a Jira status or transition only from `.agents/jira-workflows.json`. A status that is not in that file does not exist in the instance.
 - Library-docs questions go to Context7, troubleshooting to the `web-search` capability (a harness-level server), ticket WRITES to `/acli`, and detailed ticket READS (custom fields, ACs, ATP/ATR, comments) to the Jira sync script, whose synced `.md` is what you read.
 - Leave the stack as it is. Playwright + KATA + Allure + TypeScript + bun is locked, and KATA is Playwright-specific: a project that needs another runner should not start from this boilerplate.
@@ -88,6 +89,24 @@ Skills indexed: 31
 **Read full SKILL.md when**: walking the full 4-phase new-project setup, listing env vars or MCPs in detail, or answering which deck covers a given topic.
 
 > Source: `.agents/skills/agentic-qa-onboard/SKILL.md` · phase: `bootstrap` · kind: `workflow` · extraction strategy: A
+
+---
+
+## Skill: api-testing
+
+**Purpose**: API leg of the Triforce: the three-tool maneuver (OpenAPI MCP for the schema, api:login for the token, curl to execute), status-code matr...
+
+**Compact Rules**:
+- API testing is a three-tool maneuver: the OpenAPI MCP for the schema (read-only), `bun run api:login` for the token (written to `.auth/tokens.env`), and **curl** for authenticated requests. Never execute through the OpenAPI MCP. `source` and `curl` go in the same Bash call, because shell env vars do not persist across the agent's calls. Canon: `agentic-qa-core/references/api-testing-doctrine.md`.
+- On an unexpected 4xx or a shape mismatch, suspect schema drift (the schema is usually dev/latest and the target env may lag) before filing a bug; the doctrine has the token-freshness checks and anti-patterns.
+- Every role signs in through the app's own login only (`bun run api:login --role <role>`, or the UI form). Never obtain a session through a service-role or admin key, an admin user-management API, a server-generated magic link or reset token, a locally signed JWT or a database session row; seeding test DATA through API or DB stays allowed. A check that seems to need a shortcut is a blocker to report. Canon: `agentic-qa-core/references/browser-sessions.md` §4.
+- Never call an endpoint that sends, notifies or pushes downstream; reads and previews are fine. A project's own never-call list (`## Never-call endpoints` in `agent-project.md`) binds this leg.
+- Probe the status-code matrix per endpoint and the RLS / authorization boundary per role; record each scenario in the record format of `references/api-exploration.md` §2.5 and hand cross-layer suspicions to the UI or DB leg (§2.6).
+- Never print, paste or log a token value: reference `$API_TOKEN_<ROLE>_<ENV>` by name only.
+
+**Read full SKILL.md when**: the compact rules above are insufficient (e.g. novel scenario, debugging, or the briefing tells you to load the full skill).
+
+> Source: `.agents/skills/api-testing/SKILL.md` · phase: `unknown` · kind: `core` · source: frontmatter `compact_rules` (verbatim)
 
 ---
 
@@ -190,6 +209,23 @@ Skills indexed: 31
 
 ---
 
+## Skill: db-testing
+
+**Purpose**: DB leg of the Triforce: read-only schema discovery, state verification after an API or UI action, constraint probes, integrity sweeps and...
+
+**Compact Rules**:
+- The DB tool is `[DB_TOOL]`: the DBHub MCP on `{{DB_MCP}}` (the Supabase MCP or raw SQL are the fallback). Discover with `search_objects` before writing a query, then run `execute_sql`. Credentials stay in `.env` as `DBHUB_*`, reached through the `.env` loader's `--filter`; never open or print them. A missing value is the human's to type, then restart the session. Canon: `agentic-qa-core/references/db-testing-doctrine.md`.
+- Read first. Mutate only to set up a precondition, within the charter or the ticket's budget, and record every created row the moment it exists. Cleanup re-reads each row; a delete's response code is not proof.
+- Verify state after an API or UI action by reading the row, not by trusting the response. Check a row's own invariant, not only that it differs from another row, and compare at least 2-3 rows plus a control group before calling anything anomalous.
+- Keep data values out of reports: cite counts, ids and the query, not personal data. A finding that needs a row as evidence uses the minimum columns.
+- Seeding test DATA through the DB stays allowed; obtaining a session through a service-role key, a database session row or a signed token does not (`agentic-qa-core/references/browser-sessions.md` §4).
+
+**Read full SKILL.md when**: the compact rules above are insufficient (e.g. novel scenario, debugging, or the briefing tells you to load the full skill).
+
+> Source: `.agents/skills/db-testing/SKILL.md` · phase: `unknown` · kind: `core` · source: frontmatter `compact_rules` (verbatim)
+
+---
+
 ## Skill: edd
 
 **Purpose**: Evidence-Driven Delivery doctrine: the agent commits, pushes and merges on its own once the project's required evidence passes.
@@ -263,6 +299,7 @@ Skills indexed: 31
 - Mutate only to set up a precondition, within the charter's budget. Record every created row in `created_rows` the moment it exists; cleanup re-reads each one (a delete's response code is not proof).
 - A person signs every write: each bug (`sprint-testing/references/reporting-templates.md` §1, gate §1.12, classified per `defect-management-doctrine.md` Part 1), each coverage Tech Story (`discovery-driven-doctrine.md` §3), each module-context write. This skill creates no Test and scores no ROI.
 - Evidence that reaches a person goes through the `evidence-artifact` skill; raw captures stay in the session `evidence/` until a coverable exists.
+- A surface is explored through its capability skill, never re-described here: `ui-testing`, `api-testing` and `db-testing` always; `mobile-testing`, `data-quality-testing`, `performance-testing` and `security-testing` only when `capabilities:` in `.agents/project.yaml` lists them. The charter names which surfaces apply, each Recon agent loads only the skill of its surface, and a capability the project did not declare is stated as `not enabled`, never silently dropped. A performance surface runs only a smoke profile against a target authorised for load; any heavier load needs a workload budget a person approved in the charter.
 - On any subagent failure, stop, report which surface or finding failed, and offer retry, skip-surface or abort. A skipped surface is recorded as "not covered this round", never dropped silently. A skill that itself broke is reported upstream per `agentic-qa-core/references/upstream-feedback.md`.
 
 **Read full SKILL.md when**: starting a round cold, resuming a session, or handling a sweep, a tie-break or a Handoff not covered by the rules above.
@@ -335,6 +372,27 @@ Skills indexed: 31
 **Read full SKILL.md when**: opening or merging a PR, running Strategy Setup, resolving a specific conflict type, picking a base branch or branch prefix for an unfamiliar strategy, or setting up an isolated worktree.
 
 > Source: `.agents/skills/git-flow-master/SKILL.md` · phase: `implementation` · kind: `workflow` · extraction strategy: A
+
+---
+
+## Skill: harness-diagrammer-tool
+
+**Purpose**: Map how a repo's agent harness decides whether a change ships, with proof for every arrow.
+
+**Compact Rules**:
+- Run the scan through the bundled CLI only: `bun .agents/skills/harness-diagrammer-tool/scripts/cli.ts scan [--repo <dir>] [--rev <rev>] [--out <home>] [--include-inferred]`. It reads tracked blobs at a pinned commit through `git`, so the working tree, untracked files and `.env*` are never read.
+- Output goes to `~/.harness-map/<repo>/<revision>/` (`HARNESS_MAP_HOME` or `--out` moves the home). The CLI refuses a home inside the scanned checkout, because a scan must never change what it scans.
+- Show only arrows that resolve to pinned `path:lines` evidence. `cli.ts verify <graph.json> --repo <dir>` re-checks that. An arrow you cannot ground is a gap or an `inferred` link, never a visible claim.
+- Keep `inferred` links hidden unless the person asks. Never write `observed`: that status is reserved for run evidence, which the scan does not read.
+- Never add a repo-specific file name to the extractor. Discover it from the tree, and report a gap only for a harness the project declares and has no tracked file for.
+- Report a declared MCP server as disconnected unless a tracked skill or agent lists its tools. Declared is not called.
+- Say that a check blocks the merge only when a tracked file calls it required. GitHub holds the real setting, so keep the "not confirmed" note next to the claim.
+- Narrate from `graph.json` and `diagram.md` only. Quote `purpose`, `condition` and the evidence lines, and name every gap you leave out of the story.
+- Never copy GitDiagram prompts, artwork or code. This tool is an independent design that borrows only the idea of a reviewed graph with source links.
+
+**Read full SKILL.md when**: the compact rules above are insufficient (e.g. novel scenario, debugging, or the briefing tells you to load the full skill).
+
+> Source: `.agents/skills/harness-diagrammer-tool/SKILL.md` · phase: `unknown` · kind: `utility` · extraction strategy: A
 
 ---
 
@@ -554,6 +612,7 @@ Skills indexed: 31
 - Persist `RUN_ID` the moment the trigger returns, so resume re-attaches to a live run instead of re-triggering CI.
 - Check a failure's history before marking it REGRESSION; skipping that is the most common misclassification. A first-ever failure with no history is NEW TEST, unverified, not a regression.
 - Classify every failure into exactly one of KNOWN-BLOCKED / KNOWN ISSUE / ENVIRONMENT / NEW TEST / FLAKY / REGRESSION, and give severity on a separate axis (a FLAKY test on checkout is still CRITICAL). Classification fails closed: every class but REGRESSION cites its evidence (the `@blocked:{BUG-KEY}` marker; a ticket created BEFORE the run; the matching log line plus the other failures on that host; the empty history query; the ids and results of at least 5 runs on an unchanged build). No citation, or a ticket this session filed, means REGRESSION.
+- A load or latency objective that `sprint-testing` recorded in an ATP as handed to this skill is run here through `performance-testing` (k6, opt-in: `capabilities:` lists `performance`), only against an environment authorised for load; when it cannot run, the report lists it as not verified.
 - Exclude `@blocked:{BUG-KEY}` tests from the gating pass-rate and report their count with each blocking key. They are parked behind a bug that is already filed: never REGRESSION, never a new bug.
 - Use ENVIRONMENT only with evidence. Many unrelated tests failing on one host is environment; one test failing on an endpoint other tests reach fine is more likely a REGRESSION.
 - Call a test FLAKY only with at least 5 runs of history. With fewer, label the failure INSUFFICIENT HISTORY and count it as REGRESSION for the verdict (fail-closed), then re-evaluate on the next run. When several classes match, the order is KNOWN-BLOCKED > KNOWN ISSUE > ENVIRONMENT > NEW TEST > FLAKY > REGRESSION: FLAKY wins only with its citation, and REGRESSION is what is left.
@@ -607,19 +666,19 @@ Skills indexed: 31
 
 ## Skill: shift-left-testing
 
-**Purpose**: Shift-left QA: refine acceptance criteria on a batch of backlog Stories before they enter a sprint.
+**Purpose**: Shift-left QA: refine acceptance criteria on a batch of PO-refined Stories (Shift-Left QA status) before they enter a sprint.
 
 **Compact Rules**:
 - ACs are the floor. Push past the happy path and surface the boundaries, exceptions, states and anomalies the Story is silent on.
 - 1:N is the default: a non-trivial AC implies several outlines (valid partition, each distinct invalid input, boundaries, states). One outline for an AC needs a written "trivially atomic" justification.
 - Tag each gap to a technique: ranges to BVA, status or lifecycle fields to State-Transition, two or more interacting conditions to Decision Table, three or more combinable factors to Pairwise.
 - A refined AC (Given/When/Then) is the business assertion; the outline (`Should <behavior> <condition>`) is its exploration. Keep them distinct.
-- Stories only, in Backlog, Shift-Left QA or Ready For Dev. Bugs are reactive and have no upstream ACs.
+- Stories only, in Shift-Left QA. Ready For Dev only to refresh a Story that already carries `shift-left-reviewed`. A Story in Backlog is never a candidate, in JQL or explicit-ID mode: the PO's story refinement (`/product-management` workflow D) is what moves it to Shift-Left QA, and this skill never fires that move. Bugs are reactive and have no upstream ACs.
 - The output is refined ACs, gap and ambiguity questions, the pre-sprint ATP in `{{jira.acceptance_test_plan}}` (outline names and a coverage estimate; no test code, no execution, no Test Plan item, which `/sprint-testing` Stage 1 creates from the field), the closed `[QA] Shift-Left Review` subtask and the batch report.
 - Each accepted Story gets a `[QA] Shift-Left Review` subtask: find or create it in Phase 1 with assignee = self (`create` lands it in `{{jira.status.subtask.active}}`), close it in Phase 3 with `{{jira.transition.subtask.complete}}` (to `{{jira.status.subtask.close}}`). Its status names are `ACTIVE` and `Close`. Long annotations go on the subtask to keep the Story clean. No subtask work type in `.agents/jira-workflows.json` means skip with a warning, never block.
 - Phase 2 is the heart of the skill: edge cases, ambiguities and gaps the Story leaves out. They reach PO and Dev as questions and as derived outlines.
 - On first QA pickup set `qa_assignee` to self, read before writing, never overwriting an existing owner (`defect-management-doctrine.md` Part 2).
-- On completion add the label `shift-left-reviewed` and transition Backlog to Shift-Left QA to Ready For Dev.
+- On completion add the label `shift-left-reviewed` and transition Shift-Left QA to Ready For Dev.
 - AI Effort is binding: in Phase 3 set `{{jira.ai_effort}}` (Low / Medium / High) on every refined Story with `references/ai-effort-checklist.md`. It sizes the whole item in an agentic workflow, implementing and verifying it, never a time or token forecast. `High` only warns: the handoff comment says the Story may need splitting, and it still moves to Ready For Dev. A PO may split and re-refine; the agent never splits or creates Stories. Whoever resolves a split may add one optional label (`split-accepted`, `split-edited`, `split-rejected`). With the field absent, write a structured `## AI Effort` comment, never block. DTU and QTU (`{{jira.development_token_usage}}`, `{{jira.quality_token_usage}}`) are written later by dev and QA, never here.
 - Each interview step has a path for runs with nobody at the keyboard (`## With nobody at the keyboard`): record the questions and continue.
 - A Story's PO/Dev questions are researched and, when decided, verified before anyone is asked, and every one is recorded in the Story's single `## Open Questions` comment through `bun run jira:questions`; a blocking question still open keeps the Story out of Ready For Dev (`references/question-ledger.md`). QA authors no product ruling: an unanswered product question escalates.
@@ -678,6 +737,8 @@ Skills indexed: 31
 - Bugs run the veto, triage and risk-score decision tree before any ATP is written.
 - Stage 1's Shift-Left short-circuit is fail-closed: the `shift-left-reviewed` and dated labels alone run the full flow. Phases 1-3 are skipped only on cited evidence: a pre-sprint ATP body in the synced `acceptance-test-plan.md` (or its `## Acceptance Test Plan (ATP)` fallback comment), a dated label under 30 days old, and refined ACs that still match the Story. Stage 1 writes neither those labels nor that field before the check (`references/acceptance-test-planning.md` §0.0).
 - Execution is a smoke pass first, then trifuerza (UI/API/DB) exploration; capture evidence under the PBI folder.
+- The trifuerza legs are capability skills, loaded by this stage and never re-implemented here: `ui-testing` for the UI leg, `api-testing` for the API leg, `db-testing` for the DB leg. A full-stack ticket loads all three, in the Triforce order for its feature type, after the smoke test passes; a surface Stage 1 triaged out loads none. The legs' mechanics (sessions, the API maneuver, DBHub, edge cases, evidence capture) live in those skills and their references.
+- Opt-in capabilities compose only when `capabilities:` in `.agents/project.yaml` lists them: `data-quality-testing` when the ticket changes a data rule or a population a rule watches, `mobile-testing` when it changes a native screen, `security-testing` (its passive HTTP checks) when it changes a route, a session or an access rule. `performance-testing` is non-functional and is never run by this skill: a performance objective in an AC is recorded in the ATP as handed to `regression-testing`, for a higher environment that is authorised for load.
 - A TC is PASSED or FAILED only when observed in the environment its precondition names; a unit test, green CI, a code read or another environment leaves it NOT RUN. NOT RUN runs the blocking ladder (preflight and recreate, then QA defers an external cause with a follow-up task, then developers, then the owner if unsure or when a non-external block leaves nothing to try) and is never recorded FAILED. A confirmed FAIL is reported at once with the BLOCKED cases listed; an open BLOCKED gates the sign-off only. Canon: `agentic-qa-core/references/discovery-driven-doctrine.md` §5.
 - Stage 1: a case that needs a precondition another person owes (a developer who must run a sync or a worker) is requested then: one comment on the Story naming the cases, the person and the date needed, read back and noted under the case, so a later deferral can show it was asked for in time (a routine without a covering brief posts nothing and reports `not requested`). Canon: `sprint-testing/references/acceptance-test-planning.md` §"Request the preconditions other people owe".
 - Before any case is written BLOCKED or DEFERRED (execution), run the unblock preflight `sprint-testing/references/preflight-gate.md`: scope test (out of scope is DROPPED with one ATR line, never deferred), false-block guard, self-unblock through data, then the external test. DEFER only on an external cause with an evidence pointer per attempt; keep the preflight record on the case. A precondition requested late is posted with a needed-by date (when this Story's execution must finish); the case stays BLOCKED until it passes, then rerun the preflight before dispatching Reporting; not posted, it stays BLOCKED.
@@ -708,7 +769,7 @@ Skills indexed: 31
 
 ## Skill: test-automation
 
-**Purpose**: Plan, write and review KATA tests on Playwright and TypeScript, or explain existing automated tests read-only.
+**Purpose**: Plan, write and review KATA tests on Playwright and TypeScript (UI, API, mobile via Appium), or explain existing ones read-only.
 
 **Compact Rules**:
 - Critical Rule #18, no comments in code by default: new and edited code carries no comments except a toolchain directive (`eslint-disable-next-line <rule> -- <reason>`, `@ts-expect-error`, `LINT.IfChange`/`LINT.ThenChange`) or one line of WHY the code cannot express and a reader would otherwise get wrong. No JSDoc blocks, section banners, narrated steps or example TODOs; teaching goes to docs and decks. Put this rule in component 7 of every briefing that writes tests or components.
@@ -721,6 +782,7 @@ Skills indexed: 31
 - A TC reaches `automated` (labels `+automated -automation-candidate`) only when its code is on the production branch (`git_strategy.branches.production`). A merge into an integration branch or a suite trunk is not `automated`. Canon: `agentic-qa-core/references/discovery-driven-doctrine.md` §6.
 - Fixtures: API-only uses `{ api }` (no browser), UI-only `{ ui }`, hybrid `{ test }`. An ATC never calls another ATC; a reusable chain goes in a Steps module. At most 2 positional params (3+ take an object param). Locators stay inline until 2+ uses. Imports go through aliases, never relative paths. Public methods fail fast; utilities fail silently (return null).
 - Check `kata-manifest.json` before adding a component or an ATC (the anti-duplication gate).
+- This skill owns KATA TypeScript on Playwright Test: UI, API and, when `capabilities:` lists `mobile`, native screens through Appium with WebdriverIO as the client inside Playwright Test (`mobile-testing` holds the device and session specifics; the ATC rules stay here). Performance scripts (k6) and data-quality suites (Great Expectations, Python with uv) are not KATA test code: they route to `performance-testing` and `data-quality-testing`, whose own folders, runtimes and outcomes (`capabilities/_contract/`) are separate. Never put k6 or GX code under `tests/`.
 - Mode comes from `$ARGUMENTS` (see Mode routing): `explain` or `automate`; ask when it could be either.
 - Before a step that uses a declared MCP capability (`metadata.requires_capabilities`: `db`, `api-schema`), run the point-of-use check in `agentic-qa-core/references/preflight-gate.md` §8: when no available tool provides it, stop and name the capability and how to enable it. No silent fallback.
 - Review runs on two axes besides the three verifiers: spec compliance and standards, checked by separate subagents, with a lying-test check on every new assertion (Phase 3).
@@ -776,6 +838,24 @@ Skills indexed: 31
 **Read full SKILL.md when**: the compact rules above are insufficient (e.g. novel scenario, debugging, or the briefing tells you to load the full skill).
 
 > Source: `.agents/skills/test-framework-adaptation/SKILL.md` · phase: `unknown` · kind: `workflow` · extraction strategy: A
+
+---
+
+## Skill: ui-testing
+
+**Purpose**: UI leg of the Triforce: drive and verify the web app with playwright-cli, per role and per ticket, with edge cases, DevTools observation...
+
+**Compact Rules**:
+- UI work runs through `[AUTOMATION_TOOL]`, which is the `playwright-cli` skill and the only browser path. One named in-memory session per ticket (`-s=<KEY>`), one session per role (`-s=<KEY>-admin`). `close` every session before reporting and prove it with `playwright-cli list`. Canon: `agentic-qa-core/references/browser-sessions.md`.
+- The app's login comes from the role's state file (`open`, then `state-load <repo>/.auth/<env>-<role>.json`, then `goto`), never from a login typed inside the exploration session. A missing file, or a login page after `goto`, means producing the file first. Check `testing.browser.pair_mode` in `.agents/project.yaml` before the first session of the project (`null` = ask once).
+- Every role signs in through the app's own login only (UI form to `.auth/<env>-<role>.json`, or `bun run api:login --role <role>`). Never obtain a session through a service-role or admin key, an admin user-management API, a server-generated magic link or reset token, a locally signed JWT or a database session row; seeding test DATA through API or DB stays allowed. A check that seems to need a shortcut is a blocker to report. Canon: `agentic-qa-core/references/browser-sessions.md` §4.
+- Every capture command gets an explicit destination path that resolves to the ticket's `evidence/` folder; screenshots need the full path in `--filename` because `outputDir` does not apply to `.png`. Canon: `agentic-qa-core/references/evidence-conventions.md` §1 Bucket B and §5.
+- A UI check that shows wrong data goes to the DB leg (`db-testing`); a button that fires a non-2xx request goes to the API leg (`api-testing`). Console red entries and network 4xx / 5xx rows are findings even when the page looks fine, because the UI can mask an API failure.
+- A visual or positional finding is annotated (`bug-screenshot-annotation`) before filing; a purely textual finding skips it.
+
+**Read full SKILL.md when**: the compact rules above are insufficient (e.g. novel scenario, debugging, or the briefing tells you to load the full skill).
+
+> Source: `.agents/skills/ui-testing/SKILL.md` · phase: `unknown` · kind: `core` · source: frontmatter `compact_rules` (verbatim)
 
 ---
 

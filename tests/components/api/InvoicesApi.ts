@@ -3,12 +3,17 @@ import type {
   CreatedInvoice,
   CreateInvoiceBody,
   CreateInvoiceRequest,
+  EmailLogRow,
   GetInvoiceResponse,
   InvoiceErrorResponse,
+  InvoiceEventRow,
+  InvoiceRow,
   InvoiceWithDetails,
   ListInvoicesBody,
   ListInvoicesQuery,
   RecordPaymentRequest,
+  SendInvoiceBody,
+  SendInvoicePayload,
 } from '@schemas/invoices.types';
 import type { TestContextOptions } from '@TestContext';
 
@@ -19,42 +24,7 @@ import { ApiBase } from '@api/ApiBase';
 import { expect, test } from '@playwright/test';
 import { atc, step } from '@utils/decorators';
 
-// Hand-written: the OpenAPI spec declares `{ success, message }` for this route, which it does not return.
-export interface SendInvoiceBody extends Partial<InvoiceErrorResponse> {
-  data?: {
-    id: string
-    invoice_number: string
-    status: string
-    sent_at: string | null
-    email_message_id?: string
-  }
-  code?: string
-}
-
-export type SendInvoicePayload = Record<string, never>;
-
 export type SendResult = [APIResponse, SendInvoiceBody, SendInvoicePayload];
-
-export interface InvoiceRow {
-  status: string
-  sent_at: string | null
-  deleted_at: string | null
-}
-
-export interface EmailLogRow {
-  id: string
-  status: string
-  recipient_email: string
-  resend_message_id: string | null
-  attachment_name: string | null
-  attachment_size_bytes: number | null
-  error_message: string | null
-}
-
-export interface InvoiceEventRow {
-  id: string
-  event_type: string
-}
 
 export interface InvoiceResidue {
   id: string
@@ -71,6 +41,13 @@ export interface ListOwnInvoicesArgs {
   query: ListInvoicesQuery
   ownerId: string
   ownInvoiceId: string
+  foreignInvoiceId: string
+  foreignOwnerToken: string
+}
+
+export interface ListForeignClientArgs {
+  query: Pick<ListInvoicesQuery, 'search'>
+  foreignClientId: string
   foreignInvoiceId: string
   foreignOwnerToken: string
 }
@@ -459,6 +436,29 @@ export class InvoicesApi extends ApiBase {
     expect(foreign.invoice.deleted_at).toBeNull();
 
     return pages;
+  }
+
+  @atc('SQ-447')
+  async listNothingForForeignClient(
+    { query, foreignClientId, foreignInvoiceId, foreignOwnerToken }: ListForeignClientArgs,
+  ): Promise<[APIResponse, ListInvoicesBody]> {
+    const [response, body] = await this.listInvoices({ ...query, clientId: foreignClientId });
+
+    expect(response.status()).toBe(200);
+    expect(body).toEqual({
+      data: [],
+      pagination: { page: 1, limit: DEFAULT_PAGE_SIZE, total: 0, totalPages: 0 },
+    });
+
+    const [unknownResponse, unknownBody] = await this.listInvoices({ ...query, clientId: randomUUID() });
+    expect(unknownResponse.status()).toBe(200);
+    expect(unknownBody).toEqual(body);
+
+    const foreign = await this.getSendState(foreignInvoiceId, foreignOwnerToken);
+    expect(foreign.invoice.status).toBe('draft');
+    expect(foreign.invoice.deleted_at).toBeNull();
+
+    return [response, body];
   }
 
   // The query must select exactly the invoices of expectedIds, which come in the expected order.

@@ -42,7 +42,7 @@
 | Decision | Value | Rationale |
 |----------|-------|-----------|
 | Component | Extend `tests/components/api/InvoicesApi.ts` | Same resource; no new Api component |
-| Steps | New `tests/components/steps/InvoicesSteps.ts`, `createDraftsForTwoUsers({ api, otherApi })` and `createDraftsToSort(api)` | The SQ-393 setup runs 6 ATCs and the SQ-371 setup runs 7, and `kata-architecture.md` section 8 makes 5 or more a Step. The test instantiates it; it is not registered in a fixture and has no `@atc` |
+| Steps | New `tests/components/steps/InvoicesSteps.ts`, `createDraftsForTwoUsers({ api, otherApi, testKey })` and `createDraftsToSort(api)` | The SQ-393 setup runs 6 ATCs and the SQ-371 setup runs 7, and `kata-architecture.md` section 8 makes 5 or more a Step. The test instantiates it; it is not registered in a fixture and has no `@atc` |
 | Fixture | `{ api }` | No browser, so no session cookie can authenticate SQ-399 |
 | Test file | `tests/integration/invoices/sortInvoices.test.ts` | verbFeature |
 | User B | A second `new ApiFixture({ request: api.request })` (lint rule `kata/no-raw-page-in-spec` forbids `request` in a spec; `api.request` is the fixture's own guarded context), logged in with `otherApi.auth.authenticateSuccessfully(config.testUserB)` | See below |
@@ -88,7 +88,7 @@ SQ-279 is `POST /invoices/{id}/send` without a session and asserts that nothing 
 |-----------|--------|---------|-------------|
 | InvoicesApi | `listInvoices(query)` | `[APIResponse, ListInvoicesBody]` | One page |
 | InvoicesApi | `listEveryInvoicePage(query)` | `[APIResponse, ListInvoicesBody][]` | `limit=50`, page 1 to its `totalPages`; stops after page 1 when that answer has no pagination |
-| InvoicesSteps | `createDraftsForTwoUsers({ api, otherApi })` | `{ prefix, ownerId, ownInvoiceId, foreignInvoiceId, foreignOwnerToken }` | Setup of SQ-393: A's draft, B's login, B's two drafts |
+| InvoicesSteps | `createDraftsForTwoUsers({ api, otherApi, testKey })` | `{ prefix, ownerId, ownClientId, ownInvoiceId, foreignClientId, foreignInvoiceId, foreignOwnerToken }` | Setup of SQ-393 and SQ-447 (SQ-410): A's draft, B's login, B's two drafts |
 | InvoicesSteps | `createDraftsToSort(api)` | `{ clientId, prefix, ids }` | Setup of SQ-371: one client and six drafts, one after the other. Throws when they do not share one issue date |
 
 The existing `getSendState(invoiceId, authToken)` helper reads A's draft inside SQ-393, as SQ-278 does.

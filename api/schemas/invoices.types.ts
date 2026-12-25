@@ -42,3 +42,38 @@ export interface ListInvoicesBody extends Partial<InvoiceErrorResponse> {
     totalPages: number
   }
 }
+
+// Hand-written: the OpenAPI spec declares `{ success, message }` for this route, which it does not return.
+export interface SendInvoiceBody extends Partial<InvoiceErrorResponse> {
+  data?: {
+    id: string
+    invoice_number: string
+    status: string
+    sent_at: string | null
+    email_message_id?: string
+  }
+  code?: string
+}
+
+export type SendInvoicePayload = Record<string, never>;
+
+export interface InvoiceRow {
+  status: string
+  sent_at: string | null
+  deleted_at: string | null
+}
+
+export interface EmailLogRow {
+  id: string
+  status: string
+  recipient_email: string
+  resend_message_id: string | null
+  attachment_name: string | null
+  attachment_size_bytes: number | null
+  error_message: string | null
+}
+
+export interface InvoiceEventRow {
+  id: string
+  event_type: string
+}

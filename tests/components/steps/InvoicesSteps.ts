@@ -1,7 +1,10 @@
 import type { ApiFixture } from '@ApiFixture';
+import type { Client, CreateClientRequest } from '@schemas/clients.types';
+import type { CreatedInvoice } from '@schemas/invoices.types';
 
 import { randomUUID } from 'node:crypto';
 
+import { test } from '@playwright/test';
 import { TestContext } from '@TestContext';
 
 export interface TwoUserFixtures {
@@ -18,6 +21,13 @@ export interface TwoUserDrafts {
   foreignClientId: string
   foreignInvoiceId: string
   foreignOwnerToken: string
+}
+
+export interface DraftToSend {
+  client: Client
+  clientPayload: CreateClientRequest
+  invoice: CreatedInvoice
+  email: string
 }
 
 export type DraftLetter = 'A' | 'B' | 'C' | 'D' | 'E' | 'F';
@@ -40,6 +50,39 @@ const DRAFTS_TO_SORT: { letter: DraftLetter, total: number, dueInDays: number }[
 const DAY_MS = 86_400_000;
 
 export class InvoicesSteps extends TestContext {
+  // Staging Resend accepts `delivered+<label>@resend.dev` and rejects example.com; the label keeps each client email unique.
+  deliverableEmail(): string {
+    return `delivered+sq42-${randomUUID().slice(0, 8)}@resend.dev`;
+  }
+
+  async createDraftToSend(
+    api: ApiFixture,
+    { email = this.deliverableEmail(), itemCount = 2 }: { email?: string, itemCount?: number } = {},
+  ): Promise<DraftToSend> {
+    const [, client, clientPayload] = await api.clients.createClientSuccessfully(this.data.createClient({ email }));
+    const payload = this.data.createInvoice({
+      clientId: client.id,
+      // The default can fall on today, and a sent invoice past due shows as overdue.
+      dueDate: new Date(Date.now() + 30 * DAY_MS).toISOString().slice(0, 10),
+    });
+    const [, invoice] = await api.invoices.createInvoiceSuccessfully({
+      ...payload,
+      items: payload.items?.slice(0, itemCount),
+    });
+    return { client, clientPayload, invoice, email };
+  }
+
+  async removeCreatedData(api: ApiFixture): Promise<void> {
+    const { annotations } = test.info();
+    for (const { id, reason } of await api.invoices.keepUndeletableAsResidue()) {
+      annotations.push({ type: 'residue', description: `invoice ${id} ${reason}` });
+    }
+    for (const failure of [...await api.invoices.cleanup(), ...await api.clients.cleanup()]) {
+      console.warn(`Teardown: ${failure}`);
+      annotations.push({ type: 'teardown-failure', description: failure });
+    }
+  }
+
   // Both fixtures come from the caller, so its teardown reaches user B's rows even when this setup throws.
   async createDraftsForTwoUsers({ api, otherApi, testKey }: TwoUserFixtures): Promise<TwoUserDrafts> {
     if (!api.authToken) {

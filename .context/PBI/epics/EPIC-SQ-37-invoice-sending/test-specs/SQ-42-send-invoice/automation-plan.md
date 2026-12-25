@@ -149,8 +149,8 @@ Everything is **Generate**: a send is irreversible, so no existing invoice may b
 ### Data helper and types
 
 - `sendInvoiceEmail.test.ts`: local `deliverableEmail()` returns the labelled `resend.dev` address, passed as the `email` override of `DataFactory.createClient`. `DataFactory` does not change.
-- `tests/components/api/InvoicesApi.ts`: `InvoiceRow`, `EmailLogRow`, `InvoiceEventRow`, `InvoiceResidue`, `InvoiceSendState`, `SendInvoiceBody` (200 data plus `error?`, `code?`), `SendInvoicePayload`, `SendResult`.
-- `api/schemas/invoices.types.ts`: `RecordPaymentRequest`, from the generated OpenAPI type.
+- `tests/components/api/InvoicesApi.ts`: `InvoiceResidue`, `InvoiceSendState`, `SendResult`.
+- `api/schemas/invoices.types.ts`: `RecordPaymentRequest`, from the generated OpenAPI type, and the hand-written `InvoiceRow`, `EmailLogRow`, `InvoiceEventRow`, `SendInvoiceBody` (200 data plus `error?`, `code?`) and `SendInvoicePayload`.
 
 ### Quota per run
 

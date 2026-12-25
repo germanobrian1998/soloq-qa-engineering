@@ -29,7 +29,7 @@ async listOwnInvoicesOnly(
 
 1. Assert `config.testUserB.email` differs from `config.testUser.email`.
 2. `otherApi = new ApiFixture({ request: api.request })`, assigned before the setup so that teardown can reach it.
-3. `new InvoicesSteps().createDraftsForTwoUsers({ api, otherApi })`:
+3. `new InvoicesSteps().createDraftsForTwoUsers({ api, otherApi, testKey: 'SQ393' })`:
    - as A (`api`): client and draft `<prefix>-A`;
    - as B (`otherApi`): `authenticateSuccessfully(config.testUserB)`, then `otherApi.setAuthToken(...)` (the ATC sets the token on `auth` only), one client, draft `<prefix>-B`, and a second draft for the same client under another random `SQ393-` prefix.
 4. `otherApi.invoices.listOwnInvoicesOnly({ query, ...drafts })`.

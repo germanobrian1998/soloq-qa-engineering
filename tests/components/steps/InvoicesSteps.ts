@@ -7,12 +7,15 @@ import { TestContext } from '@TestContext';
 export interface TwoUserFixtures {
   api: ApiFixture
   otherApi: ApiFixture
+  testKey: string
 }
 
 export interface TwoUserDrafts {
   prefix: string
   ownerId: string
+  ownClientId: string
   ownInvoiceId: string
+  foreignClientId: string
   foreignInvoiceId: string
   foreignOwnerToken: string
 }
@@ -38,11 +41,11 @@ const DAY_MS = 86_400_000;
 
 export class InvoicesSteps extends TestContext {
   // Both fixtures come from the caller, so its teardown reaches user B's rows even when this setup throws.
-  async createDraftsForTwoUsers({ api, otherApi }: TwoUserFixtures): Promise<TwoUserDrafts> {
+  async createDraftsForTwoUsers({ api, otherApi, testKey }: TwoUserFixtures): Promise<TwoUserDrafts> {
     if (!api.authToken) {
       throw new Error('User A has no token: the api-setup project must run first');
     }
-    const prefix = this.uniquePrefix('SQ393');
+    const prefix = this.uniquePrefix(testKey);
 
     const [, foreignClient] = await api.clients.createClientSuccessfully(this.data.createClient());
     const [, foreignInvoice] = await api.invoices.createInvoiceSuccessfully(
@@ -57,13 +60,15 @@ export class InvoicesSteps extends TestContext {
     );
     // A search by prefix must leave this draft out, which exposes a search that is ignored.
     await otherApi.invoices.createInvoiceSuccessfully(
-      this.data.createInvoice({ clientId: ownClient.id, invoiceNumber: `${this.uniquePrefix('SQ393')}-B` }),
+      this.data.createInvoice({ clientId: ownClient.id, invoiceNumber: `${this.uniquePrefix(testKey)}-B` }),
     );
 
     return {
       prefix,
       ownerId: session.user.id,
+      ownClientId: ownClient.id,
       ownInvoiceId: ownInvoice.id,
+      foreignClientId: foreignClient.id,
       foreignInvoiceId: foreignInvoice.id,
       foreignOwnerToken: api.authToken,
     };

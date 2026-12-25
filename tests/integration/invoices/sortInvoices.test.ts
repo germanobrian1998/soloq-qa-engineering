@@ -116,7 +116,7 @@ test.describe('SQ-247: Validate invoice list sorting', () => {
     test(`SQ-393: should return only the own invoices when another user requests the same sorted list with ${label}`, atcDetails('SQ-393'), async ({ api }) => {
       expect(config.testUserB.email).not.toBe(config.testUser.email);
       otherApi = new ApiFixture({ request: api.request });
-      const { prefix, ...drafts } = await new InvoicesSteps().createDraftsForTwoUsers({ api, otherApi });
+      const { prefix, ...drafts } = await new InvoicesSteps().createDraftsForTwoUsers({ api, otherApi, testKey: 'SQ393' });
 
       await otherApi.invoices.listOwnInvoicesOnly({ query: buildQuery(prefix), ...drafts });
     });

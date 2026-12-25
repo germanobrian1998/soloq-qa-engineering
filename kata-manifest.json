@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-25T03:25:52.670Z",
+  "generatedAt": "2026-12-25T04:01:13.329Z",
   "components": {
     "api": [
       {
@@ -127,6 +127,18 @@
     ],
     "ui": [
       {
+        "name": "InvoiceDetailPage",
+        "file": "InvoiceDetailPage.ts",
+        "relativePath": "tests/components/ui/InvoiceDetailPage.ts",
+        "atcs": []
+      },
+      {
+        "name": "InvoicesPage",
+        "file": "InvoicesPage.ts",
+        "relativePath": "tests/components/ui/InvoicesPage.ts",
+        "atcs": []
+      },
+      {
         "name": "LoginPage",
         "file": "LoginPage.ts",
         "relativePath": "tests/components/ui/LoginPage.ts",
@@ -151,16 +163,18 @@
       "file": "InvoicesSteps.ts",
       "relativePath": "tests/components/steps/InvoicesSteps.ts",
       "methods": [
+        "createDraftToSend",
         "createDraftsForTwoUsers",
-        "createDraftsToSort"
+        "createDraftsToSort",
+        "removeCreatedData"
       ]
     }
   ],
   "summary": {
-    "totalComponents": 4,
+    "totalComponents": 6,
     "totalATCs": 22,
     "apiComponents": 3,
-    "uiComponents": 1,
+    "uiComponents": 3,
     "stepsModules": 1
   }
 }

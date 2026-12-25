@@ -37,7 +37,7 @@ Log and event insert errors are swallowed by the route (it still answers 200), s
 | Component | Extend `tests/components/api/InvoicesApi.ts` | Same resource; manifest rule is extend, not duplicate. No new component |
 | Fixture | `{ api }` | No browser. `InvoicesApi` and `ClientsApi` are already registered; `ApiFixture.ts` does not change |
 | Test file | `tests/integration/invoices/sendInvoiceEmail.test.ts` | verbFeature |
-| Preconditions | Inline, with a file-local function for "client + draft" | No Steps module: the chain is two ATCs and lives in one file |
+| Preconditions | `InvoicesSteps.createDraftToSend` and `removeCreatedData` | Shared with the E2E file since section 12 |
 | Row assertions | Supabase PostgREST with the caller's own access token and anon key | See below |
 | Second user | `config.testUserB` | See below |
 | Trace | `test.use({ trace: 'off' })` | The file types user B's password |
@@ -148,7 +148,7 @@ Everything is **Generate**: a send is irreversible, so no existing invoice may b
 
 ### Data helper and types
 
-- `sendInvoiceEmail.test.ts`: local `deliverableEmail()` returns the labelled `resend.dev` address, passed as the `email` override of `DataFactory.createClient`. `DataFactory` does not change.
+- `InvoicesSteps.deliverableEmail()` returns the labelled `resend.dev` address, passed as the `email` override of `DataFactory.createClient`. `DataFactory` does not change.
 - `tests/components/api/InvoicesApi.ts`: `InvoiceResidue`, `InvoiceSendState`, `SendResult`.
 - `api/schemas/invoices.types.ts`: `RecordPaymentRequest`, from the generated OpenAPI type, and the hand-written `InvoiceRow`, `EmailLogRow`, `InvoiceEventRow`, `SendInvoiceBody` (200 data plus `error?`, `code?`) and `SendInvoicePayload`.
 
@@ -248,3 +248,79 @@ One commit per box. Phase 2 writes no comments in code except a toolchain direct
 - SQ-268 (2026-12-22, after the Phase 3 staging run returned [200, 400]): the losing request may answer 409 ALREADY_SENT or 400 (non-draft); AC7.2 only requires a non-success answer. Exactly one email and one sent event stay mandatory. The TC Gherkin and title in Jira follow.
 - Phase 3 review fixes approved in one batch: POST methods return [response, body, payload], both generics declared, SQ-281/SQ-269/SQ-278/SQ-258 assertions tightened, helpers above ATCs, scoped log count, SQ-272 asserts the code only.
 - Review round 3 fixes approved (2026-12-22): SQ-258, SQ-269 and SQ-277 declare the `atc` annotation on every variant; the SQ-278 comparison with an unknown id moves inside its ATC; SQ-278 counts user B's own email logs instead of reading the owner's; SQ-281 is retitled to "provider rejects the send", with its limit stated; the soft-deleted SQ-277 invoice is annotated as residue.
+
+## 12. UI coverage of SQ-258 and SQ-281 (2026-12-25, approved by the owner)
+
+Closes divergence 3 and the owner decision in section 11: both TCs reach AUTOMATED once their UI assertions run in an E2E test. The API tests stay as they are.
+
+**TC source gate**: both Tests are at `Pull Request` (resume), signed on 2026-12-21 in Jira, comments not edited since.
+**Product read**: `upex-soloq` `origin/staging` at `29ebd513`.
+
+### Decisions
+
+| Decision | Value | Option it beat |
+|----------|-------|----------------|
+| Where the ATC id lives | It stays on the `InvoicesApi` ATCs. The UI methods are `@step`, and each E2E test declares the `atc` annotation in its details | `@atc` on the UI method: `kata:manifest:check` rejects one id on two methods. Moving the id to the UI also loses signal: when the ATC passes and a later test-level row assertion fails, the Xray payload still says PASSED. With the annotation alone, any failure of the E2E test reports FAILED (both cases checked against `addUnfinishedAtcs`) |
+| New TMS Tests for the UI | None | Splitting each TC: same precondition and action, so it is one TC, and new Tests would need a new ROI signature |
+| Components | New `InvoiceDetailPage` and `InvoicesPage`, registered in `UiFixture` | One page class for both routes |
+| Fixture | `{ test }`: API setup, UI action, row verification | `{ ui }`: no data setup |
+| Item count | 2 items in the UI test | Repeating the 1-item boundary: the dialog does not depend on it, and the API test covers it |
+| Tag | No `@critical` | Tagging it: smoke already sends SQ-258 through the API, so it would spend one more email per run |
+
+Known limit: a passing E2E run adds no Xray result of its own. The PASSED comes from the API ATC.
+
+### Components
+
+| Method | Fixed assertions |
+|--------|------------------|
+| `InvoiceDetailPage.goto(invoiceId)` | `invoice-detail-page` visible |
+| `InvoiceDetailPage.confirmSend({ invoiceId, invoiceNumber, recipientEmail })` | Dialog names the number and the recipient; returns the intercepted `POST /send` response |
+| `InvoiceDetailPage.expectStatus(status)` | Badge `invoice-status-badge-<status>`; `send-invoice-button` visible only on `draft` |
+| `InvoiceDetailPage.expectToast(message)` | Toast with that text visible |
+| `InvoiceDetailPage.expectSendDialogClosed()` | `send-invoice-dialog` hidden |
+| `InvoicesPage.gotoFilteredBy(invoiceNumber)` | URL `/invoices?q=<number>`, list visible |
+| `InvoicesPage.expectSent(invoiceId)` | In `invoice-row-<id>`: `sent` badge, no `quick-send-<id>` |
+
+### Tests: `tests/e2e/invoices/sendInvoice.test.ts`
+
+| Test title | Setup | Assertions |
+|------------|-------|------------|
+| `SQ-258: should mark the invoice sent when the user confirms the send` | Client `delivered+<label>@resend.dev`, draft with 2 items | 200, `data.status` sent, `sent_at` and `email_message_id` non-empty; toast `Factura enviada correctamente`; dialog closed; after reload the detail shows `sent` and no send button; same in the list; rows: invoice sent, exactly 1 `sent` log with the recipient and that message id, 1 `sent` event |
+| `SQ-281: should show the provider error and keep the draft when the send is rejected` | Client on `example.com`, draft with 1 item | 500 `EMAIL_SEND_FAILED`; error toast shows the exact `error` of the response; after reload the detail shows `draft` and the send button; rows: draft, `sent_at` null, exactly 1 `failed` log with a non-empty message, no `sent` event |
+
+- SQ-281 does not assert that the dialog stays open: the owner accepted that it closes.
+- The exact log counts also catch a double submit from the UI.
+- `dueDate` is set 30 days ahead: the default can fall on today, and a sent invoice past due shows `overdue` instead of `sent`.
+
+### Data and cost
+
+Per run: 1 more accepted send, 1 more rejected attempt, 1 more sent invoice left on staging user A (not deletable, annotated as `residue`). Teardown as in section 4. The client-and-draft setup and the teardown move to `InvoicesSteps`, used by this file and by `sendInvoiceEmail.test.ts`.
+
+### Order
+
+- [x] Branch `test/SQ-42-send-invoice-ui`
+- [x] Move the shared setup and teardown to `InvoicesSteps`; the integration file stays green
+- [x] `InvoiceDetailPage`, `InvoicesPage`, `UiFixture`
+- [x] SQ-281 test, then SQ-258 (quota is spent last)
+- [x] Prove each new assertion can fail (wrong toast text, wrong status)
+- [ ] `kata:manifest`, both files on staging with zero retries, types, lint, `repo:gates`
+- [ ] Review: three verifiers, spec and standards reviewers, separate verifier
+- [ ] PR to `main`; after merge and green CI: `merged` transition, `+automated -automation-candidate` on both TCs
+
+### Risks
+
+| Risk | Handling |
+|------|----------|
+| The toast disappears after a few seconds | Assert it right after the response, before any reload |
+| A manual session uses staging user A at the same time | Assertions are scoped to the invoice id |
+| These sends can break the account-wide count of SQ-277 | Jobs run in sequence with one worker; do not run both suites in parallel |
+
+### Failure proof (staging, simulated in the browser, 2026-12-25)
+
+| Fault | Result |
+|-------|--------|
+| The send answers 200 but nothing is sent | SQ-258 red on the detail status |
+| Same, and the detail shows `sent` | SQ-258 red on the list row |
+| Same, and the list shows `sent` too | SQ-258 red on the stored rows |
+| Toast hidden | SQ-258 and SQ-281 red |
+| Detail shows `sent` after a rejected send | SQ-281 red |

@@ -11,7 +11,7 @@
 
 ## Summary
 
-Automates the nine signed Candidate Tests of SQ-42 at API level against `POST /api/invoices/{id}/send`. Sending is irreversible, so the batch protects the happy path, the single-send guarantee, every rejection that must send nothing, data isolation, and recovery after a provider failure. UI assertions present in the Gherkin of SQ-258 and SQ-281 are not covered by this scope.
+Automates the nine signed Candidate Tests of SQ-42 at API level against `POST /api/invoices/{id}/send`. Sending is irreversible, so the batch protects the happy path, the single-send guarantee, every rejection that must send nothing, data isolation, and recovery after a provider failure. The UI assertions in the Gherkin of SQ-258 and SQ-281 run in `tests/e2e/invoices/sendInvoice.test.ts` (automation plan, section 12).
 
 ## Test Cases
 

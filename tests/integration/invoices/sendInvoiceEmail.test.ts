@@ -3,32 +3,17 @@ import type { ApiFixture } from '@TestFixture';
 import { randomUUID } from 'node:crypto';
 
 import { DataFactory } from '@DataFactory';
+import { InvoicesSteps } from '@steps/InvoicesSteps';
 import { config, expect, test } from '@TestFixture';
 
 // SQ-278 types user B's password, and a trace would carry it into the published report.
 test.use({ trace: 'off' });
 
-// Staging Resend accepts `delivered+<label>@resend.dev` and rejects example.com; the label keeps each client email unique.
-function deliverableEmail(): string {
-  return `delivered+sq42-${randomUUID().slice(0, 8)}@resend.dev`;
-}
+const steps = new InvoicesSteps();
 
 // Declared up front on the TCs that run in several tests: @atc annotates only when it starts, so a setup failure would go unreported.
 function atcDetails(testId: string) {
   return { annotation: { type: 'atc', description: testId } };
-}
-
-async function createDraft(
-  api: ApiFixture,
-  { email = deliverableEmail(), itemCount = 2 }: { email?: string, itemCount?: number } = {},
-) {
-  const [, client, clientPayload] = await api.clients.createClientSuccessfully(DataFactory.createClient({ email }));
-  const payload = DataFactory.createInvoice({ clientId: client.id });
-  const [, invoice] = await api.invoices.createInvoiceSuccessfully({
-    ...payload,
-    items: payload.items?.slice(0, itemCount),
-  });
-  return { client, clientPayload, invoice, email };
 }
 
 async function payInFull(api: ApiFixture, invoiceId: string): Promise<void> {
@@ -47,18 +32,11 @@ test.describe('SQ-42: Validate send invoice by email', () => {
 
   test.afterEach(async ({ api }) => {
     api.setAuthToken(ownerToken);
-    for (const { id, reason } of await api.invoices.keepUndeletableAsResidue()) {
-      test.info().annotations.push({ type: 'residue', description: `invoice ${id} ${reason}` });
-    }
-    const failures = [...await api.invoices.cleanup(), ...await api.clients.cleanup()];
-    for (const failure of failures) {
-      console.warn(`Teardown: ${failure}`);
-      test.info().annotations.push({ type: 'teardown-failure', description: failure });
-    }
+    await steps.removeCreatedData(api);
   });
 
   test('SQ-279: should return 401 and send nothing when there is no session', { tag: ['@critical'] }, async ({ api }) => {
-    const { invoice } = await createDraft(api);
+    const { invoice } = await steps.createDraftToSend(api);
 
     try {
       api.clearAuthToken();
@@ -76,14 +54,14 @@ test.describe('SQ-42: Validate send invoice by email', () => {
   }
 
   test('SQ-277: should return 404 and send nothing when the invoice id is soft-deleted', atcDetails('SQ-277'), async ({ api }) => {
-    const { invoice } = await createDraft(api);
+    const { invoice } = await steps.createDraftToSend(api);
     expect(await api.invoices.softDeleteInvoiceRecord(invoice.id)).toBe(1);
 
     await api.invoices.rejectSendForUnavailableInvoice(invoice.id);
   });
 
   test('SQ-278: should return 404 and send nothing when the draft belongs to another user', async ({ api }) => {
-    const { invoice } = await createDraft(api);
+    const { invoice } = await steps.createDraftToSend(api);
     const otherUser = config.testUserB;
     expect(otherUser.email).not.toBe(config.testUser.email);
 
@@ -99,7 +77,7 @@ test.describe('SQ-42: Validate send invoice by email', () => {
   });
 
   test('SQ-272: should return 400 and send nothing when the client was soft-deleted', async ({ api }) => {
-    const { client, invoice } = await createDraft(api, { itemCount: 1 });
+    const { client, invoice } = await steps.createDraftToSend(api, { itemCount: 1 });
     const [deletion] = await api.clients.deleteClient(client.id);
     expect(deletion.status()).toBe(200);
 
@@ -107,14 +85,14 @@ test.describe('SQ-42: Validate send invoice by email', () => {
   });
 
   test('SQ-281: should keep the draft when the provider rejects the send', atcDetails('SQ-281'), async ({ api }) => {
-    const { invoice } = await createDraft(api, { email: DataFactory.createClient().email, itemCount: 1 });
+    const { invoice } = await steps.createDraftToSend(api, { email: DataFactory.createClient().email, itemCount: 1 });
 
     await api.invoices.failSendWhenProviderRejects(invoice.id);
   });
 
   for (const itemCount of [1, 2]) {
     test(`SQ-258: should send the invoice when the draft has ${itemCount} item(s)`, { tag: ['@critical'], ...atcDetails('SQ-258') }, async ({ api }) => {
-      const { invoice, email } = await createDraft(api, { itemCount });
+      const { invoice, email } = await steps.createDraftToSend(api, { itemCount });
 
       await api.invoices.sendInvoiceSuccessfully({
         invoiceId: invoice.id,
@@ -128,13 +106,13 @@ test.describe('SQ-42: Validate send invoice by email', () => {
   }
 
   test('SQ-282: should send on retry when the client email is fixed', async ({ api }) => {
-    const { client, clientPayload, invoice } = await createDraft(api, {
+    const { client, clientPayload, invoice } = await steps.createDraftToSend(api, {
       email: DataFactory.createClient().email,
       itemCount: 1,
     });
     await api.invoices.failSendWhenProviderRejects(invoice.id);
 
-    const recipientEmail = deliverableEmail();
+    const recipientEmail = steps.deliverableEmail();
     const [update] = await api.clients.updateClient({
       id: client.id,
       payload: { ...clientPayload, email: recipientEmail },
@@ -146,7 +124,7 @@ test.describe('SQ-42: Validate send invoice by email', () => {
 
   for (const status of ['sent', 'paid'] as const) {
     test(`SQ-269: should return 400 and send nothing when the invoice is ${status}`, atcDetails('SQ-269'), async ({ api }) => {
-      const { invoice } = await createDraft(api);
+      const { invoice } = await steps.createDraftToSend(api);
       const [sending] = await api.invoices.postSend(invoice.id);
       expect(sending.status()).toBe(200);
 
@@ -159,7 +137,7 @@ test.describe('SQ-42: Validate send invoice by email', () => {
   }
 
   test('SQ-268: should send exactly one email when two send requests race', async ({ api }) => {
-    const { invoice } = await createDraft(api);
+    const { invoice } = await steps.createDraftToSend(api);
 
     await api.invoices.sendInvoiceConcurrently(invoice.id);
   });

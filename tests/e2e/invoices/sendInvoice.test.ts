@@ -80,3 +80,43 @@ test.describe('SQ-42: Validate send invoice from the detail page', () => {
     expect(state.events.filter(event => event.event_type === 'sent')).toHaveLength(1);
   });
 });
+
+test.describe('SQ-459: Validate send invoice from the list', () => {
+  test.afterEach(async ({ test: { api } }) => {
+    await steps.removeCreatedData(api);
+  });
+
+  test('SQ-459: should show the error toast and keep the dialog open when the send from the list is rejected', async ({ test: { api, ui } }) => {
+    const { invoice, email } = await steps.createDraftToSend(api, { email: DataFactory.createClient().email, itemCount: 1 });
+    await ui.invoices.gotoFilteredBy(invoice.invoice_number);
+    await ui.invoices.expectStatus(invoice.id, 'draft');
+
+    const { error } = await ui.invoices.sendFromList({
+      invoiceId: invoice.id,
+      invoiceNumber: invoice.invoice_number,
+      recipientEmail: email,
+      outcome: 'rejected',
+    });
+
+    const state = await api.invoices.getSendState(invoice.id);
+    expect(state.invoice).toMatchObject({ status: 'draft', sent_at: null });
+    expect(state.emailLogs.map(log => [log.status, log.error_message])).toEqual([['failed', error]]);
+  });
+
+  test('SQ-459: should show the success toast and close the dialog when the send from the list is accepted', async ({ test: { api, ui } }) => {
+    const { invoice, email } = await steps.createDraftToSend(api, { itemCount: 1 });
+    await ui.invoices.gotoFilteredBy(invoice.invoice_number);
+    await ui.invoices.expectStatus(invoice.id, 'draft');
+
+    await ui.invoices.sendFromList({
+      invoiceId: invoice.id,
+      invoiceNumber: invoice.invoice_number,
+      recipientEmail: email,
+      outcome: 'accepted',
+    });
+
+    const state = await api.invoices.getSendState(invoice.id);
+    expect(state.invoice.status).toBe('sent');
+    expect(state.emailLogs.map(log => [log.status, log.recipient_email])).toEqual([['sent', email]]);
+  });
+});

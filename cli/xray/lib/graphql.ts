@@ -530,9 +530,9 @@ export const MUTATIONS = {
     }
   `,
 
-  deleteTestStep: `
-    mutation DeleteTestStep($issueId: String!, $stepId: String!) {
-      deleteTestStep(issueId: $issueId, stepId: $stepId)
+  removeTestStep: `
+    mutation RemoveTestStep($stepId: String!) {
+      removeTestStep(stepId: $stepId)
     }
   `,
 
@@ -694,9 +694,7 @@ export const MUTATIONS = {
 
   updateTestRunStepComment: `
     mutation UpdateTestRunStepComment($testRunId: String!, $stepId: String!, $comment: String!) {
-      updateTestRunStepComment(testRunId: $testRunId, stepId: $stepId, comment: $comment) {
-        warnings
-      }
+      updateTestRunStepComment(testRunId: $testRunId, stepId: $stepId, comment: $comment)
     }
   `,
 

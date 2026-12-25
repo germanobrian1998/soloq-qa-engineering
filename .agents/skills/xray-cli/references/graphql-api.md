@@ -204,11 +204,12 @@ mutation UpdateTestStep($stepId: String!, $step: UpdateStepInput!) {
 
 ### Delete Test Step
 
-Backs `bun xray test remove-step --test <id> --step <stepId>`.
+Backs `bun xray test remove-step --test <id> --step <stepId>`. Xray finds the
+step by `stepId` alone, so the command does not check that it belongs to `--test`.
 
 ```graphql
-mutation DeleteTestStep($issueId: String!, $stepId: String!) {
-  deleteTestStep(issueId: $issueId, stepId: $stepId)
+mutation RemoveTestStep($stepId: String!) {
+  removeTestStep(stepId: $stepId)
 }
 ```
 

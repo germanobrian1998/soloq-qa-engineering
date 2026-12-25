@@ -296,12 +296,9 @@ export async function removeStep(flags: Flags): Promise<void> {
 
   log.dim(`Removing step ${stepId} from test ${issueId}...`);
 
-  await graphql<{ deleteTestStep: boolean }>(MUTATIONS.deleteTestStep, {
-    issueId,
-    stepId,
-  });
+  await graphql<{ removeTestStep: string }>(MUTATIONS.removeTestStep, { stepId });
 
-  log.success(`Step ${stepId} removed from test ${issueId}`);
+  log.success(`Step ${stepId} removed`);
 }
 
 // ============================================================================

@@ -16,9 +16,9 @@ export class InvoicesPage extends UiBase {
   }
 
   @step
-  async expectSent(invoiceId: string): Promise<void> {
+  async expectStatus(invoiceId: string, status: 'draft' | 'sent'): Promise<void> {
     const row = this.page.getByTestId(`invoice-row-${invoiceId}`);
-    await expect(row.getByTestId('invoice-status-badge-sent')).toBeVisible();
-    await expect(row.getByTestId(`quick-send-${invoiceId}`)).toBeHidden();
+    await expect(row.getByTestId(`invoice-status-badge-${status}`)).toBeVisible();
+    await expect(row.getByTestId(`quick-send-${invoiceId}`)).toBeVisible({ visible: status === 'draft' });
   }
 }

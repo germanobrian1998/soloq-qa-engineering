@@ -41,8 +41,8 @@ export class InvoiceDetailPage extends UiBase {
   }
 
   @step
-  async expectToast(message: string): Promise<void> {
-    await expect(this.page.getByRole('listitem').filter({ hasText: message })).toBeVisible();
+  async expectToast(type: 'success' | 'error', message: string): Promise<void> {
+    await expect(this.page.locator(`[data-sonner-toast][data-type="${type}"]`).filter({ hasText: message })).toBeVisible();
   }
 
   @step

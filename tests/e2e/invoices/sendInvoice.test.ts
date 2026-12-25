@@ -28,7 +28,8 @@ test.describe('SQ-42: Validate send invoice from the detail page', () => {
     expect(status).toBe(500);
     expect(responseBody?.code).toBe('EMAIL_SEND_FAILED');
     expect(responseBody?.error).toBeTruthy();
-    await ui.invoiceDetail.expectToast(responseBody?.error as string);
+    await ui.invoiceDetail.expectToast('error', responseBody?.error as string);
+    await ui.invoiceDetail.expectStatus('draft');
 
     await ui.invoiceDetail.goto(invoice.id);
     await ui.invoiceDetail.expectStatus('draft');
@@ -41,6 +42,8 @@ test.describe('SQ-42: Validate send invoice from the detail page', () => {
 
   test('SQ-258: should mark the invoice sent when the user confirms the send', atcDetails('SQ-258'), async ({ test: { api, ui } }) => {
     const { invoice, email } = await steps.createDraftToSend(api);
+    await ui.invoices.gotoFilteredBy(invoice.invoice_number);
+    await ui.invoices.expectStatus(invoice.id, 'draft');
     await ui.invoiceDetail.goto(invoice.id);
     await ui.invoiceDetail.expectStatus('draft');
 
@@ -54,13 +57,14 @@ test.describe('SQ-42: Validate send invoice from the detail page', () => {
     expect(responseBody?.data?.status).toBe('sent');
     expect(responseBody?.data?.sent_at).toBeTruthy();
     expect(responseBody?.data?.email_message_id).toBeTruthy();
-    await ui.invoiceDetail.expectToast('Factura enviada correctamente');
+    await ui.invoiceDetail.expectToast('success', 'Factura enviada correctamente');
     await ui.invoiceDetail.expectSendDialogClosed();
+    await ui.invoiceDetail.expectStatus('sent');
 
     await ui.invoiceDetail.goto(invoice.id);
     await ui.invoiceDetail.expectStatus('sent');
     await ui.invoices.gotoFilteredBy(invoice.invoice_number);
-    await ui.invoices.expectSent(invoice.id);
+    await ui.invoices.expectStatus(invoice.id, 'sent');
 
     const state = await api.invoices.getSendState(invoice.id);
     expect(state.invoice.status).toBe('sent');

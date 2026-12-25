@@ -66,8 +66,9 @@ Local and not committed, through a proxy in front of staging (2026-12-25). Witho
 | Unknown id answered with 404 | red, both rows |
 | `clientId` ignored | red, both rows |
 | Every filtered list answered empty | red, both rows, on the controls |
+| `search` ignored | red, search row, on user B's control |
 
 ## 8. Risks
 
 - The list joins `clients`, so if only the policy on `invoices` broke, the hidden client would still drop A's rows. The test proves that the answer does not leak, not that each policy is intact (same limit as SQ-393).
-- It needs two logins per row on staging.
+- Each row logs in as user B; user A's login is the shared `api-setup` one.

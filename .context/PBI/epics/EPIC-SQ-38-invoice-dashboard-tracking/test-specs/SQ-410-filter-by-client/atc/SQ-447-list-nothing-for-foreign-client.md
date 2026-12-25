@@ -25,7 +25,7 @@ async listNothingForForeignClient(
 1. Assert that the emails of user A and user B differ.
 2. Create `otherApi` before the setup, so that teardown reaches it.
 3. `createDraftsForTwoUsers({ api, otherApi, testKey: 'SQ447' })`.
-4. Controls, with the same query: A lists `foreignClientId` and gets exactly A's draft; B lists `ownClientId` and gets B's draft `<prefix>-B`. They prove that the filter returns data to the owner and to B.
+4. Controls, with the same query: A lists `foreignClientId` and gets exactly A's draft; B lists `ownClientId` and gets B's draft `<prefix>-B`, with total 2 without a search and 1 with it. They prove that the filter returns data to the owner and to B, and that the search is applied.
 5. `otherApi.invoices.listNothingForForeignClient(...)`.
 
 ## Teardown

@@ -9,9 +9,14 @@ test.use({ trace: 'off' });
 // Declared up front because the TC runs in several tests: @atc annotates only when it starts, so a setup failure would go unreported.
 const atcDetails = { annotation: { type: 'atc', description: 'SQ-447' } };
 
-const foreignClientQueries: { label: string, buildQuery: (prefix: string) => ListForeignClientArgs['query'] }[] = [
-  { label: 'a standard query', buildQuery: () => ({}) },
-  { label: 'a search query', buildQuery: prefix => ({ search: prefix }) },
+// User B owns two drafts and only one matches the search, which exposes a search that is ignored.
+const foreignClientQueries: {
+  label: string
+  buildQuery: (prefix: string) => ListForeignClientArgs['query']
+  ownTotal: number
+}[] = [
+  { label: 'a standard query', buildQuery: () => ({}), ownTotal: 2 },
+  { label: 'a search query', buildQuery: prefix => ({ search: prefix }), ownTotal: 1 },
 ];
 
 test.describe('SQ-410: Validate the client filter of the invoice list', () => {
@@ -32,7 +37,7 @@ test.describe('SQ-410: Validate the client filter of the invoice list', () => {
     otherApi = undefined;
   });
 
-  for (const { label, buildQuery } of foreignClientQueries) {
+  for (const { label, buildQuery, ownTotal } of foreignClientQueries) {
     test(`SQ-447: should give the same empty answer when the clientId of ${label} is unknown or belongs to another user`, atcDetails, async ({ api }) => {
       expect(config.testUserB.email).not.toBe(config.testUser.email);
       otherApi = new ApiFixture({ request: api.request });
@@ -44,6 +49,7 @@ test.describe('SQ-410: Validate the client filter of the invoice list', () => {
       expect(ownerView.data?.map(invoice => invoice.id)).toEqual([foreignInvoiceId]);
       const [, ownView] = await otherApi.invoices.listInvoices({ ...query, clientId: ownClientId });
       expect(ownView.data?.map(invoice => invoice.id)).toContain(ownInvoiceId);
+      expect(ownView.pagination?.total).toBe(ownTotal);
 
       await otherApi.invoices.listNothingForForeignClient({ query, foreignClientId, foreignInvoiceId, foreignOwnerToken });
     });

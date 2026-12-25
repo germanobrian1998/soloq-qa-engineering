@@ -263,26 +263,23 @@ export async function updateStep(flags: Flags, positional: string[]): Promise<vo
 
   log.dim(`Updating step ${stepId}${testRef ? ` of test ${testRef}` : ''}...`);
 
-  const response = await graphql<{ updateTestStep: { warnings: string[] | null } }>(MUTATIONS.updateTestStep, {
+  const response = await graphql<{ updateTestStep: { warnings?: string[] } }>(MUTATIONS.updateTestStep, {
     stepId,
     step,
   });
 
   log.success(`Step updated (ID: ${stepId})`);
-  if (step.action) {
+  if (step.action !== undefined) {
     console.log(`  Action: ${step.action}`);
   }
-  if (step.data) {
+  if (step.data !== undefined) {
     console.log(`  Data: ${step.data}`);
   }
-  if (step.result) {
+  if (step.result !== undefined) {
     console.log(`  Expected: ${step.result}`);
   }
-
-  const warnings = response.updateTestStep.warnings;
-  if (warnings && warnings.length > 0) {
-    log.warn('Warnings:');
-    warnings.forEach((w: string) => console.log(`  - ${w}`));
+  for (const warning of response.updateTestStep.warnings ?? []) {
+    log.warn(warning);
   }
 }
 
@@ -296,9 +293,10 @@ export async function removeStep(flags: Flags): Promise<void> {
 
   log.dim(`Removing step ${stepId} from test ${issueId}...`);
 
-  await graphql<{ removeTestStep: string }>(MUTATIONS.removeTestStep, { stepId });
+  // removeTestStep addresses the step by id alone: Xray never checks it belongs to --test.
+  await graphql(MUTATIONS.removeTestStep, { stepId });
 
-  log.success(`Step ${stepId} removed`);
+  log.success(`Step ${stepId} removed from test ${issueId}`);
 }
 
 // ============================================================================

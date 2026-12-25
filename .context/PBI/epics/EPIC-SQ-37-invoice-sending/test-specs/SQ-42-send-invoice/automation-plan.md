@@ -361,7 +361,7 @@ Bug-driven. SQ-458 showed that a send from the list gave no toast. It is fixed b
 | Dialog | Hidden | Visible, confirm button enabled again |
 | Row | `sent`, no send action | `draft` |
 
-`InvoicesPage.expectStatus` checks the row after the dialog assertions. Toast, dialog and row are checked once the list has been read again after the send: a rejected send leaves the row on `draft`, so the old list would pass.
+`InvoicesPage.expectStatus` checks the row after the dialog assertions. The toast is checked right after the answer, because it hides itself. Dialog and row are checked once the list has been read again: a rejected send leaves the row on `draft`, so the old list would pass.
 
 Known limit: the ATC records PASSED before the stored rows are checked. If only that check fails, CI is red but Xray still shows PASSED.
 
@@ -380,7 +380,7 @@ Per run: 1 more accepted send, 1 more rejected attempt, 1 more sent invoice left
 
 ### Not covered
 
-- SQ-461 (a finished send closes the dialog of another invoice) is open. Its test waits for the fix and its own ROI verdict.
+- SQ-461 (a finished send closes the dialog of another invoice). Its fix, `upex-soloq` PR 169, merged during this work; its test waits for the retest and its own ROI verdict.
 - Section 12 says that the owner accepted a dialog that closes after a rejection. PR 167 changed that behaviour: the dialog now stays open. SQ-281 still passes and is not changed here.
 
 ### Order

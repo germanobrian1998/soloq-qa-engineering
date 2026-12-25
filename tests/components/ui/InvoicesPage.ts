@@ -59,6 +59,30 @@ export class InvoicesPage extends UiBase {
     }
   }
 
+  // The toast hides itself after a few seconds, so it is checked before the wait for the list.
+  private async confirmAndExpectToast(
+    invoiceId: string,
+    outcome: SendFromListArgs['outcome'],
+  ): Promise<InterceptedData<unknown, SendInvoiceBody>> {
+    const sent = await this.interceptResponse<unknown, SendInvoiceBody>({
+      urlPattern: `/api/invoices/${invoiceId}/send`,
+      action: async () => this.confirmWhileRequestIsHeld(invoiceId),
+    });
+    const { status, responseBody } = sent;
+
+    if (outcome === 'accepted') {
+      expect(status).toBe(200);
+      await expect(this.toast('success', 'Factura enviada correctamente')).toBeVisible();
+    }
+    else {
+      expect(status).toBe(500);
+      expect(responseBody?.code).toBe('EMAIL_SEND_FAILED');
+      expect(responseBody?.error).toBeTruthy();
+      await expect(this.toast('error', responseBody?.error as string)).toBeVisible();
+    }
+    return sent;
+  }
+
   @atc('SQ-459')
   async sendInvoiceFromList(
     { invoiceId, invoiceNumber, recipientEmail, outcome }: SendFromListArgs,
@@ -69,25 +93,15 @@ export class InvoicesPage extends UiBase {
 
     // A rejected send leaves the row on draft, so the row proves nothing until the list has been read again.
     const [sent] = await Promise.all([
-      this.interceptResponse<unknown, SendInvoiceBody>({
-        urlPattern: `/api/invoices/${invoiceId}/send`,
-        action: async () => this.confirmWhileRequestIsHeld(invoiceId),
-      }),
-      this.page.waitForResponse(response => new URL(response.url()).pathname === '/api/invoices'),
+      this.confirmAndExpectToast(invoiceId, outcome),
+      this.page.waitForResponse(response => new URL(response.url()).pathname === '/api/invoices', { timeout: 30000 }),
     ]);
-    const { status, responseBody } = sent;
 
     if (outcome === 'accepted') {
-      expect(status).toBe(200);
-      await expect(this.toast('success', 'Factura enviada correctamente')).toBeVisible();
       await expect(this.sendDialog()).toBeHidden();
       await this.expectStatus(invoiceId, 'sent');
     }
     else {
-      expect(status).toBe(500);
-      expect(responseBody?.code).toBe('EMAIL_SEND_FAILED');
-      expect(responseBody?.error).toBeTruthy();
-      await expect(this.toast('error', responseBody?.error as string)).toBeVisible();
       await expect(this.confirmButton()).toBeEnabled();
       await expect(this.sendDialog()).toBeVisible();
       await this.expectStatus(invoiceId, 'draft');

@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-25T18:15:57.651Z",
+  "generatedAt": "2026-12-25T18:21:44.590Z",
   "components": {
     "api": [
       {
@@ -140,7 +140,7 @@
           {
             "id": "SQ-459",
             "method": "sendInvoiceFromList",
-            "line": 62
+            "line": 86
           }
         ]
       },

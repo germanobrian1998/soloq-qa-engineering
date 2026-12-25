@@ -326,3 +326,80 @@ Per run: 1 more accepted send, 1 more rejected attempt, 1 more sent invoice left
 | The detail shows another recipient | SQ-258 red on the dialog |
 | Toast hidden | SQ-258 and SQ-281 red |
 | Detail shows `sent` after a rejected send | SQ-281 red |
+
+---
+
+## 13. Feedback of the send from the invoice list: SQ-459 (planned 2026-12-25, approved by the owner)
+
+Bug-driven. SQ-458 showed that a send from the list gave no toast. It is fixed by `upex-soloq` PR 167 and retested in SQ-460.
+
+**TC source gate**: SQ-459 is at `Candidate`; its signed ROI comment (15071) predates this plan.
+**Product read**: `upex-soloq` `origin/staging` at `d2e10705`.
+
+### Decisions
+
+| Decision | Value | Option it beat |
+|----------|-------|----------------|
+| Where the ATC id lives | `@atc('SQ-459')` on a new `InvoicesPage` method. No API ATC owns this id, so the limit of section 12 does not apply and the run reports its own Xray result. Both tests also declare the `atc` annotation: without it, a test that fails in its setup is left out and the other one alone reports PASSED | `@step` plus annotation, as in section 12: it adds no PASSED result |
+| One ATC or two | One, with the outcome as a parameter, called by two tests. The TC is one Scenario Outline with two rows | Two methods: `kata:manifest:check` rejects one id on two methods |
+| Pending state | The request is held in the browser with `page.route`, the button is checked, then the request continues to the real API | A fixed wait, or a mocked answer that would hide an API change |
+| Real sends | Both rows reach the provider | Mocked answers: cheaper, but blind to the real error text |
+| Toast locator | Private to `InvoicesPage` | Moving it to `UiBase`, a file synced from the boilerplate |
+| File | New `describe` in `tests/e2e/invoices/sendInvoice.test.ts` | A new file: same feature, setup and teardown |
+| Tag | No `@critical` | Smoke would spend one more email per run |
+
+### Component
+
+`InvoicesPage.sendInvoiceFromList({ invoiceId, invoiceNumber, recipientEmail, outcome })`, `outcome` being `accepted` or `rejected`. The page is already filtered by the caller. Fixed assertions:
+
+| Moment | `accepted` | `rejected` |
+|--------|------------|------------|
+| Dialog open | Names the number and the recipient | Same |
+| Request held | Confirm button disabled, reads `Enviando...` | Same |
+| Answer | 200 | 500 `EMAIL_SEND_FAILED`, non-empty `error` |
+| Toast | `success`, `Factura enviada correctamente` | `error`, the `error` of the answer |
+| Dialog | Hidden | Visible, confirm button enabled again |
+| Row | `sent`, no send action | `draft` |
+
+`InvoicesPage.expectStatus` checks the row after the dialog assertions. The toast is checked right after the answer, because it hides itself. Dialog and row are checked once the list has been read again: a rejected send leaves the row on `draft`, so the old list would pass.
+
+Known limit: the ATC records PASSED before the stored rows are checked. If only that check fails, CI is red but Xray still shows PASSED.
+
+### Tests
+
+| Test title | Setup | Test-level assertions |
+|------------|-------|-----------------------|
+| `SQ-459: should show the error toast and keep the dialog open when the send from the list is rejected` | Client on `example.com`, draft with 1 item | Stored rows: draft, 1 `failed` log |
+| `SQ-459: should show the success toast and close the dialog when the send from the list is accepted` | Client `delivered+<label>@resend.dev`, draft with 1 item | Stored rows: sent, 1 `sent` log |
+
+Setup and teardown reuse `InvoicesSteps`. No new fixture, type or Steps method.
+
+### Data and cost
+
+Per run: 1 more accepted send, 1 more rejected attempt, 1 more sent invoice left on staging user A.
+
+### Not covered
+
+- SQ-461 (a finished send closes the dialog of another invoice). Its fix, `upex-soloq` PR 169, merged during this work; its test waits for the retest and its own ROI verdict.
+- Section 12 says that the owner accepted a dialog that closes after a rejection. PR 167 changed that behaviour: the dialog now stays open. SQ-281 still passes and is not changed here.
+
+### Order
+
+- [x] Branch `test/SQ-459-list-send-toast`; SQ-459 to `In Automation`
+- [x] ATC in `InvoicesPage`, then the rejected test, then the accepted one
+- [x] Failure proof, simulated in the browser: toast hidden, dialog closed after a rejection, button not disabled while pending, row not updated (table below)
+- [x] Red before green for the bug: remove the toast in the browser, because the unfixed build is no longer deployed on staging
+- [ ] `kata:manifest`, the whole file on staging with zero retries, types, lint, `repo:gates`
+- [ ] Review: three verifiers, spec and standards reviewers, separate verifier
+- [ ] PR to `main`; after merge and green CI: `merged` transition, `+automated -automation-candidate`
+
+### Failure proof (staging, simulated in the browser, 2026-12-25)
+
+| Fault | Result |
+|-------|--------|
+| Toast hidden (the SQ-458 bug) | Both tests red on the toast |
+| The dialog closes when the error toast appears | Rejected test red on the confirm button |
+| Confirm button enabled while the request is held | Rejected test red on the pending state |
+| The list keeps its first answer after the send | Accepted test red on the row status |
+| The list shows `sent` after a rejected send (3 runs) | Rejected test red on the row status |
+| The dialog stays after an accepted send | Accepted test red on the dialog |

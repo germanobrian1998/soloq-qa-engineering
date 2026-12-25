@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-25T04:20:36.833Z",
+  "generatedAt": "2026-12-25T18:21:44.590Z",
   "components": {
     "api": [
       {
@@ -136,7 +136,13 @@
         "name": "InvoicesPage",
         "file": "InvoicesPage.ts",
         "relativePath": "tests/components/ui/InvoicesPage.ts",
-        "atcs": []
+        "atcs": [
+          {
+            "id": "SQ-459",
+            "method": "sendInvoiceFromList",
+            "line": 86
+          }
+        ]
       },
       {
         "name": "LoginPage",
@@ -172,7 +178,7 @@
   ],
   "summary": {
     "totalComponents": 6,
-    "totalATCs": 22,
+    "totalATCs": 23,
     "apiComponents": 3,
     "uiComponents": 3,
     "stepsModules": 1

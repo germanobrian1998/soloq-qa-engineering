@@ -126,7 +126,9 @@ jobs:
       - name: Scrub Secrets From Allure Attachments
         id: scrub
         if: always()
-        run: bun --no-env-file scripts/launch.ts --warn bun cli/oneshot-report/scrub.ts --results allure-results
+        run: |
+          bun --no-env-file scripts/launch.ts --warn bun cli/oneshot-report/scrub.ts --results allure-results
+          bun scripts/ci/mask-test-emails.ts --results allure-results
 
       - name: Upload Allure Results
         if: always() && steps.scrub.outcome == 'success'

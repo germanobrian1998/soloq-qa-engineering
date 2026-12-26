@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "61a776d7-520d-4beb-844c-8d0cd583d2c2",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "720b6e7d-761c-4b26-842b-f1f9e140219d",
+    "invoice_number": "INV-2026-0400",
+    "issue_date": "2026-12-26",
+    "due_date": "2027-01-25",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1032,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 216.72,
+    "total": 1248.72,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-26T16:52:30.068444+00:00",
+    "updated_at": "2026-12-26T16:52:30.068444+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "720b6e7d-761c-4b26-842b-f1f9e140219d",
+      "name": "QA Carlee Zemlak",
+      "email": "delivered+sq42-4bba02f5@resend.dev",
+      "company": "Yost - Powlowski",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "679578f0-0d32-4355-b129-323213a3ef45",
+        "description": "QA service qdgwSY",
+        "quantity": 2,
+        "unit_price": 304,
+        "subtotal": 608
+      },
+      {
+        "id": "cbedca09-4de0-4aae-8ef0-e991091a1bfa",
+        "description": "QA support 1PhhN5",
+        "quantity": 8,
+        "unit_price": 53,
+        "subtotal": 424
+      }
+    ]
+  }
+}

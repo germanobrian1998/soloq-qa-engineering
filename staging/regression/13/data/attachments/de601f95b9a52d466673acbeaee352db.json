@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "106afe52-e8e5-4957-a9a2-09fb3e5585ce",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Dianna Pfeffer",
+    "email": "qa.client.terry.hxpwyp@example.com",
+    "company": "Schuppe - Stamm",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-26T16:51:54.22434+00:00",
+    "updated_at": "2026-12-26T16:51:54.22434+00:00",
+    "deleted_at": null
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "420c137d-a174-4e9a-aeea-a395a46f23e6",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "52e05d6b-299d-4dc0-8dfe-8f1b93cc96b9",
+    "invoice_number": "INV-2026-0397",
+    "issue_date": "2026-12-26",
+    "due_date": "2027-01-25",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1108,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 232.68,
+    "total": 1340.68,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-26T16:52:21.57718+00:00",
+    "updated_at": "2026-12-26T16:52:21.57718+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "52e05d6b-299d-4dc0-8dfe-8f1b93cc96b9",
+      "name": "QA Tatum King",
+      "email": "delivered+sq42-c5fa1854@resend.dev",
+      "company": "MacGyver LLC",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "f5800871-2eb3-4f49-9f58-a9cdeb198172",
+        "description": "QA service CmdE8N",
+        "quantity": 4,
+        "unit_price": 277,
+        "subtotal": 1108
+      }
+    ]
+  }
+}

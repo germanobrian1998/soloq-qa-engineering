@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "8bcbbf42-4a9f-4039-9d78-c1c5c306817f",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Alize Macejkovic",
+    "email": "qa.client.kaitlin.2jn1b8@example.com",
+    "company": "Volkman - Waelchi",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-26T16:52:26.382792+00:00",
+    "updated_at": "2026-12-26T16:52:26.382792+00:00",
+    "deleted_at": null
+  }
+}

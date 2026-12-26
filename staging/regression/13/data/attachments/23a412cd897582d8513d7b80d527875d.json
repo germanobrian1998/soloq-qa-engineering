@@ -1,0 +1,17 @@
+{
+  "clientId": "ecb0c9df-dec1-4cdf-913e-0f52a5b47cdf",
+  "dueDate": "2027-01-25",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service d12Y83",
+      "quantity": 5,
+      "unitPrice": 252
+    },
+    {
+      "description": "QA support Q3iiyf",
+      "quantity": 4,
+      "unitPrice": 259
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "clientId": "862a040a-3dce-4af6-b63c-0ab0559c5b3b",
+  "dueDate": "2027-01-15",
+  "taxRate": 0,
+  "items": [
+    {
+      "description": "QA draft D",
+      "quantity": 1,
+      "unitPrice": 50
+    }
+  ],
+  "invoiceNumber": "SQ371-474aeca4-D"
+}

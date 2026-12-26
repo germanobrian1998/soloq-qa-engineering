@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "cf14a42a-3df0-417f-ab65-7977052b6be2",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "28761920-7687-4526-b380-d9f0ba4f390f",
+    "invoice_number": "SQ351-a260aa8e",
+    "issue_date": "2026-12-26",
+    "due_date": "2027-01-19",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1050,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 220.5,
+    "total": 1270.5,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-26T16:53:27.360841+00:00",
+    "updated_at": "2026-12-26T16:53:27.360841+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "28761920-7687-4526-b380-d9f0ba4f390f",
+      "name": "QA Chanelle Schroeder",
+      "email": "qa.client.hattie.iuhepf@example.com",
+      "company": "Lesch, Boyer and Barton",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "3e6a01f8-e3d4-4ade-9fdb-97cf624d6472",
+        "description": "QA service VI9D3h",
+        "quantity": 5,
+        "unit_price": 54,
+        "subtotal": 270
+      },
+      {
+        "id": "eae53907-7f5c-4d1f-ae0c-45a3248bd0b3",
+        "description": "QA support TVIEGX",
+        "quantity": 6,
+        "unit_price": 130,
+        "subtotal": 780
+      }
+    ]
+  }
+}

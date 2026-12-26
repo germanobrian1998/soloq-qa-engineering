@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "0ad9c7fd-5a34-4728-8c0f-780c7d0fe53d",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Mr. Barney Zieme",
+    "email": "delivered+sq42-cddbfba8@resend.dev",
+    "company": "Balistreri and Sons",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-26T16:52:12.899021+00:00",
+    "updated_at": "2026-12-26T16:52:12.899021+00:00",
+    "deleted_at": null
+  }
+}

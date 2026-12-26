@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "1f64a4e5-8452-463a-864a-11fd145175c5",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "a7d063d1-7387-4a5e-b19b-647667a72385",
+    "invoice_number": "INV-2026-0397",
+    "issue_date": "2026-12-26",
+    "due_date": "2027-01-25",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 3447,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 723.87,
+    "total": 4170.87,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-26T16:52:16.502475+00:00",
+    "updated_at": "2026-12-26T16:52:16.502475+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "a7d063d1-7387-4a5e-b19b-647667a72385",
+      "name": "QA Jaylen Hartmann",
+      "email": "delivered+sq42-47912c7a@resend.dev",
+      "company": "Kub - Jacobi",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "b50c9838-3c05-4a88-9f51-097fefe75191",
+        "description": "QA service 6uLzXI",
+        "quantity": 9,
+        "unit_price": 383,
+        "subtotal": 3447
+      }
+    ]
+  }
+}

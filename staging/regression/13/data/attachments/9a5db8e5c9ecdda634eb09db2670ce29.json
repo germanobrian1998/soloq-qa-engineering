@@ -1,0 +1,72 @@
+{
+  "data": [
+    {
+      "id": "9475e8c5-f467-449c-84ab-d7ecb60157a8",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "862a040a-3dce-4af6-b63c-0ab0559c5b3b",
+      "invoice_number": "SQ371-474aeca4-F",
+      "issue_date": "2026-12-26",
+      "due_date": "2027-01-15",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 100,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 100,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-26T16:52:56.319188+00:00",
+      "updated_at": "2026-12-26T16:52:56.355352+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "862a040a-3dce-4af6-b63c-0ab0559c5b3b",
+        "name": "QA Fred Stamm",
+        "email": "qa.client.marco.x7tlql@example.com",
+        "tax_id": null,
+        "company": "Bayer - Bruen"
+      }
+    },
+    {
+      "id": "b6b5647f-07a0-4196-9691-c350eb39ea14",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "862a040a-3dce-4af6-b63c-0ab0559c5b3b",
+      "invoice_number": "SQ371-474aeca4-A",
+      "issue_date": "2026-12-26",
+      "due_date": "2027-01-05",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 1000,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 1000,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-26T16:52:54.284689+00:00",
+      "updated_at": "2026-12-26T16:52:54.32697+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "862a040a-3dce-4af6-b63c-0ab0559c5b3b",
+        "name": "QA Fred Stamm",
+        "email": "qa.client.marco.x7tlql@example.com",
+        "tax_id": null,
+        "company": "Bayer - Bruen"
+      }
+    }
+  ],
+  "pagination": {
+    "page": 3,
+    "limit": 2,
+    "total": 6,
+    "totalPages": 3
+  }
+}

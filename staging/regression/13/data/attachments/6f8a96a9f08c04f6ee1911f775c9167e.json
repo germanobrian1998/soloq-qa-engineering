@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "c90fc896-c604-4637-9c01-0aff68a65e42",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Heather Cormier",
+    "email": "qa.client.omari.lqnafh@example.com",
+    "company": "Fisher LLC",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-26T16:53:29.226413+00:00",
+    "updated_at": "2026-12-26T16:53:29.226413+00:00",
+    "deleted_at": null
+  }
+}

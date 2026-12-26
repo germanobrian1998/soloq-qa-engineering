@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "673c3fd1-a278-4a9b-8e4e-07fb03a085b5",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "f0806128-7da8-4451-9918-07204e5eb8c0",
+    "invoice_number": "INV-2026-0404",
+    "issue_date": "2026-12-26",
+    "due_date": "2027-01-25",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 345,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 72.45,
+    "total": 417.45,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-26T16:54:58.551188+00:00",
+    "updated_at": "2026-12-26T16:54:58.551188+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "f0806128-7da8-4451-9918-07204e5eb8c0",
+      "name": "QA Mr. Austen Cummings III",
+      "email": "qa.client.vicki.u9hmnj@example.com",
+      "company": "Altenwerth and Sons",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "4c1a0e0d-c43d-4a04-aedb-6ce8e344900c",
+        "description": "QA service JtLvJU",
+        "quantity": 5,
+        "unit_price": 69,
+        "subtotal": 345
+      }
+    ]
+  }
+}

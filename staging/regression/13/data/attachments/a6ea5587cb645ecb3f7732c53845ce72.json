@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "28761920-7687-4526-b380-d9f0ba4f390f",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Chanelle Schroeder",
+    "email": "qa.client.hattie.iuhepf@example.com",
+    "company": "Lesch, Boyer and Barton",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-26T16:53:26.668821+00:00",
+    "updated_at": "2026-12-26T16:53:26.668821+00:00",
+    "deleted_at": null
+  }
+}

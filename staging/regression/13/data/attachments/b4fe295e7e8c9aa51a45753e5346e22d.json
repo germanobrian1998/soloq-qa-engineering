@@ -1,0 +1,18 @@
+{
+  "clientId": "844e1639-d044-4797-ba34-0ef157249476",
+  "dueDate": "2026-12-28",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service 5S0Tkk",
+      "quantity": 1,
+      "unitPrice": 340
+    },
+    {
+      "description": "QA support JixcaV",
+      "quantity": 2,
+      "unitPrice": 202
+    }
+  ],
+  "invoiceNumber": "SQ393-8f3ab425-A"
+}

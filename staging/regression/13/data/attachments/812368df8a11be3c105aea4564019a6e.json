@@ -1,0 +1,72 @@
+{
+  "data": [
+    {
+      "id": "d76b0cc0-ea9e-4690-af62-f42ce758141b",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "b0f34680-32f2-490e-aeb6-7f129c05f3a6",
+      "invoice_number": "SQ371-b7fed81d-B",
+      "issue_date": "2026-12-26",
+      "due_date": "2027-01-25",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 50,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 50,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-26T16:53:01.404371+00:00",
+      "updated_at": "2026-12-26T16:53:01.439239+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "b0f34680-32f2-490e-aeb6-7f129c05f3a6",
+        "name": "QA Jany Renner",
+        "email": "qa.client.tess.oh2rh3@example.com",
+        "tax_id": null,
+        "company": "Wuckert and Sons"
+      }
+    },
+    {
+      "id": "ef4a8fc9-8616-495a-9ee3-5ee2ae54f466",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "b0f34680-32f2-490e-aeb6-7f129c05f3a6",
+      "invoice_number": "SQ371-b7fed81d-F",
+      "issue_date": "2026-12-26",
+      "due_date": "2027-01-15",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 100,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 100,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-26T16:53:03.018288+00:00",
+      "updated_at": "2026-12-26T16:53:03.082549+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "b0f34680-32f2-490e-aeb6-7f129c05f3a6",
+        "name": "QA Jany Renner",
+        "email": "qa.client.tess.oh2rh3@example.com",
+        "tax_id": null,
+        "company": "Wuckert and Sons"
+      }
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "limit": 2,
+    "total": 6,
+    "totalPages": 3
+  }
+}

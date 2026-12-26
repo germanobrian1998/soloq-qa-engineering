@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "728b82ff-84b6-482f-9b17-e0963d4cc9b4",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Robb White V",
+    "email": "qa.client.marilou.5zwynn@example.com",
+    "company": "Runolfsdottir - Jacobs",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-26T16:52:44.517887+00:00",
+    "updated_at": "2026-12-26T16:52:44.517887+00:00",
+    "deleted_at": null
+  }
+}

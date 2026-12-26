@@ -1,0 +1,18 @@
+{
+  "clientId": "728b82ff-84b6-482f-9b17-e0963d4cc9b4",
+  "dueDate": "2027-01-08",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service BKNyYL",
+      "quantity": 5,
+      "unitPrice": 180
+    },
+    {
+      "description": "QA support TtbcaS",
+      "quantity": 7,
+      "unitPrice": 474
+    }
+  ],
+  "invoiceNumber": "SQ393-6761ffc9-A"
+}

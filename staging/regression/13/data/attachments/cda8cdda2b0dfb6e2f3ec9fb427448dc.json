@@ -1,0 +1,69 @@
+{
+  "data": {
+    "id": "920ef085-f5a8-4c39-ac2b-d6838920c7ca",
+    "invoice_number": "INV-2026-0403",
+    "issue_date": "2026-12-26",
+    "due_date": "2027-01-05",
+    "status": "draft",
+    "notes": null,
+    "terms": null,
+    "subtotal": 1328,
+    "discount_type": null,
+    "discount_value": 0,
+    "tax_rate": 21,
+    "tax_amount": 278.88,
+    "total": 1606.88,
+    "currency": "USD",
+    "client": {
+      "id": "dbe962b4-5455-4002-8069-63fc5e4fad9c",
+      "name": "QA Donnell Farrell",
+      "email": "qa.client.mireille.0zyks3@example.com",
+      "phone": null,
+      "tax_id": null,
+      "address": null,
+      "company": "Braun, Koelpin and Ondricka"
+    },
+    "items": [
+      {
+        "id": "944df75c-7a6e-44e4-b51f-56d0ed4350bb",
+        "description": "QA service TwFxRu",
+        "quantity": 3,
+        "unit_price": 200,
+        "subtotal": 600
+      },
+      {
+        "id": "e7869ceb-5f78-4627-892c-789874e1d79f",
+        "description": "QA support KCpB6M",
+        "quantity": 8,
+        "unit_price": 91,
+        "subtotal": 728
+      }
+    ],
+    "business_profile": {
+      "business_name": "SoloQ QA Automation",
+      "contact_email": "***",
+      "contact_phone": null,
+      "address": null,
+      "tax_id": null,
+      "logo_url": null,
+      "default_terms": null
+    },
+    "payment_methods": [
+      {
+        "type": "bank_transfer",
+        "label": "Bank transfer",
+        "value": "{\"bank_name\":\"QA Bank\",\"account_number\":\"ES9121000418450200051332\",\"clabe\":\"\",\"cbu\":\"\"}"
+      },
+      {
+        "type": "paypal",
+        "label": "<script>x</script>",
+        "value": "{\"email\":\"brian@example.com\"}"
+      },
+      {
+        "type": "bank_transfer",
+        "label": "Third method",
+        "value": "{\"bank_name\":\"QA Bank 3\",\"account_number\":\"ABC123456\",\"clabe\":\"\",\"cbu\":\"\"}"
+      }
+    ]
+  }
+}

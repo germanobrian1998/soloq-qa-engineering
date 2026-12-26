@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "cf100f6c-e87e-42be-9dd5-2edd7f896324",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "2c4cffc1-c71d-4e77-9417-ccac97dcac6e",
+    "invoice_number": "INV-2026-0401",
+    "issue_date": "2026-12-26",
+    "due_date": "2027-01-25",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 2529,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 531.09,
+    "total": 3060.09,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-26T16:52:32.647437+00:00",
+    "updated_at": "2026-12-26T16:52:32.647437+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "2c4cffc1-c71d-4e77-9417-ccac97dcac6e",
+      "name": "QA Lynda Kerluke",
+      "email": "delivered+sq42-3364dfc4@resend.dev",
+      "company": "Marquardt LLC",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "4c541d8e-ae46-4653-b295-a2f854ccb680",
+        "description": "QA service I5ov01",
+        "quantity": 1,
+        "unit_price": 231,
+        "subtotal": 231
+      },
+      {
+        "id": "ad41a629-b6e4-4fd4-a3cb-d8d0c2929b7d",
+        "description": "QA support AWf1RN",
+        "quantity": 6,
+        "unit_price": 383,
+        "subtotal": 2298
+      }
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "818d343b-26c8-4865-b09d-a508f55cfb39",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "8bcbbf42-4a9f-4039-9d78-c1c5c306817f",
+    "invoice_number": "INV-2026-0399",
+    "issue_date": "2026-12-26",
+    "due_date": "2027-01-25",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 152,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 31.92,
+    "total": 183.92,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-26T16:52:26.722465+00:00",
+    "updated_at": "2026-12-26T16:52:26.722465+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "8bcbbf42-4a9f-4039-9d78-c1c5c306817f",
+      "name": "QA Alize Macejkovic",
+      "email": "qa.client.kaitlin.2jn1b8@example.com",
+      "company": "Volkman - Waelchi",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "3b6badb8-d6ec-486e-a521-fc53120b1060",
+        "description": "QA service qpXe2w",
+        "quantity": 4,
+        "unit_price": 38,
+        "subtotal": 152
+      }
+    ]
+  }
+}

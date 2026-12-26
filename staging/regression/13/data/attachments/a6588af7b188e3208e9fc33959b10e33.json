@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "382494b7-a2d1-4f0b-b148-39e8acb62f55",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Xander Prohaska",
+    "email": "qa.client.hollie.ctpk7p@example.com",
+    "company": "Kihn, VonRueden and Abbott",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-26T16:52:00.26357+00:00",
+    "updated_at": "2026-12-26T16:52:00.26357+00:00",
+    "deleted_at": null
+  }
+}

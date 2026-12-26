@@ -1,0 +1,18 @@
+{
+  "clientId": "28761920-7687-4526-b380-d9f0ba4f390f",
+  "dueDate": "2027-01-19",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service VI9D3h",
+      "quantity": 5,
+      "unitPrice": 54
+    },
+    {
+      "description": "QA support TVIEGX",
+      "quantity": 6,
+      "unitPrice": 130
+    }
+  ],
+  "invoiceNumber": "SQ351-a260aa8e"
+}

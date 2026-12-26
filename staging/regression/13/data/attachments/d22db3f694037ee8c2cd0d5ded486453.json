@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "f929c515-7693-4878-aa6a-847ac4c06183",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "728b82ff-84b6-482f-9b17-e0963d4cc9b4",
+    "invoice_number": "SQ393-6761ffc9-A",
+    "issue_date": "2026-12-26",
+    "due_date": "2027-01-08",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 4218,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 885.78,
+    "total": 5103.78,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-26T16:52:44.911729+00:00",
+    "updated_at": "2026-12-26T16:52:44.911729+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "728b82ff-84b6-482f-9b17-e0963d4cc9b4",
+      "name": "QA Robb White V",
+      "email": "qa.client.marilou.5zwynn@example.com",
+      "company": "Runolfsdottir - Jacobs",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "791b4cf9-34fb-44d1-911f-e3069e175693",
+        "description": "QA service BKNyYL",
+        "quantity": 5,
+        "unit_price": 180,
+        "subtotal": 900
+      },
+      {
+        "id": "2c29e2de-6c3c-4f41-8b00-30540210c754",
+        "description": "QA support TtbcaS",
+        "quantity": 7,
+        "unit_price": 474,
+        "subtotal": 3318
+      }
+    ]
+  }
+}

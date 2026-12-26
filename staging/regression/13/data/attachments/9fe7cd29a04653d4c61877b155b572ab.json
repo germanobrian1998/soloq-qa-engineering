@@ -1,0 +1,72 @@
+{
+  "data": [
+    {
+      "id": "4ebacc2e-6c34-4572-b955-272b17367bf0",
+      "user_id": "10bada17-b432-42d7-b66f-e4f8a1e0e704",
+      "client_id": "970f29a0-cbb6-4a03-ad73-f14cf15f207f",
+      "invoice_number": "SQ447-d19e9d00-B",
+      "issue_date": "2026-12-26",
+      "due_date": "2027-01-20",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 3006,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 21,
+      "tax_amount": 631.26,
+      "total": 3637.26,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-26T16:51:56.603027+00:00",
+      "updated_at": "2026-12-26T16:51:56.64526+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "970f29a0-cbb6-4a03-ad73-f14cf15f207f",
+        "name": "QA Mrs. Kelli Wunsch",
+        "email": "qa.client.lupe.wlstyb@example.com",
+        "tax_id": null,
+        "company": "Murphy, Thompson and Lynch"
+      }
+    },
+    {
+      "id": "8f3fdaa9-d1f1-4054-805b-51de06e6dfd3",
+      "user_id": "10bada17-b432-42d7-b66f-e4f8a1e0e704",
+      "client_id": "970f29a0-cbb6-4a03-ad73-f14cf15f207f",
+      "invoice_number": "SQ447-0fcf5718-B",
+      "issue_date": "2026-12-26",
+      "due_date": "2027-01-05",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 3478,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 21,
+      "tax_amount": 730.38,
+      "total": 4208.38,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-26T16:51:56.155645+00:00",
+      "updated_at": "2026-12-26T16:51:56.207562+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "970f29a0-cbb6-4a03-ad73-f14cf15f207f",
+        "name": "QA Mrs. Kelli Wunsch",
+        "email": "qa.client.lupe.wlstyb@example.com",
+        "tax_id": null,
+        "company": "Murphy, Thompson and Lynch"
+      }
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "limit": 20,
+    "total": 2,
+    "totalPages": 1
+  }
+}

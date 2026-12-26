@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "442e11b3-ab76-4fb4-ba4d-7b83090b9b0b",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Kaylah Metz",
+    "email": "delivered+sq42-d631e5ab@resend.dev",
+    "company": "Feeney - Jacobson",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-26T16:52:10.762385+00:00",
+    "updated_at": "2026-12-26T16:52:10.762385+00:00",
+    "deleted_at": null
+  }
+}

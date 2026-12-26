@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "dbf66219-1303-4828-8f77-540d3f508ace",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "ecb0c9df-dec1-4cdf-913e-0f52a5b47cdf",
+    "invoice_number": "INV-2026-0398",
+    "issue_date": "2026-12-26",
+    "due_date": "2027-01-25",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 2296,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 482.16,
+    "total": 2778.16,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-26T16:52:24.090433+00:00",
+    "updated_at": "2026-12-26T16:52:24.090433+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "ecb0c9df-dec1-4cdf-913e-0f52a5b47cdf",
+      "name": "QA Delbert Klein",
+      "email": "delivered+sq42-4cf2974e@resend.dev",
+      "company": "Johnson Group",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "510d861f-9eb5-470f-9b1b-71f63c6fd84b",
+        "description": "QA service d12Y83",
+        "quantity": 5,
+        "unit_price": 252,
+        "subtotal": 1260
+      },
+      {
+        "id": "e02879d1-eb37-495d-9ed7-7446c4493f53",
+        "description": "QA support Q3iiyf",
+        "quantity": 4,
+        "unit_price": 259,
+        "subtotal": 1036
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "cdff5816-f616-4157-a884-dfac604b14be",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "442e11b3-ab76-4fb4-ba4d-7b83090b9b0b",
+    "invoice_number": "INV-2026-0396",
+    "issue_date": "2026-12-26",
+    "due_date": "2027-01-25",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 3984,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 836.64,
+    "total": 4820.64,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-26T16:52:11.160092+00:00",
+    "updated_at": "2026-12-26T16:52:11.160092+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "442e11b3-ab76-4fb4-ba4d-7b83090b9b0b",
+      "name": "QA Kaylah Metz",
+      "email": "delivered+sq42-d631e5ab@resend.dev",
+      "company": "Feeney - Jacobson",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "7c3bbfaf-20d1-4b94-9f77-d42277d50807",
+        "description": "QA service fEA5Jh",
+        "quantity": 9,
+        "unit_price": 431,
+        "subtotal": 3879
+      },
+      {
+        "id": "7468c6f8-5c5a-478a-a0e9-5d966820f541",
+        "description": "QA support 5OD4Of",
+        "quantity": 3,
+        "unit_price": 35,
+        "subtotal": 105
+      }
+    ]
+  }
+}

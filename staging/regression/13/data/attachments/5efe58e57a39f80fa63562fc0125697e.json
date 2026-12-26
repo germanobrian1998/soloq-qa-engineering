@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "2e51f63d-6bd2-485f-aa2b-59d1b1605e39",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Gennaro Stokes IV",
+    "email": "qa.client.karolann.ehu8yy@example.com",
+    "company": "Franecki Inc",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-26T16:54:41.736315+00:00",
+    "updated_at": "2026-12-26T16:54:41.736315+00:00",
+    "deleted_at": null
+  }
+}

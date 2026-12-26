@@ -1,0 +1,62 @@
+{
+  "data": {
+    "id": "420c137d-a174-4e9a-aeea-a395a46f23e6",
+    "invoice_number": "INV-2026-0397",
+    "issue_date": "2026-12-26",
+    "due_date": "2027-01-25",
+    "status": "sent",
+    "notes": null,
+    "terms": null,
+    "subtotal": 1108,
+    "discount_type": null,
+    "discount_value": 0,
+    "tax_rate": 21,
+    "tax_amount": 232.68,
+    "total": 1340.68,
+    "currency": "USD",
+    "client": {
+      "id": "52e05d6b-299d-4dc0-8dfe-8f1b93cc96b9",
+      "name": "QA Tatum King",
+      "email": "delivered+sq42-c5fa1854@resend.dev",
+      "phone": null,
+      "tax_id": null,
+      "address": null,
+      "company": "MacGyver LLC"
+    },
+    "items": [
+      {
+        "id": "f5800871-2eb3-4f49-9f58-a9cdeb198172",
+        "description": "QA service CmdE8N",
+        "quantity": 4,
+        "unit_price": 277,
+        "subtotal": 1108
+      }
+    ],
+    "business_profile": {
+      "business_name": "SoloQ QA Automation",
+      "contact_email": "***",
+      "contact_phone": null,
+      "address": null,
+      "tax_id": null,
+      "logo_url": null,
+      "default_terms": null
+    },
+    "payment_methods": [
+      {
+        "type": "bank_transfer",
+        "label": "Bank transfer",
+        "value": "{\"bank_name\":\"QA Bank\",\"account_number\":\"ES9121000418450200051332\",\"clabe\":\"\",\"cbu\":\"\"}"
+      },
+      {
+        "type": "paypal",
+        "label": "<script>x</script>",
+        "value": "{\"email\":\"brian@example.com\"}"
+      },
+      {
+        "type": "bank_transfer",
+        "label": "Third method",
+        "value": "{\"bank_name\":\"QA Bank 3\",\"account_number\":\"ABC123456\",\"clabe\":\"\",\"cbu\":\"\"}"
+      }
+    ]
+  }
+}

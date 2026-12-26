@@ -1,0 +1,18 @@
+{
+  "clientId": "010186c2-529b-45fb-ac7c-dd31b01c198e",
+  "dueDate": "2027-01-01",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service LhGEON",
+      "quantity": 6,
+      "unitPrice": 320
+    },
+    {
+      "description": "QA support 3yTiXX",
+      "quantity": 1,
+      "unitPrice": 310
+    }
+  ],
+  "invoiceNumber": "SQ393-a23b1476-B"
+}

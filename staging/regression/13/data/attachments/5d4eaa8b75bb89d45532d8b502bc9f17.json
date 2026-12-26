@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "f092b086-2009-43a2-bfd2-c8bf63ad894d",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Dr. Mireille Bailey",
+    "email": "delivered+sq42-8201feb7@resend.dev",
+    "company": "Barrows Inc",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-26T16:52:05.845228+00:00",
+    "updated_at": "2026-12-26T16:52:05.845228+00:00",
+    "deleted_at": null
+  }
+}

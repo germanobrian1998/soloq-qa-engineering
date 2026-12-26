@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "40f1088e-4f4c-4f93-a85c-bb5dcd463f94",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "0ad9c7fd-5a34-4728-8c0f-780c7d0fe53d",
+    "invoice_number": "INV-2026-0397",
+    "issue_date": "2026-12-26",
+    "due_date": "2027-01-25",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 5330,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 1119.3,
+    "total": 6449.3,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-26T16:52:13.326683+00:00",
+    "updated_at": "2026-12-26T16:52:13.326683+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "0ad9c7fd-5a34-4728-8c0f-780c7d0fe53d",
+      "name": "QA Mr. Barney Zieme",
+      "email": "delivered+sq42-cddbfba8@resend.dev",
+      "company": "Balistreri and Sons",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "f9bb0173-8127-4305-ad56-5bfbb9be1f99",
+        "description": "QA service sUdlNN",
+        "quantity": 5,
+        "unit_price": 236,
+        "subtotal": 1180
+      },
+      {
+        "id": "a8b8df67-c2d4-405e-a289-13769fe5001d",
+        "description": "QA support o8jUuS",
+        "quantity": 10,
+        "unit_price": 415,
+        "subtotal": 4150
+      }
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "e4b1fb20-2034-47aa-8853-bb2a7df352a9",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "b0f34680-32f2-490e-aeb6-7f129c05f3a6",
+    "invoice_number": "SQ371-b7fed81d-A",
+    "issue_date": "2026-12-26",
+    "due_date": "2027-01-05",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1000,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 0,
+    "tax_amount": 0,
+    "total": 1000,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-26T16:53:00.997222+00:00",
+    "updated_at": "2026-12-26T16:53:00.997222+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "b0f34680-32f2-490e-aeb6-7f129c05f3a6",
+      "name": "QA Jany Renner",
+      "email": "qa.client.tess.oh2rh3@example.com",
+      "company": "Wuckert and Sons",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "97581e91-d866-4b59-94ff-c0615a178dac",
+        "description": "QA draft A",
+        "quantity": 1,
+        "unit_price": 1000,
+        "subtotal": 1000
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "5559ad0e-486a-4099-8ca8-5d7ee1b5713b",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "72c13614-0bc2-4fb9-8087-9f7bc4c1b015",
+    "invoice_number": "SQ351-073b9d0a",
+    "issue_date": "2026-12-26",
+    "due_date": "2027-01-10",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 3108,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 652.68,
+    "total": 3760.68,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-26T16:53:32.204045+00:00",
+    "updated_at": "2026-12-26T16:53:32.204045+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "72c13614-0bc2-4fb9-8087-9f7bc4c1b015",
+      "name": "QA Zaria Ondricka",
+      "email": "qa.client.kasey.sn3yzg@example.com",
+      "company": "Nicolas-Funk, Daugherty-Lueilwitz and Yundt",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "23ca2468-17d9-416a-b551-f0ee93c2f2bc",
+        "description": "QA service YLcn6M",
+        "quantity": 7,
+        "unit_price": 388,
+        "subtotal": 2716
+      },
+      {
+        "id": "eecb6ca4-b68b-4090-9424-16461bfc718e",
+        "description": "QA support wHzgMz",
+        "quantity": 4,
+        "unit_price": 98,
+        "subtotal": 392
+      }
+    ]
+  }
+}

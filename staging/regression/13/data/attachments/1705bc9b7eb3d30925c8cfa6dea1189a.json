@@ -1,0 +1,72 @@
+{
+  "data": [
+    {
+      "id": "61734360-c7e8-495d-8e36-7c0226b446c1",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "6490af0e-c1a9-4266-b36a-ae91bf6740c5",
+      "invoice_number": "SQ371-f1772d20-F",
+      "issue_date": "2026-12-26",
+      "due_date": "2027-01-15",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 100,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 100,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-26T16:53:09.986321+00:00",
+      "updated_at": "2026-12-26T16:53:10.025295+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "6490af0e-c1a9-4266-b36a-ae91bf6740c5",
+        "name": "QA Julian Breitenberg",
+        "email": "qa.client.sidney.yox1cl@example.com",
+        "tax_id": null,
+        "company": "Rolfson - Jones"
+      }
+    },
+    {
+      "id": "6b5d5921-ef17-4d64-b31e-6f4dd866799f",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "6490af0e-c1a9-4266-b36a-ae91bf6740c5",
+      "invoice_number": "SQ371-f1772d20-E",
+      "issue_date": "2026-12-26",
+      "due_date": "2026-12-31",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 9,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 9,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-26T16:53:09.544637+00:00",
+      "updated_at": "2026-12-26T16:53:09.60631+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "6490af0e-c1a9-4266-b36a-ae91bf6740c5",
+        "name": "QA Julian Breitenberg",
+        "email": "qa.client.sidney.yox1cl@example.com",
+        "tax_id": null,
+        "company": "Rolfson - Jones"
+      }
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "limit": 2,
+    "total": 6,
+    "totalPages": 3
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "720b6e7d-761c-4b26-842b-f1f9e140219d",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Carlee Zemlak",
+    "email": "delivered+sq42-4bba02f5@resend.dev",
+    "company": "Yost - Powlowski",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-26T16:52:29.694698+00:00",
+    "updated_at": "2026-12-26T16:52:29.694698+00:00",
+    "deleted_at": null
+  }
+}

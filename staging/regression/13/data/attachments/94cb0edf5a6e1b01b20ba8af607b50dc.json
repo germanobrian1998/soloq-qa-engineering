@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "40054f8e-6591-4fe9-a40c-fd912f02e77b",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "6490af0e-c1a9-4266-b36a-ae91bf6740c5",
+    "invoice_number": "SQ371-f1772d20-B",
+    "issue_date": "2026-12-26",
+    "due_date": "2027-01-25",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 50,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 0,
+    "tax_amount": 0,
+    "total": 50,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-26T16:53:08.223042+00:00",
+    "updated_at": "2026-12-26T16:53:08.223042+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "6490af0e-c1a9-4266-b36a-ae91bf6740c5",
+      "name": "QA Julian Breitenberg",
+      "email": "qa.client.sidney.yox1cl@example.com",
+      "company": "Rolfson - Jones",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "b8d5f3eb-e119-4789-864e-f94280077777",
+        "description": "QA draft B",
+        "quantity": 1,
+        "unit_price": 50,
+        "subtotal": 50
+      }
+    ]
+  }
+}

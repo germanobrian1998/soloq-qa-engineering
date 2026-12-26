@@ -1,0 +1,18 @@
+{
+  "clientId": "eb899bbe-3328-496f-9733-454bd135f4a1",
+  "dueDate": "2027-01-10",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service VKYXWI",
+      "quantity": 5,
+      "unitPrice": 357
+    },
+    {
+      "description": "QA support waqikC",
+      "quantity": 5,
+      "unitPrice": 433
+    }
+  ],
+  "invoiceNumber": "SQ393-08f56999-A"
+}

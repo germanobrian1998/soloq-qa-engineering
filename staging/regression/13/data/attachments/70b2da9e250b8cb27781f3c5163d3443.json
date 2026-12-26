@@ -1,0 +1,18 @@
+{
+  "clientId": "970f29a0-cbb6-4a03-ad73-f14cf15f207f",
+  "dueDate": "2027-01-20",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service Mcvn2W",
+      "quantity": 4,
+      "unitPrice": 453
+    },
+    {
+      "description": "QA support 74fZOk",
+      "quantity": 6,
+      "unitPrice": 199
+    }
+  ],
+  "invoiceNumber": "SQ447-d19e9d00-B"
+}

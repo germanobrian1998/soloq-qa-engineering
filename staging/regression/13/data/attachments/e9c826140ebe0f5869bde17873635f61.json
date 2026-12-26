@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "c7d99bea-6bcd-4d87-86f8-ce626d9e25e3",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "7aee9e47-56e4-41f3-bb07-05f879775384",
+    "invoice_number": "INV-2026-0397",
+    "issue_date": "2026-12-26",
+    "due_date": "2027-01-25",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1519,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 318.99,
+    "total": 1837.99,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-26T16:52:18.796172+00:00",
+    "updated_at": "2026-12-26T16:52:18.796172+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "7aee9e47-56e4-41f3-bb07-05f879775384",
+      "name": "QA Judge Fisher",
+      "email": "qa.client.shanelle.kcvcnn@example.com",
+      "company": "Rutherford LLC",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "83a004df-6fbc-4e78-bd6f-127090157971",
+        "description": "QA service dDHYOo",
+        "quantity": 7,
+        "unit_price": 217,
+        "subtotal": 1519
+      }
+    ]
+  }
+}

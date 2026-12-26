@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "426271da-c124-4fdb-bb2e-c38481cc57c4",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "844e1639-d044-4797-ba34-0ef157249476",
+    "invoice_number": "SQ393-8f3ab425-A",
+    "issue_date": "2026-12-26",
+    "due_date": "2026-12-28",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 744,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 156.24,
+    "total": 900.24,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-26T16:52:49.698029+00:00",
+    "updated_at": "2026-12-26T16:52:49.698029+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "844e1639-d044-4797-ba34-0ef157249476",
+      "name": "QA Cali Franey PhD",
+      "email": "qa.client.john.rklm4p@example.com",
+      "company": "Witting - Rath",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "fa45758f-aa19-43c3-8978-8dd6bf8e9ffb",
+        "description": "QA service 5S0Tkk",
+        "quantity": 1,
+        "unit_price": 340,
+        "subtotal": 340
+      },
+      {
+        "id": "11079cb9-287a-4aa3-bdef-846fb6588434",
+        "description": "QA support JixcaV",
+        "quantity": 2,
+        "unit_price": 202,
+        "subtotal": 404
+      }
+    ]
+  }
+}

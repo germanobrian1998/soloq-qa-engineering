@@ -1,0 +1,72 @@
+{
+  "data": [
+    {
+      "id": "66dc9573-8459-46e8-a2d9-1a00ad9538af",
+      "user_id": "10bada17-b432-42d7-b66f-e4f8a1e0e704",
+      "client_id": "010186c2-529b-45fb-ac7c-dd31b01c198e",
+      "invoice_number": "SQ393-a23b1476-B",
+      "issue_date": "2026-12-26",
+      "due_date": "2027-01-01",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 2230,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 21,
+      "tax_amount": 468.3,
+      "total": 2698.3,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-26T16:52:51.202585+00:00",
+      "updated_at": "2026-12-26T16:52:51.24342+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "010186c2-529b-45fb-ac7c-dd31b01c198e",
+        "name": "QA Anya Heller-Hilpert",
+        "email": "qa.client.lonnie.qw3s94@example.com",
+        "tax_id": null,
+        "company": "Dietrich Group"
+      }
+    },
+    {
+      "id": "c0ceb8ff-f433-4fba-8dc2-7003e6f26508",
+      "user_id": "10bada17-b432-42d7-b66f-e4f8a1e0e704",
+      "client_id": "010186c2-529b-45fb-ac7c-dd31b01c198e",
+      "invoice_number": "SQ393-8f3ab425-B",
+      "issue_date": "2026-12-26",
+      "due_date": "2027-01-09",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 2437,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 21,
+      "tax_amount": 511.77,
+      "total": 2948.77,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-26T16:52:50.796359+00:00",
+      "updated_at": "2026-12-26T16:52:50.829811+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "010186c2-529b-45fb-ac7c-dd31b01c198e",
+        "name": "QA Anya Heller-Hilpert",
+        "email": "qa.client.lonnie.qw3s94@example.com",
+        "tax_id": null,
+        "company": "Dietrich Group"
+      }
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "limit": 50,
+    "total": 2,
+    "totalPages": 1
+  }
+}

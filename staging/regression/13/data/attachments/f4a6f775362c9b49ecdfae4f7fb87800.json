@@ -1,0 +1,18 @@
+{
+  "clientId": "88906ebc-2676-4ebd-b344-403b5dfc09ff",
+  "dueDate": "2027-01-22",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service gWCnmz",
+      "quantity": 6,
+      "unitPrice": 268
+    },
+    {
+      "description": "QA support mHVS7a",
+      "quantity": 9,
+      "unitPrice": 115
+    }
+  ],
+  "invoiceNumber": "SQ351-c350e344"
+}

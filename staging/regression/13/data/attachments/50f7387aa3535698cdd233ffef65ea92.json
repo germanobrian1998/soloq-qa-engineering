@@ -1,0 +1,18 @@
+{
+  "clientId": "ae12cd4c-67b6-4d71-8982-666df4ae9d5a",
+  "dueDate": "2027-01-06",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service jESNtt",
+      "quantity": 9,
+      "unitPrice": 459
+    },
+    {
+      "description": "QA support QLsT7Y",
+      "quantity": 3,
+      "unitPrice": 381
+    }
+  ],
+  "invoiceNumber": "SQ447-2abadd1a-B"
+}

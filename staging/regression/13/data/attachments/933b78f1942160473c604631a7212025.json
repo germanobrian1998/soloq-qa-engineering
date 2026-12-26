@@ -1,0 +1,69 @@
+{
+  "data": {
+    "id": "dbf66219-1303-4828-8f77-540d3f508ace",
+    "invoice_number": "INV-2026-0398",
+    "issue_date": "2026-12-26",
+    "due_date": "2027-01-25",
+    "status": "sent",
+    "notes": null,
+    "terms": null,
+    "subtotal": 2296,
+    "discount_type": null,
+    "discount_value": 0,
+    "tax_rate": 21,
+    "tax_amount": 482.16,
+    "total": 2778.16,
+    "currency": "USD",
+    "client": {
+      "id": "ecb0c9df-dec1-4cdf-913e-0f52a5b47cdf",
+      "name": "QA Delbert Klein",
+      "email": "delivered+sq42-4cf2974e@resend.dev",
+      "phone": null,
+      "tax_id": null,
+      "address": null,
+      "company": "Johnson Group"
+    },
+    "items": [
+      {
+        "id": "510d861f-9eb5-470f-9b1b-71f63c6fd84b",
+        "description": "QA service d12Y83",
+        "quantity": 5,
+        "unit_price": 252,
+        "subtotal": 1260
+      },
+      {
+        "id": "e02879d1-eb37-495d-9ed7-7446c4493f53",
+        "description": "QA support Q3iiyf",
+        "quantity": 4,
+        "unit_price": 259,
+        "subtotal": 1036
+      }
+    ],
+    "business_profile": {
+      "business_name": "SoloQ QA Automation",
+      "contact_email": "***",
+      "contact_phone": null,
+      "address": null,
+      "tax_id": null,
+      "logo_url": null,
+      "default_terms": null
+    },
+    "payment_methods": [
+      {
+        "type": "bank_transfer",
+        "label": "Bank transfer",
+        "value": "{\"bank_name\":\"QA Bank\",\"account_number\":\"ES9121000418450200051332\",\"clabe\":\"\",\"cbu\":\"\"}"
+      },
+      {
+        "type": "paypal",
+        "label": "<script>x</script>",
+        "value": "{\"email\":\"brian@example.com\"}"
+      },
+      {
+        "type": "bank_transfer",
+        "label": "Third method",
+        "value": "{\"bank_name\":\"QA Bank 3\",\"account_number\":\"ABC123456\",\"clabe\":\"\",\"cbu\":\"\"}"
+      }
+    ]
+  }
+}

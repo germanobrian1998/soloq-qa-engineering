@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "920ef085-f5a8-4c39-ac2b-d6838920c7ca",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "dbe962b4-5455-4002-8069-63fc5e4fad9c",
+    "invoice_number": "INV-2026-0403",
+    "issue_date": "2026-12-26",
+    "due_date": "2027-01-05",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1328,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 278.88,
+    "total": 1606.88,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-26T16:53:34.462356+00:00",
+    "updated_at": "2026-12-26T16:53:34.462356+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "dbe962b4-5455-4002-8069-63fc5e4fad9c",
+      "name": "QA Donnell Farrell",
+      "email": "qa.client.mireille.0zyks3@example.com",
+      "company": "Braun, Koelpin and Ondricka",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "944df75c-7a6e-44e4-b51f-56d0ed4350bb",
+        "description": "QA service TwFxRu",
+        "quantity": 3,
+        "unit_price": 200,
+        "subtotal": 600
+      },
+      {
+        "id": "e7869ceb-5f78-4627-892c-789874e1d79f",
+        "description": "QA support KCpB6M",
+        "quantity": 8,
+        "unit_price": 91,
+        "subtotal": 728
+      }
+    ]
+  }
+}

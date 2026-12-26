@@ -1,0 +1,12 @@
+{
+  "clientId": "83830f6d-b702-47fd-9e05-cad182532526",
+  "dueDate": "2027-01-25",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service COTGV5",
+      "quantity": 2,
+      "unitPrice": 357
+    }
+  ]
+}

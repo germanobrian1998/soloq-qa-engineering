@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "0cd80353-e946-4ed5-9690-6d7daa8bf7a6",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Camilla Altenwerth",
+    "email": "delivered+sq42-53570b8a@resend.dev",
+    "company": "Leannon LLC",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-26T16:54:49.3539+00:00",
+    "updated_at": "2026-12-26T16:54:49.3539+00:00",
+    "deleted_at": null
+  }
+}

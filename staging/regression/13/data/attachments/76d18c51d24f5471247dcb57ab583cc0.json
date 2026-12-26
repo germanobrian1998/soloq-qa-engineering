@@ -1,0 +1,72 @@
+{
+  "data": [
+    {
+      "id": "4b444d18-b297-4032-95b3-e86b06e2723b",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "1ad7989a-7b95-4605-bae2-2e73430b214c",
+      "invoice_number": "SQ371-846bd700-B",
+      "issue_date": "2026-12-26",
+      "due_date": "2027-01-25",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 50,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 50,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-26T16:53:15.361735+00:00",
+      "updated_at": "2026-12-26T16:53:15.410148+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "1ad7989a-7b95-4605-bae2-2e73430b214c",
+        "name": "QA Hal Weber",
+        "email": "qa.client.sierra.qvnp21@example.com",
+        "tax_id": null,
+        "company": "MacGyver - Conn"
+      }
+    },
+    {
+      "id": "501f339d-9b99-4244-8f95-bee8bf6023eb",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "1ad7989a-7b95-4605-bae2-2e73430b214c",
+      "invoice_number": "SQ371-846bd700-C",
+      "issue_date": "2026-12-26",
+      "due_date": "2027-01-15",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 99.99,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 99.99,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-26T16:53:15.801177+00:00",
+      "updated_at": "2026-12-26T16:53:15.835464+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "1ad7989a-7b95-4605-bae2-2e73430b214c",
+        "name": "QA Hal Weber",
+        "email": "qa.client.sierra.qvnp21@example.com",
+        "tax_id": null,
+        "company": "MacGyver - Conn"
+      }
+    }
+  ],
+  "pagination": {
+    "page": 2,
+    "limit": 2,
+    "total": 6,
+    "totalPages": 3
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "3bd4c3ae-61c8-4427-8d04-17e38aec606a",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Ali Maggio-Moen",
+    "email": "qa.client.marc.gqlh3e@example.com",
+    "company": "Oberbrunner - O'Keefe",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-26T16:53:21.774005+00:00",
+    "updated_at": "2026-12-26T16:53:21.774005+00:00",
+    "deleted_at": null
+  }
+}

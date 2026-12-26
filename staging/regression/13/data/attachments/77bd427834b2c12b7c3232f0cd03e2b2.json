@@ -1,0 +1,17 @@
+{
+  "clientId": "720b6e7d-761c-4b26-842b-f1f9e140219d",
+  "dueDate": "2027-01-25",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service qdgwSY",
+      "quantity": 2,
+      "unitPrice": 304
+    },
+    {
+      "description": "QA support 1PhhN5",
+      "quantity": 8,
+      "unitPrice": 53
+    }
+  ]
+}

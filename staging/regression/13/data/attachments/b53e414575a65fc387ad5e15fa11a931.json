@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "65078696-7222-43db-aac6-fec2e7d77495",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "48c2b590-ba0b-4de6-851b-ec62829f0930",
+    "invoice_number": "INV-2026-0402",
+    "issue_date": "2026-12-26",
+    "due_date": "2027-01-25",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 2110,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 443.1,
+    "total": 2553.1,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-26T16:52:36.839645+00:00",
+    "updated_at": "2026-12-26T16:52:36.839645+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "48c2b590-ba0b-4de6-851b-ec62829f0930",
+      "name": "QA Trevion Wolff",
+      "email": "delivered+sq42-073aa84f@resend.dev",
+      "company": "Leuschke and Sons",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "767da18c-2019-4c5e-846f-74b586bb3490",
+        "description": "QA service hznCvb",
+        "quantity": 2,
+        "unit_price": 440,
+        "subtotal": 880
+      },
+      {
+        "id": "b4a8ba73-e79e-4b01-96aa-0b7fe4906030",
+        "description": "QA support cGhJ5S",
+        "quantity": 5,
+        "unit_price": 246,
+        "subtotal": 1230
+      }
+    ]
+  }
+}

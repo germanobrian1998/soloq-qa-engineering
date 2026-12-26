@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "6490af0e-c1a9-4266-b36a-ae91bf6740c5",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Julian Breitenberg",
+    "email": "qa.client.sidney.yox1cl@example.com",
+    "company": "Rolfson - Jones",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-26T16:53:07.497652+00:00",
+    "updated_at": "2026-12-26T16:53:07.497652+00:00",
+    "deleted_at": null
+  }
+}

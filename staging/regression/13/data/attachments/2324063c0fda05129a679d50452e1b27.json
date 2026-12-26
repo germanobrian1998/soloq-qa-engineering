@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "844e1639-d044-4797-ba34-0ef157249476",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Cali Franey PhD",
+    "email": "qa.client.john.rklm4p@example.com",
+    "company": "Witting - Rath",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-26T16:52:49.331748+00:00",
+    "updated_at": "2026-12-26T16:52:49.331748+00:00",
+    "deleted_at": null
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "b6b5647f-07a0-4196-9691-c350eb39ea14",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "862a040a-3dce-4af6-b63c-0ab0559c5b3b",
+    "invoice_number": "SQ371-474aeca4-A",
+    "issue_date": "2026-12-26",
+    "due_date": "2027-01-05",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1000,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 0,
+    "tax_amount": 0,
+    "total": 1000,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-26T16:52:54.284689+00:00",
+    "updated_at": "2026-12-26T16:52:54.284689+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "862a040a-3dce-4af6-b63c-0ab0559c5b3b",
+      "name": "QA Fred Stamm",
+      "email": "qa.client.marco.x7tlql@example.com",
+      "company": "Bayer - Bruen",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "6130aaaa-994a-430a-96ec-78240d444428",
+        "description": "QA draft A",
+        "quantity": 1,
+        "unit_price": 1000,
+        "subtotal": 1000
+      }
+    ]
+  }
+}

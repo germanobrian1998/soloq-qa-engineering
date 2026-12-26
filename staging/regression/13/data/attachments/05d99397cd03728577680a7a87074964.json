@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "ecb0c9df-dec1-4cdf-913e-0f52a5b47cdf",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Delbert Klein",
+    "email": "delivered+sq42-4cf2974e@resend.dev",
+    "company": "Johnson Group",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-26T16:52:23.559894+00:00",
+    "updated_at": "2026-12-26T16:52:23.559894+00:00",
+    "deleted_at": null
+  }
+}

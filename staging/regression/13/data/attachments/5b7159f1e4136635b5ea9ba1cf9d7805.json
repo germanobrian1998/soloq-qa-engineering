@@ -1,0 +1,17 @@
+{
+  "clientId": "dbe962b4-5455-4002-8069-63fc5e4fad9c",
+  "dueDate": "2027-01-05",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service TwFxRu",
+      "quantity": 3,
+      "unitPrice": 200
+    },
+    {
+      "description": "QA support KCpB6M",
+      "quantity": 8,
+      "unitPrice": 91
+    }
+  ]
+}

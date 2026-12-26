@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "9916bc9a-653d-4dd6-b427-f038aad7b370",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "88906ebc-2676-4ebd-b344-403b5dfc09ff",
+    "invoice_number": "SQ351-c350e344",
+    "issue_date": "2026-12-26",
+    "due_date": "2027-01-22",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 2643,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 555.03,
+    "total": 3198.03,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-26T16:53:24.416893+00:00",
+    "updated_at": "2026-12-26T16:53:24.416893+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "88906ebc-2676-4ebd-b344-403b5dfc09ff",
+      "name": "QA Herman Abernathy",
+      "email": "qa.client.tracy.zldta2@example.com",
+      "company": "Leuschke - Green",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "36038d78-3d6c-442d-893c-08cdedbc1c5e",
+        "description": "QA service gWCnmz",
+        "quantity": 6,
+        "unit_price": 268,
+        "subtotal": 1608
+      },
+      {
+        "id": "9798db84-c490-429f-9f7c-d9f5d2a37202",
+        "description": "QA support mHVS7a",
+        "quantity": 9,
+        "unit_price": 115,
+        "subtotal": 1035
+      }
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "f852eb50-1071-47c1-a04c-7cf7fe6d13aa",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "83830f6d-b702-47fd-9e05-cad182532526",
+    "invoice_number": "INV-2026-0404",
+    "issue_date": "2026-12-26",
+    "due_date": "2027-01-25",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 714,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 149.94,
+    "total": 863.94,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-26T16:55:02.870718+00:00",
+    "updated_at": "2026-12-26T16:55:02.870718+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "83830f6d-b702-47fd-9e05-cad182532526",
+      "name": "QA Mrs. Lilliana Cormier IV",
+      "email": "delivered+sq42-59bf3b32@resend.dev",
+      "company": "Hoeger LLC",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "de433b06-525c-432c-a9b3-b57812f5081a",
+        "description": "QA service COTGV5",
+        "quantity": 2,
+        "unit_price": 357,
+        "subtotal": 714
+      }
+    ]
+  }
+}

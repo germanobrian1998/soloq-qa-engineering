@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "d64730b8-c44e-485c-9260-ac5d8f3618e8",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "c90fc896-c604-4637-9c01-0aff68a65e42",
+    "invoice_number": "SQ351-d3067cdf",
+    "issue_date": "2026-12-26",
+    "due_date": "2027-01-02",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 2007,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 421.47,
+    "total": 2428.47,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-26T16:53:29.566721+00:00",
+    "updated_at": "2026-12-26T16:53:29.566721+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "c90fc896-c604-4637-9c01-0aff68a65e42",
+      "name": "QA Heather Cormier",
+      "email": "qa.client.omari.lqnafh@example.com",
+      "company": "Fisher LLC",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "eb5c65ab-c226-4d33-b599-8f747d00ba15",
+        "description": "QA service V3wh6d",
+        "quantity": 7,
+        "unit_price": 49,
+        "subtotal": 343
+      },
+      {
+        "id": "34c4c2c3-a466-428a-9a7d-496f255cf809",
+        "description": "QA support o8NktN",
+        "quantity": 8,
+        "unit_price": 208,
+        "subtotal": 1664
+      }
+    ]
+  }
+}

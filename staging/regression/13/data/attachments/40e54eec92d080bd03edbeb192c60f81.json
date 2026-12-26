@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "7aee9e47-56e4-41f3-bb07-05f879775384",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Judge Fisher",
+    "email": "qa.client.shanelle.kcvcnn@example.com",
+    "company": "Rutherford LLC",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-26T16:52:18.406116+00:00",
+    "updated_at": "2026-12-26T16:52:18.406116+00:00",
+    "deleted_at": null
+  }
+}

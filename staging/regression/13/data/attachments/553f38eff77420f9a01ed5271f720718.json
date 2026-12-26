@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "33332f0f-73b8-4f5f-84ac-c628bc6b9dd9",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "0cd80353-e946-4ed5-9690-6d7daa8bf7a6",
+    "invoice_number": "INV-2026-0403",
+    "issue_date": "2026-12-26",
+    "due_date": "2027-01-25",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 3042,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 638.82,
+    "total": 3680.82,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-26T16:54:49.873982+00:00",
+    "updated_at": "2026-12-26T16:54:49.873982+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "0cd80353-e946-4ed5-9690-6d7daa8bf7a6",
+      "name": "QA Camilla Altenwerth",
+      "email": "delivered+sq42-53570b8a@resend.dev",
+      "company": "Leannon LLC",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "fe7527e0-e60d-4fc1-bd1b-11e796d883cc",
+        "description": "QA service 6rhkud",
+        "quantity": 7,
+        "unit_price": 226,
+        "subtotal": 1582
+      },
+      {
+        "id": "9aad08e6-1fa7-4b59-afc5-d22af5b10a53",
+        "description": "QA support zncYid",
+        "quantity": 4,
+        "unit_price": 365,
+        "subtotal": 1460
+      }
+    ]
+  }
+}

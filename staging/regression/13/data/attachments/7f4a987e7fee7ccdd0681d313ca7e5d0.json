@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "adb44a59-bed1-40ce-a36d-0f0d39ed1470",
+    "user_id": "10bada17-b432-42d7-b66f-e4f8a1e0e704",
+    "client_id": "ae12cd4c-67b6-4d71-8982-666df4ae9d5a",
+    "invoice_number": "SQ447-2abadd1a-B",
+    "issue_date": "2026-12-26",
+    "due_date": "2027-01-06",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 5274,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 1107.54,
+    "total": 6381.54,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-26T16:52:01.744798+00:00",
+    "updated_at": "2026-12-26T16:52:01.744798+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "ae12cd4c-67b6-4d71-8982-666df4ae9d5a",
+      "name": "QA Dr. Elinor Daniel",
+      "email": "qa.client.aidan.h9dynq@example.com",
+      "company": "Goyette, Olson and Schaden",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "fabf4483-7ea4-4cf8-b37a-7ffe1657ca7e",
+        "description": "QA service jESNtt",
+        "quantity": 9,
+        "unit_price": 459,
+        "subtotal": 4131
+      },
+      {
+        "id": "313402c8-9b41-4569-8bde-30570ba47981",
+        "description": "QA support QLsT7Y",
+        "quantity": 3,
+        "unit_price": 381,
+        "subtotal": 1143
+      }
+    ]
+  }
+}

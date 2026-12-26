@@ -1,0 +1,18 @@
+{
+  "clientId": "532df013-898e-49ac-8ed1-ab1c16753025",
+  "dueDate": "2027-01-01",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service xQedPE",
+      "quantity": 10,
+      "unitPrice": 56
+    },
+    {
+      "description": "QA support aouwPf",
+      "quantity": 8,
+      "unitPrice": 56
+    }
+  ],
+  "invoiceNumber": "SQ393-d0a6fcb9-B"
+}

@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "88906ebc-2676-4ebd-b344-403b5dfc09ff",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Herman Abernathy",
+    "email": "qa.client.tracy.zldta2@example.com",
+    "company": "Leuschke - Green",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-26T16:53:24.074337+00:00",
+    "updated_at": "2026-12-26T16:53:24.074337+00:00",
+    "deleted_at": null
+  }
+}

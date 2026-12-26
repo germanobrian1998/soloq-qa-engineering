@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "dbe962b4-5455-4002-8069-63fc5e4fad9c",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Donnell Farrell",
+    "email": "qa.client.mireille.0zyks3@example.com",
+    "company": "Braun, Koelpin and Ondricka",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-26T16:53:34.059818+00:00",
+    "updated_at": "2026-12-26T16:53:34.059818+00:00",
+    "deleted_at": null
+  }
+}

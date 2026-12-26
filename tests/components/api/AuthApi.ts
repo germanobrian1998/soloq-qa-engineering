@@ -90,7 +90,7 @@ export class AuthApi extends ApiBase {
 
     expect(response.status()).toBe(400);
     expect(body.error_code).toBe('invalid_credentials');
-    expect(body.access_token).toBeUndefined();
+    expect('access_token' in body).toBe(false);
 
     return [response, body, credentials];
   }

@@ -88,7 +88,7 @@ export class ApiBase extends TestContext {
 
     const body = await this.getResponseJsonObject<TBody>(response);
 
-    await attachRequestResponseToAllure({ url: endpoint, method: 'GET', responseBody: options.toAttachment?.(body) ?? body });
+    await attachRequestResponseToAllure({ url: endpoint, method: 'GET', responseBody: options.toAttachment ? options.toAttachment(body) : body });
 
     return [response, body];
   }

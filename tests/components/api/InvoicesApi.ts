@@ -76,6 +76,11 @@ const DEFAULT_PAGE_SIZE = 20;
 const STABLE_READ_LIMIT_MS = 30_000;
 const MAX_PAGE_SIZE = 50;
 
+// A failed assertion prints what it compares into the public report, so a list answer is compared by row id.
+function withRowIds(body: ListInvoicesBody) {
+  return { ...body, data: body.data?.map(invoice => invoice.id) };
+}
+
 export class InvoicesApi extends ApiBase {
   private readonly createdIds: string[] = [];
 
@@ -405,7 +410,7 @@ export class InvoicesApi extends ApiBase {
     const [response, body] = await this.listInvoices(query);
 
     expect(response.status()).toBe(401);
-    expect(body).toEqual({ error: 'No autorizado' });
+    expect(withRowIds(body)).toEqual({ error: 'No autorizado' });
 
     return [response, body];
   }
@@ -449,14 +454,14 @@ export class InvoicesApi extends ApiBase {
     const [response, body] = await this.listInvoices({ ...query, clientId: foreignClientId });
 
     expect(response.status()).toBe(200);
-    expect(body).toEqual({
+    expect(withRowIds(body)).toEqual({
       data: [],
       pagination: { page: 1, limit: DEFAULT_PAGE_SIZE, total: 0, totalPages: 0 },
     });
 
     const [unknownResponse, unknownBody] = await this.listInvoices({ ...query, clientId: randomUUID() });
     expect(unknownResponse.status()).toBe(200);
-    expect(unknownBody).toEqual(body);
+    expect(withRowIds(unknownBody)).toEqual(withRowIds(body));
 
     const foreign = await this.getSendState(foreignInvoiceId, foreignOwnerToken);
     expect(foreign.invoice.status).toBe('draft');
@@ -517,7 +522,7 @@ export class InvoicesApi extends ApiBase {
         continue;
       }
 
-      expect(body.data).toEqual([]);
+      expect(withRowIds(body).data).toEqual([]);
       expect(after.total).toBe(before.total);
       expect(before.totalPages).toBe(Math.ceil(before.total / DEFAULT_PAGE_SIZE));
       expect(body.pagination).toEqual({

@@ -23,6 +23,7 @@ import { setTimeout as delay } from 'node:timers/promises';
 import { ApiBase } from '@api/ApiBase';
 import { expect, test } from '@playwright/test';
 import { atc, step } from '@utils/decorators';
+import { withholdForeignRows } from '@utils/foreignRows';
 
 export type SendResult = [APIResponse, SendInvoiceBody, SendInvoicePayload];
 
@@ -170,7 +171,10 @@ export class InvoicesApi extends ApiBase {
         .filter(([, value]) => value !== undefined)
         .map(([name, value]) => [name, String(value)]),
     );
-    return this.apiGET<ListInvoicesBody>('/invoices', { params });
+    return this.apiGET<ListInvoicesBody>('/invoices', {
+      params,
+      toAttachment: body => ({ ...body, data: body.data && withholdForeignRows(body.data, this.authToken) }),
+    });
   }
 
   @step

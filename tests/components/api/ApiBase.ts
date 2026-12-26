@@ -75,7 +75,7 @@ export class ApiBase extends TestContext {
   // protected on purpose: tests go through an ATC or @step helper, never raw HTTP.
   protected async apiGET<TBody = Record<string, unknown>>(
     endpoint: string,
-    options: RequestOptions = {},
+    options: RequestOptions & { toAttachment?: (body: TBody) => unknown } = {},
   ): Promise<[APIResponse, TBody]> {
     const url = this.apiEndpoint(endpoint);
     const headers = this.buildHeaders(options.headers);
@@ -88,7 +88,7 @@ export class ApiBase extends TestContext {
 
     const body = await this.getResponseJsonObject<TBody>(response);
 
-    await attachRequestResponseToAllure({ url: endpoint, method: 'GET', responseBody: body });
+    await attachRequestResponseToAllure({ url: endpoint, method: 'GET', responseBody: options.toAttachment?.(body) ?? body });
 
     return [response, body];
   }

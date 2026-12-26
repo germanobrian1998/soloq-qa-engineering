@@ -80,11 +80,8 @@ export default defineConfig({
 
   use: {
     baseURL,
-    // `retain-on-failure` on BOTH sides, deliberately. `on-first-retry` was the
-    // local value, and `retries: 0` above means there is never a first retry —
-    // so a local failure produced no trace at all, which is the one artifact
-    // you need for the failure you just got.
-    trace: 'retain-on-failure',
+    // Off in CI: a trace holds the session tokens, the scrub cannot clean a zip, and the report and artifacts are public.
+    trace: env.isCI ? 'off' : 'retain-on-failure',
     screenshot: config.reporting.screenshotOnFailure ? 'only-on-failure' : 'off',
     video: env.isCI && config.reporting.videoOnFailure ? 'retain-on-failure' : 'off',
     headless: env.isCI || config.browser.headless,

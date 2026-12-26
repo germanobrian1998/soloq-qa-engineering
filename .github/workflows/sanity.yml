@@ -237,6 +237,8 @@ jobs:
     name: Build & Deploy Allure Report
     needs: SanityTest
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     if: ${{ always() && github.event.inputs.generate_allure != 'false' }}
 
     steps:

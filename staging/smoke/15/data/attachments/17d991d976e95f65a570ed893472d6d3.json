@@ -1,0 +1,17 @@
+{
+  "clientId": "d3b6ad25-9a6f-496a-a84f-6414073e7025",
+  "dueDate": "2027-01-25",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service gz5Chv",
+      "quantity": 9,
+      "unitPrice": 14
+    },
+    {
+      "description": "QA support uTBUQt",
+      "quantity": 2,
+      "unitPrice": 459
+    }
+  ]
+}

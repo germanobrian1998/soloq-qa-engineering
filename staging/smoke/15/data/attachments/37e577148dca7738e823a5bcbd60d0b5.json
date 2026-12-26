@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "b2dae24d-bf39-480b-8a75-a0d6b96fc7a8",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Mrs. Shanelle Jacobson",
+    "email": "qa.client.regan.khyiil@example.com",
+    "company": "Goodwin, Sanford and Grimes",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-26T16:48:04.755202+00:00",
+    "updated_at": "2026-12-26T16:48:04.755202+00:00",
+    "deleted_at": null
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "841276b8-6981-44b6-a78f-ec309c32ddc4",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "97532318-f3ed-4b49-b6c0-c187a0bffc3a",
+    "invoice_number": "SQ371-97acdc04-D",
+    "issue_date": "2026-12-26",
+    "due_date": "2027-01-15",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 50,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 0,
+    "tax_amount": 0,
+    "total": 50,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-26T16:48:19.390999+00:00",
+    "updated_at": "2026-12-26T16:48:19.390999+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "97532318-f3ed-4b49-b6c0-c187a0bffc3a",
+      "name": "QA Dameon Langworth",
+      "email": "qa.client.luciano.rrybwb@example.com",
+      "company": "Goodwin - Ward",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "5a1fdfb1-b924-414f-ae48-8ac954e9118c",
+        "description": "QA draft D",
+        "quantity": 1,
+        "unit_price": 50,
+        "subtotal": 50
+      }
+    ]
+  }
+}

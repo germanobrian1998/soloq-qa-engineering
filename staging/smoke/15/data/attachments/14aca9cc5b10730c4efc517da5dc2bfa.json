@@ -1,0 +1,72 @@
+{
+  "data": [
+    {
+      "id": "0eb31da7-7dbd-4980-bc7f-a5c6ec7f826a",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "b2dae24d-bf39-480b-8a75-a0d6b96fc7a8",
+      "invoice_number": "SQ371-4cbae1a8-C",
+      "issue_date": "2026-12-26",
+      "due_date": "2027-01-15",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 99.99,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 99.99,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-26T16:48:05.919191+00:00",
+      "updated_at": "2026-12-26T16:48:05.95825+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "b2dae24d-bf39-480b-8a75-a0d6b96fc7a8",
+        "name": "QA Mrs. Shanelle Jacobson",
+        "email": "qa.client.regan.khyiil@example.com",
+        "tax_id": null,
+        "company": "Goodwin, Sanford and Grimes"
+      }
+    },
+    {
+      "id": "c76ecc4a-1878-453f-bcb9-1d4168501851",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "b2dae24d-bf39-480b-8a75-a0d6b96fc7a8",
+      "invoice_number": "SQ371-4cbae1a8-B",
+      "issue_date": "2026-12-26",
+      "due_date": "2027-01-25",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 50,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 50,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-26T16:48:05.53443+00:00",
+      "updated_at": "2026-12-26T16:48:05.568391+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "b2dae24d-bf39-480b-8a75-a0d6b96fc7a8",
+        "name": "QA Mrs. Shanelle Jacobson",
+        "email": "qa.client.regan.khyiil@example.com",
+        "tax_id": null,
+        "company": "Goodwin, Sanford and Grimes"
+      }
+    }
+  ],
+  "pagination": {
+    "page": 3,
+    "limit": 2,
+    "total": 6,
+    "totalPages": 3
+  }
+}

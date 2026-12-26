@@ -1,0 +1,17 @@
+{
+  "clientId": "df832499-9851-4181-aee6-2a8243f34c0e",
+  "dueDate": "2027-01-25",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service Nf1D8j",
+      "quantity": 5,
+      "unitPrice": 389
+    },
+    {
+      "description": "QA support f78tkq",
+      "quantity": 10,
+      "unitPrice": 53
+    }
+  ]
+}

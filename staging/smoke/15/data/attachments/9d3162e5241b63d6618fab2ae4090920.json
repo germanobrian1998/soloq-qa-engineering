@@ -1,0 +1,69 @@
+{
+  "data": {
+    "id": "430c0899-74c8-4b5f-816a-e2cda57f5fb2",
+    "invoice_number": "INV-2026-0396",
+    "issue_date": "2026-12-26",
+    "due_date": "2027-01-21",
+    "status": "draft",
+    "notes": null,
+    "terms": null,
+    "subtotal": 2672,
+    "discount_type": null,
+    "discount_value": 0,
+    "tax_rate": 21,
+    "tax_amount": 561.12,
+    "total": 3233.12,
+    "currency": "USD",
+    "client": {
+      "id": "c1c206c8-cafb-4a4f-8699-969bd3df1be3",
+      "name": "QA Tyree Raynor-Zieme",
+      "email": "qa.client.maryam.ue6shc@example.com",
+      "phone": null,
+      "tax_id": null,
+      "address": null,
+      "company": "Hane - Hettinger"
+    },
+    "items": [
+      {
+        "id": "9a2d6aa4-fc5c-4059-a51b-a96e2e336ef8",
+        "description": "QA service uabA5I",
+        "quantity": 8,
+        "unit_price": 65,
+        "subtotal": 520
+      },
+      {
+        "id": "3ce6236d-cd77-4e7e-ab8e-2f4f2ea521dc",
+        "description": "QA support J386PH",
+        "quantity": 8,
+        "unit_price": 269,
+        "subtotal": 2152
+      }
+    ],
+    "business_profile": {
+      "business_name": "SoloQ QA Automation",
+      "contact_email": "***",
+      "contact_phone": null,
+      "address": null,
+      "tax_id": null,
+      "logo_url": null,
+      "default_terms": null
+    },
+    "payment_methods": [
+      {
+        "type": "bank_transfer",
+        "label": "Bank transfer",
+        "value": "{\"bank_name\":\"QA Bank\",\"account_number\":\"ES9121000418450200051332\",\"clabe\":\"\",\"cbu\":\"\"}"
+      },
+      {
+        "type": "paypal",
+        "label": "<script>x</script>",
+        "value": "{\"email\":\"brian@example.com\"}"
+      },
+      {
+        "type": "bank_transfer",
+        "label": "Third method",
+        "value": "{\"bank_name\":\"QA Bank 3\",\"account_number\":\"ABC123456\",\"clabe\":\"\",\"cbu\":\"\"}"
+      }
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "data": [
+    {
+      "id": "22c1eb2e-e264-4ba7-acd4-0d4ad1fbbcb7",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "97532318-f3ed-4b49-b6c0-c187a0bffc3a",
+      "invoice_number": "SQ371-97acdc04-F",
+      "issue_date": "2026-12-26",
+      "due_date": "2027-01-15",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 100,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 100,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-26T16:48:20.094667+00:00",
+      "updated_at": "2026-12-26T16:48:20.133019+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "97532318-f3ed-4b49-b6c0-c187a0bffc3a",
+        "name": "QA Dameon Langworth",
+        "email": "qa.client.luciano.rrybwb@example.com",
+        "tax_id": null,
+        "company": "Goodwin - Ward"
+      }
+    },
+    {
+      "id": "ac077a98-0762-4de6-9af2-b54169a51c7d",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "97532318-f3ed-4b49-b6c0-c187a0bffc3a",
+      "invoice_number": "SQ371-97acdc04-A",
+      "issue_date": "2026-12-26",
+      "due_date": "2027-01-05",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 1000,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 1000,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-26T16:48:18.150859+00:00",
+      "updated_at": "2026-12-26T16:48:18.189336+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "97532318-f3ed-4b49-b6c0-c187a0bffc3a",
+        "name": "QA Dameon Langworth",
+        "email": "qa.client.luciano.rrybwb@example.com",
+        "tax_id": null,
+        "company": "Goodwin - Ward"
+      }
+    }
+  ],
+  "pagination": {
+    "page": 3,
+    "limit": 2,
+    "total": 6,
+    "totalPages": 3
+  }
+}

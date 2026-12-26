@@ -1,0 +1,62 @@
+{
+  "data": {
+    "id": "4fac4874-59ce-45ff-97bb-13bc6ac9d209",
+    "invoice_number": "INV-2026-0394",
+    "issue_date": "2026-12-26",
+    "due_date": "2027-01-25",
+    "status": "sent",
+    "notes": null,
+    "terms": null,
+    "subtotal": 3200,
+    "discount_type": null,
+    "discount_value": 0,
+    "tax_rate": 21,
+    "tax_amount": 672,
+    "total": 3872,
+    "currency": "USD",
+    "client": {
+      "id": "bcee3c5f-5db9-4a6e-9e8d-3e964d3a2ec2",
+      "name": "QA Jude Bogisich",
+      "email": "delivered+sq42-d39b11be@resend.dev",
+      "phone": null,
+      "tax_id": null,
+      "address": null,
+      "company": "Mohr, Wyman and Schoen"
+    },
+    "items": [
+      {
+        "id": "f1e62f96-d84c-4661-85e2-cae01d7cfb40",
+        "description": "QA service D3zQd2",
+        "quantity": 10,
+        "unit_price": 320,
+        "subtotal": 3200
+      }
+    ],
+    "business_profile": {
+      "business_name": "SoloQ QA Automation",
+      "contact_email": "***",
+      "contact_phone": null,
+      "address": null,
+      "tax_id": null,
+      "logo_url": null,
+      "default_terms": null
+    },
+    "payment_methods": [
+      {
+        "type": "bank_transfer",
+        "label": "Bank transfer",
+        "value": "{\"bank_name\":\"QA Bank\",\"account_number\":\"ES9121000418450200051332\",\"clabe\":\"\",\"cbu\":\"\"}"
+      },
+      {
+        "type": "paypal",
+        "label": "<script>x</script>",
+        "value": "{\"email\":\"brian@example.com\"}"
+      },
+      {
+        "type": "bank_transfer",
+        "label": "Third method",
+        "value": "{\"bank_name\":\"QA Bank 3\",\"account_number\":\"ABC123456\",\"clabe\":\"\",\"cbu\":\"\"}"
+      }
+    ]
+  }
+}

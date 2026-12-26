@@ -1,0 +1,17 @@
+{
+  "clientId": "c1c206c8-cafb-4a4f-8699-969bd3df1be3",
+  "dueDate": "2027-01-21",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service uabA5I",
+      "quantity": 8,
+      "unitPrice": 65
+    },
+    {
+      "description": "QA support J386PH",
+      "quantity": 8,
+      "unitPrice": 269
+    }
+  ]
+}

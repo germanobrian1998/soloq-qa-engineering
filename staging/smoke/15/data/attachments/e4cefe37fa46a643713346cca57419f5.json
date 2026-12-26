@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "c1c206c8-cafb-4a4f-8699-969bd3df1be3",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Tyree Raynor-Zieme",
+    "email": "qa.client.maryam.ue6shc@example.com",
+    "company": "Hane - Hettinger",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-26T16:48:25.085849+00:00",
+    "updated_at": "2026-12-26T16:48:25.085849+00:00",
+    "deleted_at": null
+  }
+}

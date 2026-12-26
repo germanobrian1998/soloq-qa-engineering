@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "39c6a523-de5e-4746-b11c-d3ec51e91f5d",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "6e1b0865-94d1-4470-b669-9f2be005f3fb",
+    "invoice_number": "SQ371-42853e57-E",
+    "issue_date": "2026-12-26",
+    "due_date": "2026-12-31",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 9,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 0,
+    "tax_amount": 0,
+    "total": 9,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-26T16:47:59.57945+00:00",
+    "updated_at": "2026-12-26T16:47:59.57945+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "6e1b0865-94d1-4470-b669-9f2be005f3fb",
+      "name": "QA Dr. Lincoln Torp-Prohaska",
+      "email": "qa.client.jeromy.xyx8pc@example.com",
+      "company": "Bradtke, Lehner and Weimann",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "e2e02964-ea0d-4a2b-9e9d-6afbc4b0f9aa",
+        "description": "QA draft E",
+        "quantity": 1,
+        "unit_price": 9,
+        "subtotal": 9
+      }
+    ]
+  }
+}

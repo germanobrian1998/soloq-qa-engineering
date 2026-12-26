@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "113fd533-a678-4697-8905-887558caf0db",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "bdbc59c6-312a-42fa-b76f-b8116d173574",
+    "invoice_number": "SQ371-f93112dc-A",
+    "issue_date": "2026-12-26",
+    "due_date": "2027-01-05",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1000,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 0,
+    "tax_amount": 0,
+    "total": 1000,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-26T16:48:11.669949+00:00",
+    "updated_at": "2026-12-26T16:48:11.669949+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "bdbc59c6-312a-42fa-b76f-b8116d173574",
+      "name": "QA Ruben Harvey",
+      "email": "qa.client.tina.6q6qzr@example.com",
+      "company": "Batz, Hayes and Glover",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "2a0da38f-d90a-4176-b60e-3e73ad83b7c0",
+        "description": "QA draft A",
+        "quantity": 1,
+        "unit_price": 1000,
+        "subtotal": 1000
+      }
+    ]
+  }
+}

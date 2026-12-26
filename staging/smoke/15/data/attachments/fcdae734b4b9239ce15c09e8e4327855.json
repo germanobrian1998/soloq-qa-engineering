@@ -1,0 +1,72 @@
+{
+  "data": [
+    {
+      "id": "b7065477-34a5-46d7-9e39-8f4df38da21e",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "6e1b0865-94d1-4470-b669-9f2be005f3fb",
+      "invoice_number": "SQ371-42853e57-F",
+      "issue_date": "2026-12-26",
+      "due_date": "2027-01-15",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 100,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 100,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-26T16:47:59.943538+00:00",
+      "updated_at": "2026-12-26T16:48:00.031902+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "6e1b0865-94d1-4470-b669-9f2be005f3fb",
+        "name": "QA Dr. Lincoln Torp-Prohaska",
+        "email": "qa.client.jeromy.xyx8pc@example.com",
+        "tax_id": null,
+        "company": "Bradtke, Lehner and Weimann"
+      }
+    },
+    {
+      "id": "8c6a7903-591d-4ed1-a7c5-d13eaa042edd",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "6e1b0865-94d1-4470-b669-9f2be005f3fb",
+      "invoice_number": "SQ371-42853e57-A",
+      "issue_date": "2026-12-26",
+      "due_date": "2027-01-05",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 1000,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 1000,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-26T16:47:58.081723+00:00",
+      "updated_at": "2026-12-26T16:47:58.121325+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "6e1b0865-94d1-4470-b669-9f2be005f3fb",
+        "name": "QA Dr. Lincoln Torp-Prohaska",
+        "email": "qa.client.jeromy.xyx8pc@example.com",
+        "tax_id": null,
+        "company": "Bradtke, Lehner and Weimann"
+      }
+    }
+  ],
+  "pagination": {
+    "page": 3,
+    "limit": 2,
+    "total": 6,
+    "totalPages": 3
+  }
+}

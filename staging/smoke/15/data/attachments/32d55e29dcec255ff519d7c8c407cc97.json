@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "bcee3c5f-5db9-4a6e-9e8d-3e964d3a2ec2",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Jude Bogisich",
+    "email": "delivered+sq42-d39b11be@resend.dev",
+    "company": "Mohr, Wyman and Schoen",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-26T16:47:51.46783+00:00",
+    "updated_at": "2026-12-26T16:47:51.46783+00:00",
+    "deleted_at": null
+  }
+}

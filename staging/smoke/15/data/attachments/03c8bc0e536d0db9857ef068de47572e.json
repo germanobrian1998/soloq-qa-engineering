@@ -1,0 +1,72 @@
+{
+  "data": [
+    {
+      "id": "ba8b2b8e-baeb-4446-a154-ca6247a65abb",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "b2dae24d-bf39-480b-8a75-a0d6b96fc7a8",
+      "invoice_number": "SQ371-4cbae1a8-E",
+      "issue_date": "2026-12-26",
+      "due_date": "2026-12-31",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 9,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 9,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-26T16:48:06.639829+00:00",
+      "updated_at": "2026-12-26T16:48:06.701284+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "b2dae24d-bf39-480b-8a75-a0d6b96fc7a8",
+        "name": "QA Mrs. Shanelle Jacobson",
+        "email": "qa.client.regan.khyiil@example.com",
+        "tax_id": null,
+        "company": "Goodwin, Sanford and Grimes"
+      }
+    },
+    {
+      "id": "7c1c1d95-1964-4a1a-91e9-e2cc47eeb251",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "b2dae24d-bf39-480b-8a75-a0d6b96fc7a8",
+      "invoice_number": "SQ371-4cbae1a8-A",
+      "issue_date": "2026-12-26",
+      "due_date": "2027-01-05",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 1000,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 1000,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-26T16:48:05.104808+00:00",
+      "updated_at": "2026-12-26T16:48:05.143343+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "b2dae24d-bf39-480b-8a75-a0d6b96fc7a8",
+        "name": "QA Mrs. Shanelle Jacobson",
+        "email": "qa.client.regan.khyiil@example.com",
+        "tax_id": null,
+        "company": "Goodwin, Sanford and Grimes"
+      }
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "limit": 2,
+    "total": 6,
+    "totalPages": 3
+  }
+}

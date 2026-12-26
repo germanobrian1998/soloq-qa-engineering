@@ -1,0 +1,12 @@
+{
+  "clientId": "bcee3c5f-5db9-4a6e-9e8d-3e964d3a2ec2",
+  "dueDate": "2027-01-25",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service D3zQd2",
+      "quantity": 10,
+      "unitPrice": 320
+    }
+  ]
+}

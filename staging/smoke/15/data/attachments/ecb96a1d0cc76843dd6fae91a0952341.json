@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "97532318-f3ed-4b49-b6c0-c187a0bffc3a",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Dameon Langworth",
+    "email": "qa.client.luciano.rrybwb@example.com",
+    "company": "Goodwin - Ward",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-26T16:48:17.820366+00:00",
+    "updated_at": "2026-12-26T16:48:17.820366+00:00",
+    "deleted_at": null
+  }
+}

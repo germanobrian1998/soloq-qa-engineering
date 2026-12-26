@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "b2e3be21-626a-4810-a09a-e552d9d5f9bf",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "d3b6ad25-9a6f-496a-a84f-6414073e7025",
+    "invoice_number": "INV-2026-0394",
+    "issue_date": "2026-12-26",
+    "due_date": "2027-01-25",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1044,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 219.24,
+    "total": 1263.24,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-26T16:47:49.447641+00:00",
+    "updated_at": "2026-12-26T16:47:49.447641+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "d3b6ad25-9a6f-496a-a84f-6414073e7025",
+      "name": "QA Felton Hegmann",
+      "email": "delivered+sq42-e760d9a0@resend.dev",
+      "company": "Upton, Bruen and Huels",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "2415aea8-50bc-4e39-8860-a7a2fe3cbc07",
+        "description": "QA service gz5Chv",
+        "quantity": 9,
+        "unit_price": 14,
+        "subtotal": 126
+      },
+      {
+        "id": "f8bd6c07-828b-4f78-bda3-96380b723707",
+        "description": "QA support uTBUQt",
+        "quantity": 2,
+        "unit_price": 459,
+        "subtotal": 918
+      }
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "data": {
+    "id": "e0dc2b81-f9b3-436a-acd1-c27b7b3c0787",
+    "invoice_number": "INV-2026-0395",
+    "issue_date": "2026-12-26",
+    "due_date": "2027-01-25",
+    "status": "sent",
+    "notes": null,
+    "terms": null,
+    "subtotal": 2475,
+    "discount_type": null,
+    "discount_value": 0,
+    "tax_rate": 21,
+    "tax_amount": 519.75,
+    "total": 2994.75,
+    "currency": "USD",
+    "client": {
+      "id": "df832499-9851-4181-aee6-2a8243f34c0e",
+      "name": "QA Presley Goldner",
+      "email": "delivered+sq42-e1f18d21@resend.dev",
+      "phone": null,
+      "tax_id": null,
+      "address": null,
+      "company": "Satterfield - Wolff"
+    },
+    "items": [
+      {
+        "id": "127ae1dd-6959-46bc-ba6e-98303746a044",
+        "description": "QA service Nf1D8j",
+        "quantity": 5,
+        "unit_price": 389,
+        "subtotal": 1945
+      },
+      {
+        "id": "a965eaba-b222-4b77-95e9-8b79e67a5bc5",
+        "description": "QA support f78tkq",
+        "quantity": 10,
+        "unit_price": 53,
+        "subtotal": 530
+      }
+    ],
+    "business_profile": {
+      "business_name": "SoloQ QA Automation",
+      "contact_email": "***",
+      "contact_phone": null,
+      "address": null,
+      "tax_id": null,
+      "logo_url": null,
+      "default_terms": null
+    },
+    "payment_methods": [
+      {
+        "type": "bank_transfer",
+        "label": "Bank transfer",
+        "value": "{\"bank_name\":\"QA Bank\",\"account_number\":\"ES9121000418450200051332\",\"clabe\":\"\",\"cbu\":\"\"}"
+      },
+      {
+        "type": "paypal",
+        "label": "<script>x</script>",
+        "value": "{\"email\":\"brian@example.com\"}"
+      },
+      {
+        "type": "bank_transfer",
+        "label": "Third method",
+        "value": "{\"bank_name\":\"QA Bank 3\",\"account_number\":\"ABC123456\",\"clabe\":\"\",\"cbu\":\"\"}"
+      }
+    ]
+  }
+}

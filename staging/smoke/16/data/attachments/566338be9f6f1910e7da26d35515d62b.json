@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "117a1bc5-87db-45fc-8c44-4cdb23c0735d",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Millie Stamm",
+    "email": "qa.client.onie.h3fohz@example.com",
+    "company": "Abshire - Auer",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-27T08:28:05.650364+00:00",
+    "updated_at": "2026-12-27T08:28:05.650364+00:00",
+    "deleted_at": null
+  }
+}

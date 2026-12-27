@@ -1,0 +1,69 @@
+{
+  "data": {
+    "id": "b08f30ad-b586-4684-a050-8eaaab5eba51",
+    "invoice_number": "INV-2026-0416",
+    "issue_date": "2026-12-27",
+    "due_date": "2027-01-18",
+    "status": "draft",
+    "notes": null,
+    "terms": null,
+    "subtotal": 950,
+    "discount_type": null,
+    "discount_value": 0,
+    "tax_rate": 21,
+    "tax_amount": 199.5,
+    "total": 1149.5,
+    "currency": "USD",
+    "client": {
+      "id": "ff7e46d6-e7f3-47e5-9709-c3c0aff3ce86",
+      "name": "QA Watson Douglas",
+      "email": "qa.client.darrell.esykrt@example.com",
+      "phone": null,
+      "tax_id": null,
+      "address": null,
+      "company": "VonRueden - Greenfelder"
+    },
+    "items": [
+      {
+        "id": "45506757-11a5-4632-938c-b2b7b79c6047",
+        "description": "QA service vF2wqK",
+        "quantity": 8,
+        "unit_price": 102,
+        "subtotal": 816
+      },
+      {
+        "id": "7f9435ee-c765-4195-ae93-1e15920d5dee",
+        "description": "QA support v32HIc",
+        "quantity": 1,
+        "unit_price": 134,
+        "subtotal": 134
+      }
+    ],
+    "business_profile": {
+      "business_name": "SoloQ QA Automation",
+      "contact_email": "***",
+      "contact_phone": null,
+      "address": null,
+      "tax_id": null,
+      "logo_url": null,
+      "default_terms": null
+    },
+    "payment_methods": [
+      {
+        "type": "bank_transfer",
+        "label": "Bank transfer",
+        "value": "{\"bank_name\":\"QA Bank\",\"account_number\":\"ES9121000418450200051332\",\"clabe\":\"\",\"cbu\":\"\"}"
+      },
+      {
+        "type": "paypal",
+        "label": "<script>x</script>",
+        "value": "{\"email\":\"brian@example.com\"}"
+      },
+      {
+        "type": "bank_transfer",
+        "label": "Third method",
+        "value": "{\"bank_name\":\"QA Bank 3\",\"account_number\":\"ABC123456\",\"clabe\":\"\",\"cbu\":\"\"}"
+      }
+    ]
+  }
+}

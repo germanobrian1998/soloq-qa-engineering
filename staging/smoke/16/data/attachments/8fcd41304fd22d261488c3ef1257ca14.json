@@ -1,0 +1,72 @@
+{
+  "data": [
+    {
+      "id": "3c5892a1-3cbb-45ce-a1fb-8a21c19d7686",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "6ff0c149-defb-4573-80e3-98f62ee67c43",
+      "invoice_number": "SQ371-d4db1fb1-F",
+      "issue_date": "2026-12-27",
+      "due_date": "2027-01-16",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 100,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 100,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-27T08:28:13.89094+00:00",
+      "updated_at": "2026-12-27T08:28:13.922506+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "6ff0c149-defb-4573-80e3-98f62ee67c43",
+        "name": "QA Rico Wilderman",
+        "email": "qa.client.raphael.eprk4s@example.com",
+        "tax_id": null,
+        "company": "Goodwin, Windler and Wintheiser"
+      }
+    },
+    {
+      "id": "172c8b73-9537-4bc2-a8a5-04cc298cd15c",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "6ff0c149-defb-4573-80e3-98f62ee67c43",
+      "invoice_number": "SQ371-d4db1fb1-E",
+      "issue_date": "2026-12-27",
+      "due_date": "2027-01-01",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 9,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 9,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-27T08:28:13.565336+00:00",
+      "updated_at": "2026-12-27T08:28:13.593331+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "6ff0c149-defb-4573-80e3-98f62ee67c43",
+        "name": "QA Rico Wilderman",
+        "email": "qa.client.raphael.eprk4s@example.com",
+        "tax_id": null,
+        "company": "Goodwin, Windler and Wintheiser"
+      }
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "limit": 2,
+    "total": 6,
+    "totalPages": 3
+  }
+}

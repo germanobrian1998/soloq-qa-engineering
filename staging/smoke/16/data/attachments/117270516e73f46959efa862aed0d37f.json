@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "27dd5e18-c9b0-43e0-a761-fbfa0099e7dd",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "2923047f-ab9f-4a16-ac2d-9703230fa2cd",
+    "invoice_number": "INV-2026-0415",
+    "issue_date": "2026-12-27",
+    "due_date": "2027-01-26",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 734,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 154.14,
+    "total": 888.14,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-27T08:27:57.145207+00:00",
+    "updated_at": "2026-12-27T08:27:57.145207+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "2923047f-ab9f-4a16-ac2d-9703230fa2cd",
+      "name": "QA Joan Cremin",
+      "email": "delivered+sq42-c8d559b6@resend.dev",
+      "company": "Walker, Russel and Goyette",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "7ff27eec-43cb-43f7-9d26-873715baaf3f",
+        "description": "QA service R9WV3C",
+        "quantity": 1,
+        "unit_price": 344,
+        "subtotal": 344
+      },
+      {
+        "id": "b82dea9a-d39a-480f-9851-39c77788d1d2",
+        "description": "QA support ExxJ0v",
+        "quantity": 1,
+        "unit_price": 390,
+        "subtotal": 390
+      }
+    ]
+  }
+}

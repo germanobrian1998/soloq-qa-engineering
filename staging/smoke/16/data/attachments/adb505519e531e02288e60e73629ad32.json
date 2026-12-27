@@ -1,0 +1,72 @@
+{
+  "data": [
+    {
+      "id": "022fde2d-88aa-4ef0-b592-d38ed1423524",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "33a3cba1-b9f1-4147-ab7a-4a35c0e8f37f",
+      "invoice_number": "SQ371-1b71cad3-A",
+      "issue_date": "2026-12-27",
+      "due_date": "2027-01-06",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 1000,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 1000,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-27T08:27:59.869402+00:00",
+      "updated_at": "2026-12-27T08:27:59.910067+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "33a3cba1-b9f1-4147-ab7a-4a35c0e8f37f",
+        "name": "QA Pearl Pollich",
+        "email": "qa.client.ismael.cfk7e4@example.com",
+        "tax_id": null,
+        "company": "O'Connell, Pfeffer and Runolfsson-Crona"
+      }
+    },
+    {
+      "id": "bdc6c19f-e2dc-4e77-9e08-f34913d2314c",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "33a3cba1-b9f1-4147-ab7a-4a35c0e8f37f",
+      "invoice_number": "SQ371-1b71cad3-F",
+      "issue_date": "2026-12-27",
+      "due_date": "2027-01-16",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 100,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 100,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-27T08:28:01.627915+00:00",
+      "updated_at": "2026-12-27T08:28:01.660477+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "33a3cba1-b9f1-4147-ab7a-4a35c0e8f37f",
+        "name": "QA Pearl Pollich",
+        "email": "qa.client.ismael.cfk7e4@example.com",
+        "tax_id": null,
+        "company": "O'Connell, Pfeffer and Runolfsson-Crona"
+      }
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "limit": 2,
+    "total": 6,
+    "totalPages": 3
+  }
+}

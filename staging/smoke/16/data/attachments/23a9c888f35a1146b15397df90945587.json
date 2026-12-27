@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "2ea16482-66e6-4b8f-ade8-614ed350f8d8",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "e12f06d5-d74d-4542-849b-d7dabb23bee2",
+    "invoice_number": "INV-2026-0414",
+    "issue_date": "2026-12-27",
+    "due_date": "2027-01-26",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 527,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 110.67,
+    "total": 637.67,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-27T08:27:52.055812+00:00",
+    "updated_at": "2026-12-27T08:27:52.055812+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "e12f06d5-d74d-4542-849b-d7dabb23bee2",
+      "name": "QA Sam Williamson",
+      "email": "delivered+sq42-f50ebe11@resend.dev",
+      "company": "Pfeffer and Sons",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "4e742118-df61-41dd-8e20-f2282dc90501",
+        "description": "QA service OoRtho",
+        "quantity": 1,
+        "unit_price": 98,
+        "subtotal": 98
+      },
+      {
+        "id": "c2321913-5b8d-43aa-b7c2-1422caaa6a0f",
+        "description": "QA support POWods",
+        "quantity": 3,
+        "unit_price": 143,
+        "subtotal": 429
+      }
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "91186ab5-afe3-4dcf-87ba-20cead5f47c5",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "33a3cba1-b9f1-4147-ab7a-4a35c0e8f37f",
+    "invoice_number": "SQ371-1b71cad3-C",
+    "issue_date": "2026-12-27",
+    "due_date": "2027-01-16",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 99.99,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 0,
+    "tax_amount": 0,
+    "total": 99.99,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-27T08:28:00.638406+00:00",
+    "updated_at": "2026-12-27T08:28:00.638406+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "33a3cba1-b9f1-4147-ab7a-4a35c0e8f37f",
+      "name": "QA Pearl Pollich",
+      "email": "qa.client.ismael.cfk7e4@example.com",
+      "company": "O'Connell, Pfeffer and Runolfsson-Crona",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "e6c0adb7-e555-49a9-b5dc-847916acf109",
+        "description": "QA draft C",
+        "quantity": 1,
+        "unit_price": 99.99,
+        "subtotal": 99.99
+      }
+    ]
+  }
+}

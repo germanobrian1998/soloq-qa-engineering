@@ -1,0 +1,69 @@
+{
+  "data": {
+    "id": "27dd5e18-c9b0-43e0-a761-fbfa0099e7dd",
+    "invoice_number": "INV-2026-0415",
+    "issue_date": "2026-12-27",
+    "due_date": "2027-01-26",
+    "status": "sent",
+    "notes": null,
+    "terms": null,
+    "subtotal": 734,
+    "discount_type": null,
+    "discount_value": 0,
+    "tax_rate": 21,
+    "tax_amount": 154.14,
+    "total": 888.14,
+    "currency": "USD",
+    "client": {
+      "id": "2923047f-ab9f-4a16-ac2d-9703230fa2cd",
+      "name": "QA Joan Cremin",
+      "email": "delivered+sq42-c8d559b6@resend.dev",
+      "phone": null,
+      "tax_id": null,
+      "address": null,
+      "company": "Walker, Russel and Goyette"
+    },
+    "items": [
+      {
+        "id": "7ff27eec-43cb-43f7-9d26-873715baaf3f",
+        "description": "QA service R9WV3C",
+        "quantity": 1,
+        "unit_price": 344,
+        "subtotal": 344
+      },
+      {
+        "id": "b82dea9a-d39a-480f-9851-39c77788d1d2",
+        "description": "QA support ExxJ0v",
+        "quantity": 1,
+        "unit_price": 390,
+        "subtotal": 390
+      }
+    ],
+    "business_profile": {
+      "business_name": "SoloQ QA Automation",
+      "contact_email": "***",
+      "contact_phone": null,
+      "address": null,
+      "tax_id": null,
+      "logo_url": null,
+      "default_terms": null
+    },
+    "payment_methods": [
+      {
+        "type": "bank_transfer",
+        "label": "Bank transfer",
+        "value": "{\"bank_name\":\"QA Bank\",\"account_number\":\"ES9121000418450200051332\",\"clabe\":\"\",\"cbu\":\"\"}"
+      },
+      {
+        "type": "paypal",
+        "label": "<script>x</script>",
+        "value": "{\"email\":\"brian@example.com\"}"
+      },
+      {
+        "type": "bank_transfer",
+        "label": "Third method",
+        "value": "{\"bank_name\":\"QA Bank 3\",\"account_number\":\"ABC123456\",\"clabe\":\"\",\"cbu\":\"\"}"
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "ff7e46d6-e7f3-47e5-9709-c3c0aff3ce86",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Watson Douglas",
+    "email": "qa.client.darrell.esykrt@example.com",
+    "company": "VonRueden - Greenfelder",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-27T08:28:24.778798+00:00",
+    "updated_at": "2026-12-27T08:28:24.778798+00:00",
+    "deleted_at": null
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "b76de23d-e439-47fa-a91f-ce9c6e096a62",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "ec5d65ca-dd93-40fa-8be6-059eccbbf6c9",
+    "invoice_number": "SQ371-86b73189-E",
+    "issue_date": "2026-12-27",
+    "due_date": "2027-01-01",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 9,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 0,
+    "tax_amount": 0,
+    "total": 9,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-27T08:28:19.57664+00:00",
+    "updated_at": "2026-12-27T08:28:19.57664+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "ec5d65ca-dd93-40fa-8be6-059eccbbf6c9",
+      "name": "QA Cecile Balistreri II",
+      "email": "qa.client.sean.fjd11v@example.com",
+      "company": "Jakubowski - Cormier",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "3a0ecf8f-549f-40d1-9741-5e40f42824b3",
+        "description": "QA draft E",
+        "quantity": 1,
+        "unit_price": 9,
+        "subtotal": 9
+      }
+    ]
+  }
+}

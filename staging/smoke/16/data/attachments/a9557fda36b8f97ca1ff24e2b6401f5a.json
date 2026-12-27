@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "07a08f42-b615-4e0d-8d85-c883d12c63c9",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "6ff0c149-defb-4573-80e3-98f62ee67c43",
+    "invoice_number": "SQ371-d4db1fb1-B",
+    "issue_date": "2026-12-27",
+    "due_date": "2027-01-26",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 50,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 0,
+    "tax_amount": 0,
+    "total": 50,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-27T08:28:12.563856+00:00",
+    "updated_at": "2026-12-27T08:28:12.563856+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "6ff0c149-defb-4573-80e3-98f62ee67c43",
+      "name": "QA Rico Wilderman",
+      "email": "qa.client.raphael.eprk4s@example.com",
+      "company": "Goodwin, Windler and Wintheiser",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "0ee4a9cc-cd9a-40d8-b865-37fdde625782",
+        "description": "QA draft B",
+        "quantity": 1,
+        "unit_price": 50,
+        "subtotal": 50
+      }
+    ]
+  }
+}

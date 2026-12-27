@@ -1,0 +1,17 @@
+{
+  "clientId": "ff7e46d6-e7f3-47e5-9709-c3c0aff3ce86",
+  "dueDate": "2027-01-18",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service vF2wqK",
+      "quantity": 8,
+      "unitPrice": 102
+    },
+    {
+      "description": "QA support v32HIc",
+      "quantity": 1,
+      "unitPrice": 134
+    }
+  ]
+}

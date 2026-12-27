@@ -1,0 +1,17 @@
+{
+  "clientId": "e12f06d5-d74d-4542-849b-d7dabb23bee2",
+  "dueDate": "2027-01-26",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service OoRtho",
+      "quantity": 1,
+      "unitPrice": 98
+    },
+    {
+      "description": "QA support POWods",
+      "quantity": 3,
+      "unitPrice": 143
+    }
+  ]
+}

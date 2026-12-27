@@ -1,0 +1,2 @@
+---- API NOK: 401 - https://staging-upexsoloq.vercel.app/api/invoices
+✅ [SQ-399] rejectListWithoutSession - PASS (224ms)

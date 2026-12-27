@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "ec5d65ca-dd93-40fa-8be6-059eccbbf6c9",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Cecile Balistreri II",
+    "email": "qa.client.sean.fjd11v@example.com",
+    "company": "Jakubowski - Cormier",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-27T08:28:18.031607+00:00",
+    "updated_at": "2026-12-27T08:28:18.031607+00:00",
+    "deleted_at": null
+  }
+}

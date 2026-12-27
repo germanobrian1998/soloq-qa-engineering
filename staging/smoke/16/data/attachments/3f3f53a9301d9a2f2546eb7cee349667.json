@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "b08f30ad-b586-4684-a050-8eaaab5eba51",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "ff7e46d6-e7f3-47e5-9709-c3c0aff3ce86",
+    "invoice_number": "INV-2026-0416",
+    "issue_date": "2026-12-27",
+    "due_date": "2027-01-18",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 950,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 199.5,
+    "total": 1149.5,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-27T08:28:25.150889+00:00",
+    "updated_at": "2026-12-27T08:28:25.150889+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "ff7e46d6-e7f3-47e5-9709-c3c0aff3ce86",
+      "name": "QA Watson Douglas",
+      "email": "qa.client.darrell.esykrt@example.com",
+      "company": "VonRueden - Greenfelder",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "45506757-11a5-4632-938c-b2b7b79c6047",
+        "description": "QA service vF2wqK",
+        "quantity": 8,
+        "unit_price": 102,
+        "subtotal": 816
+      },
+      {
+        "id": "7f9435ee-c765-4195-ae93-1e15920d5dee",
+        "description": "QA support v32HIc",
+        "quantity": 1,
+        "unit_price": 134,
+        "subtotal": 134
+      }
+    ]
+  }
+}

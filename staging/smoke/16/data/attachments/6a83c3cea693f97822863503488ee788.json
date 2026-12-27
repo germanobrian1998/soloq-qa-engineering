@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "2923047f-ab9f-4a16-ac2d-9703230fa2cd",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Joan Cremin",
+    "email": "delivered+sq42-c8d559b6@resend.dev",
+    "company": "Walker, Russel and Goyette",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-27T08:27:56.741606+00:00",
+    "updated_at": "2026-12-27T08:27:56.741606+00:00",
+    "deleted_at": null
+  }
+}

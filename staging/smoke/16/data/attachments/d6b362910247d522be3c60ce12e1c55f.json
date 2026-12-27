@@ -1,0 +1,17 @@
+{
+  "clientId": "2923047f-ab9f-4a16-ac2d-9703230fa2cd",
+  "dueDate": "2027-01-26",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service R9WV3C",
+      "quantity": 1,
+      "unitPrice": 344
+    },
+    {
+      "description": "QA support ExxJ0v",
+      "quantity": 1,
+      "unitPrice": 390
+    }
+  ]
+}

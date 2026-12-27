@@ -1,0 +1,17 @@
+{
+  "clientId": "4732fa76-86fa-4b8c-b2c5-24ab7aa36e5a",
+  "dueDate": "2027-01-26",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service IMPFZl",
+      "quantity": 5,
+      "unitPrice": 496
+    },
+    {
+      "description": "QA support ZEvdwI",
+      "quantity": 7,
+      "unitPrice": 26
+    }
+  ]
+}

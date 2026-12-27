@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "675f2aba-2490-4e50-8042-b69a1345b98c",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "c09b6da0-ed6b-4557-b12e-127c0211d1b2",
+    "invoice_number": "SQ371-3eb85d33-A",
+    "issue_date": "2026-12-27",
+    "due_date": "2027-01-06",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1000,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 0,
+    "tax_amount": 0,
+    "total": 1000,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-27T03:40:23.568868+00:00",
+    "updated_at": "2026-12-27T03:40:23.568868+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "c09b6da0-ed6b-4557-b12e-127c0211d1b2",
+      "name": "QA Laurine Aufderhar",
+      "email": "qa.client.alfreda.kyoiod@example.com",
+      "company": "Roberts LLC",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "6b88cffa-4252-495d-b7b5-c419bbbe376e",
+        "description": "QA draft A",
+        "quantity": 1,
+        "unit_price": 1000,
+        "subtotal": 1000
+      }
+    ]
+  }
+}

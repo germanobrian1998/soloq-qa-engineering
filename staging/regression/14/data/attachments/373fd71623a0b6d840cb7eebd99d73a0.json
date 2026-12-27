@@ -1,0 +1,18 @@
+{
+  "clientId": "70ac1eb6-9946-41d8-a917-9a18b801c64a",
+  "dueDate": "2027-01-09",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service nUQuta",
+      "quantity": 4,
+      "unitPrice": 284
+    },
+    {
+      "description": "QA support E1lcsJ",
+      "quantity": 4,
+      "unitPrice": 31
+    }
+  ],
+  "invoiceNumber": "SQ393-e60df2ea-A"
+}

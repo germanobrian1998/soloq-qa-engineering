@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "a60f127a-82af-4002-a898-3bae3b9cccba",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "d3c56d88-8a21-4982-9909-a844e26a2c92",
+    "invoice_number": "SQ371-955165ef-A",
+    "issue_date": "2026-12-27",
+    "due_date": "2027-01-06",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1000,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 0,
+    "tax_amount": 0,
+    "total": 1000,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-27T03:40:20.227025+00:00",
+    "updated_at": "2026-12-27T03:40:20.227025+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "d3c56d88-8a21-4982-9909-a844e26a2c92",
+      "name": "QA James Labadie",
+      "email": "qa.client.tanner.xmhtfd@example.com",
+      "company": "Hessel, Kuhn and Kuphal",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "fd82b49b-c447-48b9-ac40-40ec4fb0bb21",
+        "description": "QA draft A",
+        "quantity": 1,
+        "unit_price": 1000,
+        "subtotal": 1000
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "df5b95ae-41a2-4a0b-96fd-7bd2e68921e8",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Micheal Haley",
+    "email": "qa.client.genesis.in69an@example.com",
+    "company": "Lind Group",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-27T03:40:02.059576+00:00",
+    "updated_at": "2026-12-27T03:40:02.059576+00:00",
+    "deleted_at": null
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "f427246f-a519-43e3-97e6-3a77c9192c80",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "2a7c1b99-e3c2-46f4-91fc-46263ec6625e",
+    "invoice_number": "INV-2026-0406",
+    "issue_date": "2026-12-27",
+    "due_date": "2027-01-26",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 644,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 135.24,
+    "total": 779.24,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-27T03:39:59.047612+00:00",
+    "updated_at": "2026-12-27T03:39:59.047612+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "2a7c1b99-e3c2-46f4-91fc-46263ec6625e",
+      "name": "QA Leta Ullrich-Dach III",
+      "email": "delivered+sq42-2abc4407@resend.dev",
+      "company": "Luettgen, Beahan and Champlin",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "17265084-7bdb-4998-aeaa-206e94739ca7",
+        "description": "QA service kgS2mq",
+        "quantity": 2,
+        "unit_price": 322,
+        "subtotal": 644
+      }
+    ]
+  }
+}

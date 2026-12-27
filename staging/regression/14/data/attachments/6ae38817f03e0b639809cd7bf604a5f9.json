@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "df7bce67-c839-40ac-84b9-a6bf3e129708",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Marta Rath-Hahn",
+    "email": "qa.client.tristian.jz95il@example.com",
+    "company": "Quigley and Sons",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-27T03:40:34.224634+00:00",
+    "updated_at": "2026-12-27T03:40:34.224634+00:00",
+    "deleted_at": null
+  }
+}

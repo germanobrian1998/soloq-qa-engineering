@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "43e781ef-58c8-415d-938d-4d41dd10658f",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "7045004f-cf8e-4cc8-a2c8-75fb4cbfdb05",
+    "invoice_number": "SQ393-bf970c1c-A",
+    "issue_date": "2026-12-27",
+    "due_date": "2027-01-19",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 2946,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 618.66,
+    "total": 3564.66,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-27T03:40:10.288275+00:00",
+    "updated_at": "2026-12-27T03:40:10.288275+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "7045004f-cf8e-4cc8-a2c8-75fb4cbfdb05",
+      "name": "QA Eldridge Labadie",
+      "email": "qa.client.nina.7hqbk4@example.com",
+      "company": "Dare-Hoeger - Renner",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "63f18e7d-2299-4acb-8494-60851857df09",
+        "description": "QA service f2Koyr",
+        "quantity": 6,
+        "unit_price": 256,
+        "subtotal": 1536
+      },
+      {
+        "id": "7f538afc-b85a-4b41-8fd3-8de90a5a03b4",
+        "description": "QA support jsptGj",
+        "quantity": 6,
+        "unit_price": 235,
+        "subtotal": 1410
+      }
+    ]
+  }
+}

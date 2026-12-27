@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "0e84575d-d5f4-476e-bb00-81d51f8d53ab",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Duane Williamson",
+    "email": "qa.client.jerrell.lmpboz@example.com",
+    "company": "Jacobson-Adams LLC",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-27T03:40:31.786784+00:00",
+    "updated_at": "2026-12-27T03:40:31.786784+00:00",
+    "deleted_at": null
+  }
+}

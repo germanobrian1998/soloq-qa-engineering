@@ -1,0 +1,69 @@
+{
+  "data": {
+    "id": "2e4fe633-79da-4de0-9058-7611c27cdff9",
+    "invoice_number": "INV-2026-0412",
+    "issue_date": "2026-12-27",
+    "due_date": "2027-01-20",
+    "status": "draft",
+    "notes": null,
+    "terms": null,
+    "subtotal": 2326,
+    "discount_type": null,
+    "discount_value": 0,
+    "tax_rate": 21,
+    "tax_amount": 488.46,
+    "total": 2814.46,
+    "currency": "USD",
+    "client": {
+      "id": "a7f2cfd2-b3d4-4b26-86d6-6afc1b03fcf6",
+      "name": "QA Bernardo Dickinson",
+      "email": "qa.client.columbus.gamesw@example.com",
+      "phone": null,
+      "tax_id": null,
+      "address": null,
+      "company": "Wintheiser - Aufderhar"
+    },
+    "items": [
+      {
+        "id": "2bfe95f6-23b7-457e-99e8-0cd4a3b462f9",
+        "description": "QA service gXYTxX",
+        "quantity": 8,
+        "unit_price": 239,
+        "subtotal": 1912
+      },
+      {
+        "id": "0331c623-dca7-46dd-b7e2-6a1cf405c7bc",
+        "description": "QA support 7IAe7T",
+        "quantity": 3,
+        "unit_price": 138,
+        "subtotal": 414
+      }
+    ],
+    "business_profile": {
+      "business_name": "SoloQ QA Automation",
+      "contact_email": "***",
+      "contact_phone": null,
+      "address": null,
+      "tax_id": null,
+      "logo_url": null,
+      "default_terms": null
+    },
+    "payment_methods": [
+      {
+        "type": "bank_transfer",
+        "label": "Bank transfer",
+        "value": "{\"bank_name\":\"QA Bank\",\"account_number\":\"ES9121000418450200051332\",\"clabe\":\"\",\"cbu\":\"\"}"
+      },
+      {
+        "type": "paypal",
+        "label": "<script>x</script>",
+        "value": "{\"email\":\"brian@example.com\"}"
+      },
+      {
+        "type": "bank_transfer",
+        "label": "Third method",
+        "value": "{\"bank_name\":\"QA Bank 3\",\"account_number\":\"ABC123456\",\"clabe\":\"\",\"cbu\":\"\"}"
+      }
+    ]
+  }
+}

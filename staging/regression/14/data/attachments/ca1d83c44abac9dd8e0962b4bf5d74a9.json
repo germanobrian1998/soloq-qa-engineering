@@ -1,0 +1,12 @@
+{
+  "clientId": "db355d1f-8c3a-42d6-a814-f96088a92419",
+  "dueDate": "2027-01-26",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service kieLym",
+      "quantity": 2,
+      "unitPrice": 18
+    }
+  ]
+}

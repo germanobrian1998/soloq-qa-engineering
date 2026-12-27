@@ -1,0 +1,18 @@
+{
+  "clientId": "a724f21a-058a-4af4-97c4-2ca2a770c831",
+  "dueDate": "2026-12-28",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service KqWYVL",
+      "quantity": 3,
+      "unitPrice": 137
+    },
+    {
+      "description": "QA support 54FSQl",
+      "quantity": 4,
+      "unitPrice": 427
+    }
+  ],
+  "invoiceNumber": "SQ447-e807c888-A"
+}

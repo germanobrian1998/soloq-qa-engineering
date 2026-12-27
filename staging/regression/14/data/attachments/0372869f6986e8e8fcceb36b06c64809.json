@@ -1,0 +1,18 @@
+{
+  "clientId": "5ba27e1b-95c1-41ca-be45-9332516b824d",
+  "dueDate": "2027-01-05",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service 3jZttr",
+      "quantity": 8,
+      "unitPrice": 365
+    },
+    {
+      "description": "QA support VEiGPS",
+      "quantity": 4,
+      "unitPrice": 158
+    }
+  ],
+  "invoiceNumber": "SQ447-5a418db9-B"
+}

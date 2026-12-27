@@ -1,0 +1,18 @@
+{
+  "clientId": "e989f1fe-397e-4c45-840b-6c892e7b53f2",
+  "dueDate": "2027-01-02",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service t70H6s",
+      "quantity": 3,
+      "unitPrice": 308
+    },
+    {
+      "description": "QA support iWwsqh",
+      "quantity": 8,
+      "unitPrice": 407
+    }
+  ],
+  "invoiceNumber": "SQ393-16836083-B"
+}

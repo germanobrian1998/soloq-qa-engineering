@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "3dbd1848-8f85-43cf-a207-1e4e56b15c49",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Jayme Schmidt",
+    "email": "qa.client.regina.4kdqnf@example.com",
+    "company": "Wintheiser, Swaniawski and Durgan",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-27T03:40:30.414754+00:00",
+    "updated_at": "2026-12-27T03:40:30.414754+00:00",
+    "deleted_at": null
+  }
+}

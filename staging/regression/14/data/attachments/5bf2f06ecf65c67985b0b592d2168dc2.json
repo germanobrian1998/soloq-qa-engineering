@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "26dd96a8-27d7-46c9-99f9-b0936756ac31",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Alaina D'Amore",
+    "email": "delivered+sq42-055f6241@resend.dev",
+    "company": "Lind and Sons",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-27T03:39:50.939547+00:00",
+    "updated_at": "2026-12-27T03:39:50.939547+00:00",
+    "deleted_at": null
+  }
+}

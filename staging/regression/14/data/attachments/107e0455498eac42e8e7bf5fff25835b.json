@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "99e02486-73cf-4bef-a08c-aceb8de70914",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "db355d1f-8c3a-42d6-a814-f96088a92419",
+    "invoice_number": "INV-2026-0412",
+    "issue_date": "2026-12-27",
+    "due_date": "2027-01-26",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 36,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 7.56,
+    "total": 43.56,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-27T03:41:20.07127+00:00",
+    "updated_at": "2026-12-27T03:41:20.07127+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "db355d1f-8c3a-42d6-a814-f96088a92419",
+      "name": "QA Meagan Grant",
+      "email": "qa.client.carissa.ksj6kt@example.com",
+      "company": "Schroeder - Bergnaum",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "f39f3421-c867-4d38-8ce7-10fd24f87e8c",
+        "description": "QA service kieLym",
+        "quantity": 2,
+        "unit_price": 18,
+        "subtotal": 36
+      }
+    ]
+  }
+}

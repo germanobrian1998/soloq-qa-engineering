@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "2a7c1b99-e3c2-46f4-91fc-46263ec6625e",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Leta Ullrich-Dach III",
+    "email": "delivered+sq42-2abc4407@resend.dev",
+    "company": "Luettgen, Beahan and Champlin",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-27T03:39:58.787999+00:00",
+    "updated_at": "2026-12-27T03:39:58.787999+00:00",
+    "deleted_at": null
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "data": {
+    "id": "b55c65f5-ed0b-4863-adac-e4c0c0b42749",
+    "invoice_number": "INV-2026-0407",
+    "issue_date": "2026-12-27",
+    "due_date": "2027-01-26",
+    "status": "sent",
+    "notes": null,
+    "terms": null,
+    "subtotal": 2016,
+    "discount_type": null,
+    "discount_value": 0,
+    "tax_rate": 21,
+    "tax_amount": 423.36,
+    "total": 2439.36,
+    "currency": "USD",
+    "client": {
+      "id": "b0c1b6f8-46a5-4424-86b5-8f0e812db213",
+      "name": "QA Russell Hilpert",
+      "email": "delivered+sq42-f21a0f61@resend.dev",
+      "phone": null,
+      "tax_id": null,
+      "address": null,
+      "company": "Daniel, Armstrong-Hagenes and Raynor"
+    },
+    "items": [
+      {
+        "id": "351ad2a9-f40b-4dee-b9b8-02f57364b9ca",
+        "description": "QA service 37BSLQ",
+        "quantity": 6,
+        "unit_price": 85,
+        "subtotal": 510
+      },
+      {
+        "id": "cfa6e21a-6299-4219-8e84-6fbd6f298b08",
+        "description": "QA support UVnToj",
+        "quantity": 6,
+        "unit_price": 251,
+        "subtotal": 1506
+      }
+    ],
+    "business_profile": {
+      "business_name": "SoloQ QA Automation",
+      "contact_email": "***",
+      "contact_phone": null,
+      "address": null,
+      "tax_id": null,
+      "logo_url": null,
+      "default_terms": null
+    },
+    "payment_methods": [
+      {
+        "type": "bank_transfer",
+        "label": "Bank transfer",
+        "value": "{\"bank_name\":\"QA Bank\",\"account_number\":\"ES9121000418450200051332\",\"clabe\":\"\",\"cbu\":\"\"}"
+      },
+      {
+        "type": "paypal",
+        "label": "<script>x</script>",
+        "value": "{\"email\":\"brian@example.com\"}"
+      },
+      {
+        "type": "bank_transfer",
+        "label": "Third method",
+        "value": "{\"bank_name\":\"QA Bank 3\",\"account_number\":\"ABC123456\",\"clabe\":\"\",\"cbu\":\"\"}"
+      }
+    ]
+  }
+}

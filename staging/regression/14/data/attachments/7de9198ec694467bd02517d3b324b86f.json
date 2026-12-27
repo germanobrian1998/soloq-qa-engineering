@@ -1,0 +1,69 @@
+{
+  "data": {
+    "id": "979b4e34-4ed6-46a4-8c0b-6714ce66721d",
+    "invoice_number": "INV-2026-0410",
+    "issue_date": "2026-12-27",
+    "due_date": "2027-01-26",
+    "status": "sent",
+    "notes": null,
+    "terms": null,
+    "subtotal": 7179,
+    "discount_type": null,
+    "discount_value": 0,
+    "tax_rate": 21,
+    "tax_amount": 1507.59,
+    "total": 8686.59,
+    "currency": "USD",
+    "client": {
+      "id": "c51582f7-367e-437e-ac51-51aa4bb15f11",
+      "name": "QA Aliya O'Keefe",
+      "email": "delivered+sq42-374913d0@resend.dev",
+      "phone": null,
+      "tax_id": null,
+      "address": null,
+      "company": "Dickinson, Bechtelar and Prohaska"
+    },
+    "items": [
+      {
+        "id": "47e5fe9b-3f26-49e4-8660-61cc3fd354ad",
+        "description": "QA service aK6SF7",
+        "quantity": 10,
+        "unit_price": 438,
+        "subtotal": 4380
+      },
+      {
+        "id": "ea19335e-243d-4bcf-b6ce-14ffa07eb630",
+        "description": "QA support FpBI8R",
+        "quantity": 9,
+        "unit_price": 311,
+        "subtotal": 2799
+      }
+    ],
+    "business_profile": {
+      "business_name": "SoloQ QA Automation",
+      "contact_email": "***",
+      "contact_phone": null,
+      "address": null,
+      "tax_id": null,
+      "logo_url": null,
+      "default_terms": null
+    },
+    "payment_methods": [
+      {
+        "type": "bank_transfer",
+        "label": "Bank transfer",
+        "value": "{\"bank_name\":\"QA Bank\",\"account_number\":\"ES9121000418450200051332\",\"clabe\":\"\",\"cbu\":\"\"}"
+      },
+      {
+        "type": "paypal",
+        "label": "<script>x</script>",
+        "value": "{\"email\":\"brian@example.com\"}"
+      },
+      {
+        "type": "bank_transfer",
+        "label": "Third method",
+        "value": "{\"bank_name\":\"QA Bank 3\",\"account_number\":\"ABC123456\",\"clabe\":\"\",\"cbu\":\"\"}"
+      }
+    ]
+  }
+}

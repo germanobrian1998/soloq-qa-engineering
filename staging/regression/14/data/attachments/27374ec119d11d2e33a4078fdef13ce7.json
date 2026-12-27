@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "3743a643-6218-466c-86bb-e6907ce72d36",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "7b326b96-9d84-4c40-b08b-36dfd2519d47",
+    "invoice_number": "SQ351-dde2c9f7",
+    "issue_date": "2026-12-27",
+    "due_date": "2027-01-21",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 2488,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 522.48,
+    "total": 3010.48,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-27T03:40:35.481774+00:00",
+    "updated_at": "2026-12-27T03:40:35.481774+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "7b326b96-9d84-4c40-b08b-36dfd2519d47",
+      "name": "QA Tessie Mohr",
+      "email": "qa.client.hollis.1oezqm@example.com",
+      "company": "Ondricka Group",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "5f602bd0-5adb-4d32-9577-d7d71bacf37c",
+        "description": "QA service UASnZd",
+        "quantity": 4,
+        "unit_price": 217,
+        "subtotal": 868
+      },
+      {
+        "id": "79bb1761-00c4-46ff-af08-8ea049d6f674",
+        "description": "QA support u900s6",
+        "quantity": 4,
+        "unit_price": 405,
+        "subtotal": 1620
+      }
+    ]
+  }
+}

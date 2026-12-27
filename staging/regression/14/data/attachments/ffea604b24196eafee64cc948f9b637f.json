@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "e9c71481-7aa2-491f-ae94-66fe6df4d805",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Mr. Valentin O'Conner",
+    "email": "qa.client.bernice.wd1ttd@example.com",
+    "company": "Ondricka LLC",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-27T03:40:16.779782+00:00",
+    "updated_at": "2026-12-27T03:40:16.779782+00:00",
+    "deleted_at": null
+  }
+}

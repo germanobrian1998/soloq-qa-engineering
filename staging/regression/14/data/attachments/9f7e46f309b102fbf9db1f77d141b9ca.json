@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "a2673f07-5571-4a60-881b-3b99bc6f9286",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "4732fa76-86fa-4b8c-b2c5-24ab7aa36e5a",
+    "invoice_number": "INV-2026-0405",
+    "issue_date": "2026-12-27",
+    "due_date": "2027-01-26",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 2662,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 559.02,
+    "total": 3221.02,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-27T03:39:53.251871+00:00",
+    "updated_at": "2026-12-27T03:39:53.251871+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "4732fa76-86fa-4b8c-b2c5-24ab7aa36e5a",
+      "name": "QA Kenya Batz Sr.",
+      "email": "delivered+sq42-5762499a@resend.dev",
+      "company": "Nolan - Senger",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "e83e229a-3ef8-4eeb-9b57-c7b83489d367",
+        "description": "QA service IMPFZl",
+        "quantity": 5,
+        "unit_price": 496,
+        "subtotal": 2480
+      },
+      {
+        "id": "68beecb8-aba2-47f2-9b6d-9c8d974760eb",
+        "description": "QA support ZEvdwI",
+        "quantity": 7,
+        "unit_price": 26,
+        "subtotal": 182
+      }
+    ]
+  }
+}

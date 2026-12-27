@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "70ac1eb6-9946-41d8-a917-9a18b801c64a",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Ms. Blair Stehr",
+    "email": "qa.client.theron.vry8a0@example.com",
+    "company": "Lakin, McLaughlin and Morissette",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-27T03:40:14.658391+00:00",
+    "updated_at": "2026-12-27T03:40:14.658391+00:00",
+    "deleted_at": null
+  }
+}

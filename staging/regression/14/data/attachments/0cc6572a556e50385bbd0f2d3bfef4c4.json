@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "af7fd68a-86c5-4246-aae6-94ec2f247b04",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "a724f21a-058a-4af4-97c4-2ca2a770c831",
+    "invoice_number": "SQ447-e807c888-A",
+    "issue_date": "2026-12-27",
+    "due_date": "2026-12-28",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 2119,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 444.99,
+    "total": 2563.99,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-27T03:39:48.39343+00:00",
+    "updated_at": "2026-12-27T03:39:48.39343+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "a724f21a-058a-4af4-97c4-2ca2a770c831",
+      "name": "QA Wayne Heller III",
+      "email": "qa.client.bernie.mmjgm9@example.com",
+      "company": "Rippin Inc",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "03e4fdd7-aefc-4d3c-88a7-ce543a2617d8",
+        "description": "QA service KqWYVL",
+        "quantity": 3,
+        "unit_price": 137,
+        "subtotal": 411
+      },
+      {
+        "id": "439b60a0-c475-48e0-ab0b-f736dd4117cd",
+        "description": "QA support 54FSQl",
+        "quantity": 4,
+        "unit_price": 427,
+        "subtotal": 1708
+      }
+    ]
+  }
+}

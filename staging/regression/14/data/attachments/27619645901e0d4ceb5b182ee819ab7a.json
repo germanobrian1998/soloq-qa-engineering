@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "eff7fd01-cd64-4ac0-a275-32695aef384a",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Ova Koepp",
+    "email": "delivered+sq42-8711c39c@resend.dev",
+    "company": "Yundt and Sons",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-27T03:39:54.154079+00:00",
+    "updated_at": "2026-12-27T03:39:54.154079+00:00",
+    "deleted_at": null
+  }
+}

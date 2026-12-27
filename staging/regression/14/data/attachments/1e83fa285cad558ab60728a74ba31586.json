@@ -1,0 +1,12 @@
+{
+  "clientId": "142da87b-eb04-4cf9-af11-1d0b52da16c4",
+  "dueDate": "2027-01-26",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service Wz864w",
+      "quantity": 10,
+      "unitPrice": 191
+    }
+  ]
+}

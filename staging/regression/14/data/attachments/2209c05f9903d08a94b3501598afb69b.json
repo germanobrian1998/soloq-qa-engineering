@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "b55c65f5-ed0b-4863-adac-e4c0c0b42749",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "b0c1b6f8-46a5-4424-86b5-8f0e812db213",
+    "invoice_number": "INV-2026-0407",
+    "issue_date": "2026-12-27",
+    "due_date": "2027-01-26",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 2016,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 423.36,
+    "total": 2439.36,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-27T03:40:00.658169+00:00",
+    "updated_at": "2026-12-27T03:40:00.658169+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "b0c1b6f8-46a5-4424-86b5-8f0e812db213",
+      "name": "QA Russell Hilpert",
+      "email": "delivered+sq42-f21a0f61@resend.dev",
+      "company": "Daniel, Armstrong-Hagenes and Raynor",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "351ad2a9-f40b-4dee-b9b8-02f57364b9ca",
+        "description": "QA service 37BSLQ",
+        "quantity": 6,
+        "unit_price": 85,
+        "subtotal": 510
+      },
+      {
+        "id": "cfa6e21a-6299-4219-8e84-6fbd6f298b08",
+        "description": "QA support UVnToj",
+        "quantity": 6,
+        "unit_price": 251,
+        "subtotal": 1506
+      }
+    ]
+  }
+}

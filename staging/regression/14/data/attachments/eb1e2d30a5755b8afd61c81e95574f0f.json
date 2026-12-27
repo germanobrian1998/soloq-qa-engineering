@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "1233647d-8ee5-49df-8cf3-f332ac497f43",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "71ccc5da-7695-496c-82be-0ab3bc9a75bd",
+    "invoice_number": "INV-2026-0411",
+    "issue_date": "2026-12-27",
+    "due_date": "2027-01-26",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 451,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 94.71,
+    "total": 545.71,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-27T03:40:08.826008+00:00",
+    "updated_at": "2026-12-27T03:40:08.826008+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "71ccc5da-7695-496c-82be-0ab3bc9a75bd",
+      "name": "QA Mr. Tommie Kling",
+      "email": "delivered+sq42-10543bf1@resend.dev",
+      "company": "Lehner Inc",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "b3eeeb76-bf61-43a6-babc-3d1950c65abf",
+        "description": "QA service w3VrRu",
+        "quantity": 3,
+        "unit_price": 69,
+        "subtotal": 207
+      },
+      {
+        "id": "f12faac9-59a2-49b3-9e99-9ebba16fb894",
+        "description": "QA support p0XW7l",
+        "quantity": 4,
+        "unit_price": 61,
+        "subtotal": 244
+      }
+    ]
+  }
+}

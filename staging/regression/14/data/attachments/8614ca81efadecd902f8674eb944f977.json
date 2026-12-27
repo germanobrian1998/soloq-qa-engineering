@@ -1,0 +1,18 @@
+{
+  "clientId": "7b326b96-9d84-4c40-b08b-36dfd2519d47",
+  "dueDate": "2027-01-21",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service UASnZd",
+      "quantity": 4,
+      "unitPrice": 217
+    },
+    {
+      "description": "QA support u900s6",
+      "quantity": 4,
+      "unitPrice": 405
+    }
+  ],
+  "invoiceNumber": "SQ351-dde2c9f7"
+}

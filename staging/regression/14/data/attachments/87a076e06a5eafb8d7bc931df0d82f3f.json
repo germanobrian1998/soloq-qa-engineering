@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "349e83d7-962e-4abe-8421-bb1220599e29",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "98bc60a5-c2db-40aa-96d5-fc9997ae3eed",
+    "invoice_number": "INV-2026-0406",
+    "issue_date": "2026-12-27",
+    "due_date": "2027-01-26",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 693,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 145.53,
+    "total": 838.53,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-27T03:39:57.418875+00:00",
+    "updated_at": "2026-12-27T03:39:57.418875+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "98bc60a5-c2db-40aa-96d5-fc9997ae3eed",
+      "name": "QA Mrs. Jadyn Rosenbaum",
+      "email": "qa.client.alverta.v387bh@example.com",
+      "company": "Hartmann LLC",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "8a5f3239-d63e-4baa-84de-dcb4b5239601",
+        "description": "QA service XiGVmn",
+        "quantity": 7,
+        "unit_price": 99,
+        "subtotal": 693
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "cd11c620-4721-4c23-9d38-97b8b411a5ad",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "0e84575d-d5f4-476e-bb00-81d51f8d53ab",
+    "invoice_number": "SQ351-771179c8",
+    "issue_date": "2026-12-27",
+    "due_date": "2027-01-02",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 4204,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 882.84,
+    "total": 5086.84,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-27T03:40:31.959+00:00",
+    "updated_at": "2026-12-27T03:40:31.959+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "0e84575d-d5f4-476e-bb00-81d51f8d53ab",
+      "name": "QA Duane Williamson",
+      "email": "qa.client.jerrell.lmpboz@example.com",
+      "company": "Jacobson-Adams LLC",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "c5dc8959-ca88-499f-9193-61c3205fd522",
+        "description": "QA service rgoTP1",
+        "quantity": 4,
+        "unit_price": 277,
+        "subtotal": 1108
+      },
+      {
+        "id": "f5610444-e418-4633-87b3-6647f2f0de7e",
+        "description": "QA support yFIpr6",
+        "quantity": 8,
+        "unit_price": 387,
+        "subtotal": 3096
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "clientId": "c51582f7-367e-437e-ac51-51aa4bb15f11",
+  "dueDate": "2027-01-26",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service aK6SF7",
+      "quantity": 10,
+      "unitPrice": 438
+    },
+    {
+      "description": "QA support FpBI8R",
+      "quantity": 9,
+      "unitPrice": 311
+    }
+  ]
+}

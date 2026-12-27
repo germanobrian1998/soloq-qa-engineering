@@ -1,0 +1,17 @@
+{
+  "clientId": "b0c1b6f8-46a5-4424-86b5-8f0e812db213",
+  "dueDate": "2027-01-26",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service 37BSLQ",
+      "quantity": 6,
+      "unitPrice": 85
+    },
+    {
+      "description": "QA support UVnToj",
+      "quantity": 6,
+      "unitPrice": 251
+    }
+  ]
+}

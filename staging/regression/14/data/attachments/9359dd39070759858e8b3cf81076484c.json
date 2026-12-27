@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "62153ffb-e646-4a27-9438-9696adc2ca13",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "eff7fd01-cd64-4ac0-a275-32695aef384a",
+    "invoice_number": "INV-2026-0406",
+    "issue_date": "2026-12-27",
+    "due_date": "2027-01-26",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1124,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 236.04,
+    "total": 1360.04,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-27T03:39:54.39818+00:00",
+    "updated_at": "2026-12-27T03:39:54.39818+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "eff7fd01-cd64-4ac0-a275-32695aef384a",
+      "name": "QA Ova Koepp",
+      "email": "delivered+sq42-8711c39c@resend.dev",
+      "company": "Yundt and Sons",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "09900dff-db58-4ad9-8b29-3e5270ef9aca",
+        "description": "QA service cRJ8HU",
+        "quantity": 4,
+        "unit_price": 56,
+        "subtotal": 224
+      },
+      {
+        "id": "7c7c4145-68a9-4503-83dc-62b57ef1206d",
+        "description": "QA support SC6yfg",
+        "quantity": 10,
+        "unit_price": 90,
+        "subtotal": 900
+      }
+    ]
+  }
+}

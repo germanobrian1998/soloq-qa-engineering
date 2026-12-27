@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "1f61326f-0394-49cc-8aaa-95b800fb54d9",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "3dbd1848-8f85-43cf-a207-1e4e56b15c49",
+    "invoice_number": "SQ351-a2f836b4",
+    "issue_date": "2026-12-27",
+    "due_date": "2027-01-02",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 3851,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 808.71,
+    "total": 4659.71,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-27T03:40:30.622913+00:00",
+    "updated_at": "2026-12-27T03:40:30.622913+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "3dbd1848-8f85-43cf-a207-1e4e56b15c49",
+      "name": "QA Jayme Schmidt",
+      "email": "qa.client.regina.4kdqnf@example.com",
+      "company": "Wintheiser, Swaniawski and Durgan",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "b1c71306-ccf0-4515-aa52-6917a3622e3a",
+        "description": "QA service isLU0Z",
+        "quantity": 7,
+        "unit_price": 311,
+        "subtotal": 2177
+      },
+      {
+        "id": "61c3005c-ed9f-4900-9561-1e827ba52291",
+        "description": "QA support L5ode1",
+        "quantity": 6,
+        "unit_price": 279,
+        "subtotal": 1674
+      }
+    ]
+  }
+}

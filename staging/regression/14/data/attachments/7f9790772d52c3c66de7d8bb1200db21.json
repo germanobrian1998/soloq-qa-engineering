@@ -1,0 +1,18 @@
+{
+  "clientId": "df7bce67-c839-40ac-84b9-a6bf3e129708",
+  "dueDate": "2027-01-08",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service zoMWi0",
+      "quantity": 4,
+      "unitPrice": 412
+    },
+    {
+      "description": "QA support DFjgbe",
+      "quantity": 7,
+      "unitPrice": 108
+    }
+  ],
+  "invoiceNumber": "SQ351-cfc714ef"
+}

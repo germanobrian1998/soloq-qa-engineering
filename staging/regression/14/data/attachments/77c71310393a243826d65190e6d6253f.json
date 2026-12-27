@@ -1,0 +1,18 @@
+{
+  "clientId": "0e84575d-d5f4-476e-bb00-81d51f8d53ab",
+  "dueDate": "2027-01-02",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service rgoTP1",
+      "quantity": 4,
+      "unitPrice": 277
+    },
+    {
+      "description": "QA support yFIpr6",
+      "quantity": 8,
+      "unitPrice": 387
+    }
+  ],
+  "invoiceNumber": "SQ351-771179c8"
+}

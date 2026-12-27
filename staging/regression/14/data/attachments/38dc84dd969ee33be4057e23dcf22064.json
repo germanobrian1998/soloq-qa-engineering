@@ -1,0 +1,18 @@
+{
+  "clientId": "7045004f-cf8e-4cc8-a2c8-75fb4cbfdb05",
+  "dueDate": "2027-01-19",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service f2Koyr",
+      "quantity": 6,
+      "unitPrice": 256
+    },
+    {
+      "description": "QA support jsptGj",
+      "quantity": 6,
+      "unitPrice": 235
+    }
+  ],
+  "invoiceNumber": "SQ393-bf970c1c-A"
+}

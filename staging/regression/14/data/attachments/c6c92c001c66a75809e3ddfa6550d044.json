@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "c51582f7-367e-437e-ac51-51aa4bb15f11",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Aliya O'Keefe",
+    "email": "delivered+sq42-374913d0@resend.dev",
+    "company": "Dickinson, Bechtelar and Prohaska",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-27T03:40:06.240417+00:00",
+    "updated_at": "2026-12-27T03:40:06.240417+00:00",
+    "deleted_at": null
+  }
+}

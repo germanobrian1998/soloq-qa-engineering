@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "a7f2cfd2-b3d4-4b26-86d6-6afc1b03fcf6",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Bernardo Dickinson",
+    "email": "qa.client.columbus.gamesw@example.com",
+    "company": "Wintheiser - Aufderhar",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-27T03:40:36.40742+00:00",
+    "updated_at": "2026-12-27T03:40:36.40742+00:00",
+    "deleted_at": null
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "4cdf3a47-abdf-44e5-9cab-fc6750f07281",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "df5b95ae-41a2-4a0b-96fd-7bd2e68921e8",
+    "invoice_number": "INV-2026-0408",
+    "issue_date": "2026-12-27",
+    "due_date": "2027-01-26",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1422,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 298.62,
+    "total": 1720.62,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-27T03:40:02.322098+00:00",
+    "updated_at": "2026-12-27T03:40:02.322098+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "df5b95ae-41a2-4a0b-96fd-7bd2e68921e8",
+      "name": "QA Micheal Haley",
+      "email": "qa.client.genesis.in69an@example.com",
+      "company": "Lind Group",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "e8ad3311-82f8-44a3-9522-9958a70b9c4e",
+        "description": "QA service pjGxUK",
+        "quantity": 6,
+        "unit_price": 237,
+        "subtotal": 1422
+      }
+    ]
+  }
+}

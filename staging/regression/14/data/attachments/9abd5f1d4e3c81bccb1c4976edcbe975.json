@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "8a5e7b8b-8860-4d41-b5ca-c369bf34a399",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Raina Wunsch",
+    "email": "delivered+sq42-81cb5ebd@resend.dev",
+    "company": "Baumbach, Grady and Grady",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-27T03:40:04.368012+00:00",
+    "updated_at": "2026-12-27T03:40:04.368012+00:00",
+    "deleted_at": null
+  }
+}

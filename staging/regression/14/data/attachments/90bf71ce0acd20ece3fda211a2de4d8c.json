@@ -1,0 +1,18 @@
+{
+  "clientId": "e989f1fe-397e-4c45-840b-6c892e7b53f2",
+  "dueDate": "2027-01-19",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service mbtlS4",
+      "quantity": 9,
+      "unitPrice": 252
+    },
+    {
+      "description": "QA support uQEqhU",
+      "quantity": 3,
+      "unitPrice": 351
+    }
+  ],
+  "invoiceNumber": "SQ393-a418b175-B"
+}

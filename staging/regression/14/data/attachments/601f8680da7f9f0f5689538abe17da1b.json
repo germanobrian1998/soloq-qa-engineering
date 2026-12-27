@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "ecd15bee-c421-4768-a08a-d6fdcd8d3a69",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "26dd96a8-27d7-46c9-99f9-b0936756ac31",
+    "invoice_number": "INV-2026-0405",
+    "issue_date": "2026-12-27",
+    "due_date": "2027-01-26",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 4162,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 874.02,
+    "total": 5036.02,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-27T03:39:51.19715+00:00",
+    "updated_at": "2026-12-27T03:39:51.19715+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "26dd96a8-27d7-46c9-99f9-b0936756ac31",
+      "name": "QA Alaina D'Amore",
+      "email": "delivered+sq42-055f6241@resend.dev",
+      "company": "Lind and Sons",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "4de6258a-e7de-4cfe-8b5e-243930edf1e8",
+        "description": "QA service luFn77",
+        "quantity": 9,
+        "unit_price": 410,
+        "subtotal": 3690
+      },
+      {
+        "id": "8600a05d-c8a5-4c94-8b24-68a9becbd950",
+        "description": "QA support 6fDvHS",
+        "quantity": 4,
+        "unit_price": 118,
+        "subtotal": 472
+      }
+    ]
+  }
+}

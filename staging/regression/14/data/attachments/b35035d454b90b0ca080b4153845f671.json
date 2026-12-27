@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "c09b6da0-ed6b-4557-b12e-127c0211d1b2",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Laurine Aufderhar",
+    "email": "qa.client.alfreda.kyoiod@example.com",
+    "company": "Roberts LLC",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-27T03:40:23.398549+00:00",
+    "updated_at": "2026-12-27T03:40:23.398549+00:00",
+    "deleted_at": null
+  }
+}

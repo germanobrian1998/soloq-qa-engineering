@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "05cde5c2-4f29-4f50-8e91-ebef0bf55c5e",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "8bec2eb9-df0a-48f8-b524-6be90b3f2b18",
+    "invoice_number": "INV-2026-0412",
+    "issue_date": "2026-12-27",
+    "due_date": "2027-01-26",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 948,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 199.08,
+    "total": 1147.08,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-27T03:41:26.902287+00:00",
+    "updated_at": "2026-12-27T03:41:26.902287+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "8bec2eb9-df0a-48f8-b524-6be90b3f2b18",
+      "name": "QA Ira Breitenberg",
+      "email": "delivered+sq42-49f9bbc9@resend.dev",
+      "company": "Prosacco - Wehner",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "c458665c-f4d5-47b7-bc37-0b299faa64e7",
+        "description": "QA service rtyIGw",
+        "quantity": 9,
+        "unit_price": 98,
+        "subtotal": 882
+      },
+      {
+        "id": "b738175f-1db0-4dcc-9d34-0daff40e9d45",
+        "description": "QA support VOEpsT",
+        "quantity": 6,
+        "unit_price": 11,
+        "subtotal": 66
+      }
+    ]
+  }
+}

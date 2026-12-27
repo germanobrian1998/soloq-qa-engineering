@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "f711e339-551f-4de2-ae01-57d5a0ec9038",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "f5b373c7-4c1b-472e-9dce-3e39dba8c82f",
+    "invoice_number": "INV-2026-0413",
+    "issue_date": "2026-12-27",
+    "due_date": "2027-01-26",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 873,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 183.33,
+    "total": 1056.33,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-27T03:41:32.789561+00:00",
+    "updated_at": "2026-12-27T03:41:32.789561+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "f5b373c7-4c1b-472e-9dce-3e39dba8c82f",
+      "name": "QA Douglas Raynor",
+      "email": "qa.client.judson.knknjr@example.com",
+      "company": "Ziemann LLC",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "65a749a3-e93a-4289-bb75-c264f05b723c",
+        "description": "QA service v5ZGje",
+        "quantity": 9,
+        "unit_price": 97,
+        "subtotal": 873
+      }
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "data": {
+    "id": "f427246f-a519-43e3-97e6-3a77c9192c80",
+    "invoice_number": "INV-2026-0406",
+    "issue_date": "2026-12-27",
+    "due_date": "2027-01-26",
+    "status": "sent",
+    "notes": null,
+    "terms": null,
+    "subtotal": 644,
+    "discount_type": null,
+    "discount_value": 0,
+    "tax_rate": 21,
+    "tax_amount": 135.24,
+    "total": 779.24,
+    "currency": "USD",
+    "client": {
+      "id": "2a7c1b99-e3c2-46f4-91fc-46263ec6625e",
+      "name": "QA Leta Ullrich-Dach III",
+      "email": "delivered+sq42-2abc4407@resend.dev",
+      "phone": null,
+      "tax_id": null,
+      "address": null,
+      "company": "Luettgen, Beahan and Champlin"
+    },
+    "items": [
+      {
+        "id": "17265084-7bdb-4998-aeaa-206e94739ca7",
+        "description": "QA service kgS2mq",
+        "quantity": 2,
+        "unit_price": 322,
+        "subtotal": 644
+      }
+    ],
+    "business_profile": {
+      "business_name": "SoloQ QA Automation",
+      "contact_email": "***",
+      "contact_phone": null,
+      "address": null,
+      "tax_id": null,
+      "logo_url": null,
+      "default_terms": null
+    },
+    "payment_methods": [
+      {
+        "type": "bank_transfer",
+        "label": "Bank transfer",
+        "value": "{\"bank_name\":\"QA Bank\",\"account_number\":\"ES9121000418450200051332\",\"clabe\":\"\",\"cbu\":\"\"}"
+      },
+      {
+        "type": "paypal",
+        "label": "<script>x</script>",
+        "value": "{\"email\":\"brian@example.com\"}"
+      },
+      {
+        "type": "bank_transfer",
+        "label": "Third method",
+        "value": "{\"bank_name\":\"QA Bank 3\",\"account_number\":\"ABC123456\",\"clabe\":\"\",\"cbu\":\"\"}"
+      }
+    ]
+  }
+}

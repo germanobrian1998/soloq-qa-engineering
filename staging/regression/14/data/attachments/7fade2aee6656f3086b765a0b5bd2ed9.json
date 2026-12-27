@@ -1,0 +1,72 @@
+{
+  "data": [
+    {
+      "id": "f969178d-a077-4d57-bbaa-2fa58c01a05d",
+      "user_id": "10bada17-b432-42d7-b66f-e4f8a1e0e704",
+      "client_id": "5ba27e1b-95c1-41ca-be45-9332516b824d",
+      "invoice_number": "SQ447-5a418db9-B",
+      "issue_date": "2026-12-27",
+      "due_date": "2027-01-05",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 3552,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 21,
+      "tax_amount": 745.92,
+      "total": 4297.92,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-27T03:39:46.091371+00:00",
+      "updated_at": "2026-12-27T03:39:46.12437+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "5ba27e1b-95c1-41ca-be45-9332516b824d",
+        "name": "QA Duncan Ritchie",
+        "email": "qa.client.jacques.9rxqjj@example.com",
+        "tax_id": null,
+        "company": "Corkery, Kozey and Kovacek"
+      }
+    },
+    {
+      "id": "196b00e4-8f5e-4324-9d66-f6d1562a75ee",
+      "user_id": "10bada17-b432-42d7-b66f-e4f8a1e0e704",
+      "client_id": "5ba27e1b-95c1-41ca-be45-9332516b824d",
+      "invoice_number": "SQ447-dc52d126-B",
+      "issue_date": "2026-12-27",
+      "due_date": "2027-01-16",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 2307,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 21,
+      "tax_amount": 484.47,
+      "total": 2791.47,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-27T03:39:45.748207+00:00",
+      "updated_at": "2026-12-27T03:39:45.791536+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "5ba27e1b-95c1-41ca-be45-9332516b824d",
+        "name": "QA Duncan Ritchie",
+        "email": "qa.client.jacques.9rxqjj@example.com",
+        "tax_id": null,
+        "company": "Corkery, Kozey and Kovacek"
+      }
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "limit": 20,
+    "total": 2,
+    "totalPages": 1
+  }
+}

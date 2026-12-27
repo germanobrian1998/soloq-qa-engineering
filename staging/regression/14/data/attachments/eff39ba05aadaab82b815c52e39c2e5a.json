@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "979b4e34-4ed6-46a4-8c0b-6714ce66721d",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "c51582f7-367e-437e-ac51-51aa4bb15f11",
+    "invoice_number": "INV-2026-0410",
+    "issue_date": "2026-12-27",
+    "due_date": "2027-01-26",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 7179,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 1507.59,
+    "total": 8686.59,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-27T03:40:06.584798+00:00",
+    "updated_at": "2026-12-27T03:40:06.584798+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "c51582f7-367e-437e-ac51-51aa4bb15f11",
+      "name": "QA Aliya O'Keefe",
+      "email": "delivered+sq42-374913d0@resend.dev",
+      "company": "Dickinson, Bechtelar and Prohaska",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "47e5fe9b-3f26-49e4-8660-61cc3fd354ad",
+        "description": "QA service aK6SF7",
+        "quantity": 10,
+        "unit_price": 438,
+        "subtotal": 4380
+      },
+      {
+        "id": "ea19335e-243d-4bcf-b6ce-14ffa07eb630",
+        "description": "QA support FpBI8R",
+        "quantity": 9,
+        "unit_price": 311,
+        "subtotal": 2799
+      }
+    ]
+  }
+}

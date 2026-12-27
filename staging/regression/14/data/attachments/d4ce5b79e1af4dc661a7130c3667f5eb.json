@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "c24e0da6-c25a-4eea-9b5f-c7984c42df2e",
+    "user_id": "10bada17-b432-42d7-b66f-e4f8a1e0e704",
+    "client_id": "427fdae4-0265-4bbd-9081-72f5c828a3b1",
+    "invoice_number": "SQ393-e60df2ea-B",
+    "issue_date": "2026-12-27",
+    "due_date": "2027-01-08",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1288,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 270.48,
+    "total": 1558.48,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-27T03:40:15.410979+00:00",
+    "updated_at": "2026-12-27T03:40:15.410979+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "427fdae4-0265-4bbd-9081-72f5c828a3b1",
+      "name": "QA Eden Ratke",
+      "email": "qa.client.nicolas.sidvrq@example.com",
+      "company": "Paucek - Wisozk",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "abdc9786-81e3-45c8-8344-8f97a26d2e1c",
+        "description": "QA service NBw6zV",
+        "quantity": 4,
+        "unit_price": 208,
+        "subtotal": 832
+      },
+      {
+        "id": "e3422d06-ce2c-4a81-9978-6a6c1faf3969",
+        "description": "QA support p2Ioct",
+        "quantity": 3,
+        "unit_price": 152,
+        "subtotal": 456
+      }
+    ]
+  }
+}

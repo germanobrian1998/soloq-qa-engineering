@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "507ad73f-22b5-4bc8-9d40-e4b334ab2398",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "142da87b-eb04-4cf9-af11-1d0b52da16c4",
+    "invoice_number": "INV-2026-0406",
+    "issue_date": "2026-12-27",
+    "due_date": "2027-01-26",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1910,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 401.1,
+    "total": 2311.1,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-27T03:39:56.092222+00:00",
+    "updated_at": "2026-12-27T03:39:56.092222+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "142da87b-eb04-4cf9-af11-1d0b52da16c4",
+      "name": "QA Hannah Streich",
+      "email": "delivered+sq42-638cf385@resend.dev",
+      "company": "Brekke and Sons",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "209a12e1-2634-4b19-897c-ec919f7df429",
+        "description": "QA service Wz864w",
+        "quantity": 10,
+        "unit_price": 191,
+        "subtotal": 1910
+      }
+    ]
+  }
+}

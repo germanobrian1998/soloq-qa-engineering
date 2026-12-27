@@ -1,0 +1,12 @@
+{
+  "clientId": "df5b95ae-41a2-4a0b-96fd-7bd2e68921e8",
+  "dueDate": "2027-01-26",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service pjGxUK",
+      "quantity": 6,
+      "unitPrice": 237
+    }
+  ]
+}

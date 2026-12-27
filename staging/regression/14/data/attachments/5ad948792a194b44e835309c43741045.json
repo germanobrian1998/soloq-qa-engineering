@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "cc041ee2-142f-406f-9614-1ec3a8da5e75",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Dr. Esperanza Cartwright",
+    "email": "qa.client.janiya.siduuh@example.com",
+    "company": "Sawayn, Schmitt and Lesch",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-27T03:40:12.433689+00:00",
+    "updated_at": "2026-12-27T03:40:12.433689+00:00",
+    "deleted_at": null
+  }
+}

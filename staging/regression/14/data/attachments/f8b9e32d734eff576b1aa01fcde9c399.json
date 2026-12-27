@@ -1,0 +1,12 @@
+{
+  "clientId": "f5b373c7-4c1b-472e-9dce-3e39dba8c82f",
+  "dueDate": "2027-01-26",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service v5ZGje",
+      "quantity": 9,
+      "unitPrice": 97
+    }
+  ]
+}

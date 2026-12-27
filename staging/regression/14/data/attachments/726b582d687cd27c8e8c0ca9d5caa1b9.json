@@ -1,0 +1,41 @@
+{
+  "data": [
+    {
+      "id": "6ea270bd-3242-4613-8815-07d3d6b0221b",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "6b668d78-9282-4549-a25f-203ecc4e7bba",
+      "invoice_number": "SQ447-dc52d126-A",
+      "issue_date": "2026-12-27",
+      "due_date": "2026-12-27",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 3076,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 21,
+      "tax_amount": 645.96,
+      "total": 3721.96,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-27T03:39:44.947536+00:00",
+      "updated_at": "2026-12-27T03:39:44.983738+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "6b668d78-9282-4549-a25f-203ecc4e7bba",
+        "name": "QA Mr. Crawford Cummings Jr.",
+        "email": "qa.client.vicky.b38vts@example.com",
+        "tax_id": null,
+        "company": "Hahn, Lubowitz and Sanford"
+      }
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "limit": 20,
+    "total": 1,
+    "totalPages": 1
+  }
+}

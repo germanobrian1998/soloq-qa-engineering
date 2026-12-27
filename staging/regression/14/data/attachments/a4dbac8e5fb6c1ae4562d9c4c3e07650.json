@@ -1,0 +1,41 @@
+{
+  "data": [
+    {
+      "id": "8256d779-e1f8-4782-9b66-ff628a43aa58",
+      "user_id": "10bada17-b432-42d7-b66f-e4f8a1e0e704",
+      "client_id": "e989f1fe-397e-4c45-840b-6c892e7b53f2",
+      "invoice_number": "SQ393-16836083-B",
+      "issue_date": "2026-12-27",
+      "due_date": "2027-01-02",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 4180,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 21,
+      "tax_amount": 877.8,
+      "total": 5057.8,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-27T03:40:13.141334+00:00",
+      "updated_at": "2026-12-27T03:40:13.171755+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "e989f1fe-397e-4c45-840b-6c892e7b53f2",
+        "name": "QA Cleve Erdman",
+        "email": "qa.client.charles.qxqboz@example.com",
+        "tax_id": null,
+        "company": "Hintz Group"
+      }
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "limit": 50,
+    "total": 1,
+    "totalPages": 1
+  }
+}

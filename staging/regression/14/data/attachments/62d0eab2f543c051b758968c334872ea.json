@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "6b668d78-9282-4549-a25f-203ecc4e7bba",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Mr. Crawford Cummings Jr.",
+    "email": "qa.client.vicky.b38vts@example.com",
+    "company": "Hahn, Lubowitz and Sanford",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-27T03:39:44.475591+00:00",
+    "updated_at": "2026-12-27T03:39:44.475591+00:00",
+    "deleted_at": null
+  }
+}

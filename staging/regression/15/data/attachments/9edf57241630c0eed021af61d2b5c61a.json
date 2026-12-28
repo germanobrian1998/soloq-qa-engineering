@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "9db80d33-bf89-4bfd-963a-1fedc6b52888",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "3d8c2ba5-049c-4618-9a0c-c608869778c9",
+    "invoice_number": "INV-2026-0416",
+    "issue_date": "2026-12-28",
+    "due_date": "2027-01-27",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 2214,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 464.94,
+    "total": 2678.94,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-28T04:00:41.626574+00:00",
+    "updated_at": "2026-12-28T04:00:41.626574+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "3d8c2ba5-049c-4618-9a0c-c608869778c9",
+      "name": "QA Jewell Lehner",
+      "email": "delivered+sq42-9cc3cae5@resend.dev",
+      "company": "Nikolaus - Mueller",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "ec431945-81ef-4c08-b661-a0faa025aa6e",
+        "description": "QA service sDxcaJ",
+        "quantity": 8,
+        "unit_price": 129,
+        "subtotal": 1032
+      },
+      {
+        "id": "88665caf-d0dd-4e61-a491-a5345df18d30",
+        "description": "QA support tFIYL8",
+        "quantity": 6,
+        "unit_price": 197,
+        "subtotal": 1182
+      }
+    ]
+  }
+}

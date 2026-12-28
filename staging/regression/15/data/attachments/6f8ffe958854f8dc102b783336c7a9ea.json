@@ -1,0 +1,69 @@
+{
+  "data": {
+    "id": "4b42d8b2-2f4c-4ee5-81be-e2cc19e8c16c",
+    "invoice_number": "INV-2026-0421",
+    "issue_date": "2026-12-28",
+    "due_date": "2027-01-27",
+    "status": "sent",
+    "notes": null,
+    "terms": null,
+    "subtotal": 1734,
+    "discount_type": null,
+    "discount_value": 0,
+    "tax_rate": 21,
+    "tax_amount": 364.14,
+    "total": 2098.14,
+    "currency": "USD",
+    "client": {
+      "id": "711ba48e-a0ef-48ed-93ed-ccfd70221704",
+      "name": "QA Brigitte Hermiston IV",
+      "email": "delivered+sq42-04811da3@resend.dev",
+      "phone": null,
+      "tax_id": null,
+      "address": null,
+      "company": "Ortiz, Weissnat and Lowe"
+    },
+    "items": [
+      {
+        "id": "82dbebe5-dfbb-4809-ad05-60b00cc1ce42",
+        "description": "QA service LfitN5",
+        "quantity": 2,
+        "unit_price": 498,
+        "subtotal": 996
+      },
+      {
+        "id": "bf2f5172-006e-4cac-a2a9-8fa7344d3f5b",
+        "description": "QA support cAw12n",
+        "quantity": 9,
+        "unit_price": 82,
+        "subtotal": 738
+      }
+    ],
+    "business_profile": {
+      "business_name": "SoloQ QA Automation",
+      "contact_email": "***",
+      "contact_phone": null,
+      "address": null,
+      "tax_id": null,
+      "logo_url": null,
+      "default_terms": null
+    },
+    "payment_methods": [
+      {
+        "type": "bank_transfer",
+        "label": "Bank transfer",
+        "value": "{\"bank_name\":\"QA Bank\",\"account_number\":\"ES9121000418450200051332\",\"clabe\":\"\",\"cbu\":\"\"}"
+      },
+      {
+        "type": "paypal",
+        "label": "<script>x</script>",
+        "value": "{\"email\":\"brian@example.com\"}"
+      },
+      {
+        "type": "bank_transfer",
+        "label": "Third method",
+        "value": "{\"bank_name\":\"QA Bank 3\",\"account_number\":\"ABC123456\",\"clabe\":\"\",\"cbu\":\"\"}"
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "clientId": "d8c4d3cd-d611-4fd6-a70c-7564f1ad6496",
+  "dueDate": "2027-01-04",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service A1lE50",
+      "quantity": 5,
+      "unitPrice": 459
+    },
+    {
+      "description": "QA support dKWje7",
+      "quantity": 7,
+      "unitPrice": 291
+    }
+  ],
+  "invoiceNumber": "SQ447-744eb152-B"
+}

@@ -1,0 +1,18 @@
+{
+  "clientId": "d8c4d3cd-d611-4fd6-a70c-7564f1ad6496",
+  "dueDate": "2026-12-31",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service A8qsah",
+      "quantity": 8,
+      "unitPrice": 406
+    },
+    {
+      "description": "QA support S68FrQ",
+      "quantity": 2,
+      "unitPrice": 473
+    }
+  ],
+  "invoiceNumber": "SQ447-2842113f-B"
+}

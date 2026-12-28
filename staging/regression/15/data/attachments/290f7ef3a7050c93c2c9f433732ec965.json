@@ -1,0 +1,62 @@
+{
+  "data": {
+    "id": "01935c40-eea7-4e58-afea-50196e0bb12b",
+    "invoice_number": "INV-2026-0417",
+    "issue_date": "2026-12-28",
+    "due_date": "2027-01-27",
+    "status": "sent",
+    "notes": null,
+    "terms": null,
+    "subtotal": 26,
+    "discount_type": null,
+    "discount_value": 0,
+    "tax_rate": 21,
+    "tax_amount": 5.46,
+    "total": 31.46,
+    "currency": "USD",
+    "client": {
+      "id": "391fee35-aa85-46df-b74a-f156b066ab75",
+      "name": "QA Jesse Lemke",
+      "email": "delivered+sq42-02f92665@resend.dev",
+      "phone": null,
+      "tax_id": null,
+      "address": null,
+      "company": "Brekke and Sons"
+    },
+    "items": [
+      {
+        "id": "11b9cdca-c879-458d-bae4-5a6ceba44f1a",
+        "description": "QA service oy05HB",
+        "quantity": 2,
+        "unit_price": 13,
+        "subtotal": 26
+      }
+    ],
+    "business_profile": {
+      "business_name": "SoloQ QA Automation",
+      "contact_email": "***",
+      "contact_phone": null,
+      "address": null,
+      "tax_id": null,
+      "logo_url": null,
+      "default_terms": null
+    },
+    "payment_methods": [
+      {
+        "type": "bank_transfer",
+        "label": "Bank transfer",
+        "value": "{\"bank_name\":\"QA Bank\",\"account_number\":\"ES9121000418450200051332\",\"clabe\":\"\",\"cbu\":\"\"}"
+      },
+      {
+        "type": "paypal",
+        "label": "<script>x</script>",
+        "value": "{\"email\":\"brian@example.com\"}"
+      },
+      {
+        "type": "bank_transfer",
+        "label": "Third method",
+        "value": "{\"bank_name\":\"QA Bank 3\",\"account_number\":\"ABC123456\",\"clabe\":\"\",\"cbu\":\"\"}"
+      }
+    ]
+  }
+}

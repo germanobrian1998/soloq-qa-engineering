@@ -1,0 +1,12 @@
+{
+  "clientId": "65abceb4-82dd-4aa7-85f3-9607d37dffc3",
+  "dueDate": "2027-01-27",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service 5KXNMF",
+      "quantity": 1,
+      "unitPrice": 56
+    }
+  ]
+}

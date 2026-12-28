@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "2ebecc2d-fdfd-4671-bbb5-553983427a72",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "c3ebecd5-6161-4152-9593-b59bc449a5e7",
+    "invoice_number": "SQ393-8b0345f1-A",
+    "issue_date": "2026-12-28",
+    "due_date": "2027-01-20",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 4553,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 956.13,
+    "total": 5509.13,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-28T04:01:08.588212+00:00",
+    "updated_at": "2026-12-28T04:01:08.588212+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "c3ebecd5-6161-4152-9593-b59bc449a5e7",
+      "name": "QA Colleen King",
+      "email": "qa.client.kenna.p0gokc@example.com",
+      "company": "Goodwin - Bauch",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "47f5acbe-3025-4788-ac7f-b7f001252267",
+        "description": "QA service JH1uNM",
+        "quantity": 3,
+        "unit_price": 275,
+        "subtotal": 825
+      },
+      {
+        "id": "ea27f569-0038-46af-b42b-3e0229ac7313",
+        "description": "QA support 4N1iS4",
+        "quantity": 8,
+        "unit_price": 466,
+        "subtotal": 3728
+      }
+    ]
+  }
+}

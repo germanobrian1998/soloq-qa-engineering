@@ -1,0 +1,69 @@
+{
+  "data": {
+    "id": "22ea703b-913b-478d-8975-12dc76ad7d79",
+    "invoice_number": "INV-2026-0418",
+    "issue_date": "2026-12-28",
+    "due_date": "2027-01-27",
+    "status": "sent",
+    "notes": null,
+    "terms": null,
+    "subtotal": 2039,
+    "discount_type": null,
+    "discount_value": 0,
+    "tax_rate": 21,
+    "tax_amount": 428.19,
+    "total": 2467.19,
+    "currency": "USD",
+    "client": {
+      "id": "8b6bd475-5839-4b14-81fc-0a869ed55fde",
+      "name": "QA Margot Jacobson-Hills",
+      "email": "delivered+sq42-ff03b8bc@resend.dev",
+      "phone": null,
+      "tax_id": null,
+      "address": null,
+      "company": "Huel, Cruickshank and MacGyver"
+    },
+    "items": [
+      {
+        "id": "93ea6bbc-a4be-47fb-850d-3749ab942a90",
+        "description": "QA service uB5o4O",
+        "quantity": 3,
+        "unit_price": 158,
+        "subtotal": 474
+      },
+      {
+        "id": "2c3321ac-e652-496c-b7d8-a7ddd242749a",
+        "description": "QA support 8PDzBD",
+        "quantity": 5,
+        "unit_price": 313,
+        "subtotal": 1565
+      }
+    ],
+    "business_profile": {
+      "business_name": "SoloQ QA Automation",
+      "contact_email": "***",
+      "contact_phone": null,
+      "address": null,
+      "tax_id": null,
+      "logo_url": null,
+      "default_terms": null
+    },
+    "payment_methods": [
+      {
+        "type": "bank_transfer",
+        "label": "Bank transfer",
+        "value": "{\"bank_name\":\"QA Bank\",\"account_number\":\"ES9121000418450200051332\",\"clabe\":\"\",\"cbu\":\"\"}"
+      },
+      {
+        "type": "paypal",
+        "label": "<script>x</script>",
+        "value": "{\"email\":\"brian@example.com\"}"
+      },
+      {
+        "type": "bank_transfer",
+        "label": "Third method",
+        "value": "{\"bank_name\":\"QA Bank 3\",\"account_number\":\"ABC123456\",\"clabe\":\"\",\"cbu\":\"\"}"
+      }
+    ]
+  }
+}

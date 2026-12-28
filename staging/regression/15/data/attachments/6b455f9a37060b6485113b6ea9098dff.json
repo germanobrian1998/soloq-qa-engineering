@@ -1,0 +1,17 @@
+{
+  "clientId": "5df042b9-0748-4c17-aad2-eeccb989c744",
+  "dueDate": "2027-01-21",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service awCXf6",
+      "quantity": 5,
+      "unitPrice": 485
+    },
+    {
+      "description": "QA support OxS5E1",
+      "quantity": 6,
+      "unitPrice": 449
+    }
+  ]
+}

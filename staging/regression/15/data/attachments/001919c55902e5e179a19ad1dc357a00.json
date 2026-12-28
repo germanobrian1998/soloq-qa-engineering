@@ -1,0 +1,18 @@
+{
+  "clientId": "d7b621a1-f4d2-44fa-9e64-7dc22e8f5f59",
+  "dueDate": "2027-01-15",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service V9BaGo",
+      "quantity": 7,
+      "unitPrice": 122
+    },
+    {
+      "description": "QA support E1foiA",
+      "quantity": 8,
+      "unitPrice": 204
+    }
+  ],
+  "invoiceNumber": "SQ393-8e2f38ae-B"
+}

@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "65abceb4-82dd-4aa7-85f3-9607d37dffc3",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Carroll Funk II",
+    "email": "qa.client.kelly.x0yrlj@example.com",
+    "company": "Tremblay - Lehner",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-28T04:00:54.010414+00:00",
+    "updated_at": "2026-12-28T04:00:54.010414+00:00",
+    "deleted_at": null
+  }
+}

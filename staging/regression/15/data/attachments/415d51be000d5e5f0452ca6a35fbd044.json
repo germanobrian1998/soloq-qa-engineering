@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "151fbd6a-1f17-4bc9-b699-3cd62da2d645",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Bret Yost",
+    "email": "qa.client.monique.2fy6qd@example.com",
+    "company": "Frami LLC",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-28T04:01:14.966455+00:00",
+    "updated_at": "2026-12-28T04:01:14.966455+00:00",
+    "deleted_at": null
+  }
+}

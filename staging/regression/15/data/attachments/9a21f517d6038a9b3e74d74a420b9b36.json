@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "c5fdaac3-3b48-4004-9b66-1574270b5573",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "cd0b9d65-c3bd-4fe2-843a-10ad2cd89e47",
+    "invoice_number": "SQ351-3e58dd67",
+    "issue_date": "2026-12-28",
+    "due_date": "2027-01-23",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1294,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 271.74,
+    "total": 1565.74,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-28T04:01:43.473134+00:00",
+    "updated_at": "2026-12-28T04:01:43.473134+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "cd0b9d65-c3bd-4fe2-843a-10ad2cd89e47",
+      "name": "QA Claire Ziemann",
+      "email": "qa.client.hailie.opmtty@example.com",
+      "company": "Schiller, Douglas and Cassin",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "2fb234db-b08f-4e87-ad7f-2200005887e9",
+        "description": "QA service 5V14xw",
+        "quantity": 7,
+        "unit_price": 117,
+        "subtotal": 819
+      },
+      {
+        "id": "0ad4dad1-ecbb-4598-bd09-c75d785693fd",
+        "description": "QA support DSIyIa",
+        "quantity": 5,
+        "unit_price": 95,
+        "subtotal": 475
+      }
+    ]
+  }
+}

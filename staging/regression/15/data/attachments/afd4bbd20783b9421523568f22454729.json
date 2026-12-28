@@ -1,0 +1,69 @@
+{
+  "data": {
+    "id": "a6ec32ce-78fc-4f27-a490-5c878e1b15e7",
+    "invoice_number": "INV-2026-0423",
+    "issue_date": "2026-12-28",
+    "due_date": "2027-01-21",
+    "status": "draft",
+    "notes": null,
+    "terms": null,
+    "subtotal": 5119,
+    "discount_type": null,
+    "discount_value": 0,
+    "tax_rate": 21,
+    "tax_amount": 1074.99,
+    "total": 6193.99,
+    "currency": "USD",
+    "client": {
+      "id": "5df042b9-0748-4c17-aad2-eeccb989c744",
+      "name": "QA Robb Prosacco",
+      "email": "qa.client.jody.4dlt9d@example.com",
+      "phone": null,
+      "tax_id": null,
+      "address": null,
+      "company": "Hirthe, Kozey and O'Hara"
+    },
+    "items": [
+      {
+        "id": "e5b97899-c2f8-4816-8e99-89f032d951f4",
+        "description": "QA service awCXf6",
+        "quantity": 5,
+        "unit_price": 485,
+        "subtotal": 2425
+      },
+      {
+        "id": "781629a1-90ab-4975-b012-f68da3500058",
+        "description": "QA support OxS5E1",
+        "quantity": 6,
+        "unit_price": 449,
+        "subtotal": 2694
+      }
+    ],
+    "business_profile": {
+      "business_name": "SoloQ QA Automation",
+      "contact_email": "***",
+      "contact_phone": null,
+      "address": null,
+      "tax_id": null,
+      "logo_url": null,
+      "default_terms": null
+    },
+    "payment_methods": [
+      {
+        "type": "bank_transfer",
+        "label": "Bank transfer",
+        "value": "{\"bank_name\":\"QA Bank\",\"account_number\":\"ES9121000418450200051332\",\"clabe\":\"\",\"cbu\":\"\"}"
+      },
+      {
+        "type": "paypal",
+        "label": "<script>x</script>",
+        "value": "{\"email\":\"brian@example.com\"}"
+      },
+      {
+        "type": "bank_transfer",
+        "label": "Third method",
+        "value": "{\"bank_name\":\"QA Bank 3\",\"account_number\":\"ABC123456\",\"clabe\":\"\",\"cbu\":\"\"}"
+      }
+    ]
+  }
+}

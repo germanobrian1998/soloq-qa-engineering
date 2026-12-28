@@ -1,0 +1,18 @@
+{
+  "clientId": "cd0b9d65-c3bd-4fe2-843a-10ad2cd89e47",
+  "dueDate": "2027-01-23",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service 5V14xw",
+      "quantity": 7,
+      "unitPrice": 117
+    },
+    {
+      "description": "QA support DSIyIa",
+      "quantity": 5,
+      "unitPrice": 95
+    }
+  ],
+  "invoiceNumber": "SQ351-3e58dd67"
+}

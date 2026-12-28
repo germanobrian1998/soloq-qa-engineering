@@ -1,0 +1,18 @@
+{
+  "clientId": "9bd3cca0-87cd-4615-98c9-359cbcaceca3",
+  "dueDate": "2027-01-14",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service Gy9M4P",
+      "quantity": 4,
+      "unitPrice": 309
+    },
+    {
+      "description": "QA support lrgCBd",
+      "quantity": 1,
+      "unitPrice": 24
+    }
+  ],
+  "invoiceNumber": "SQ351-93ebf13d"
+}

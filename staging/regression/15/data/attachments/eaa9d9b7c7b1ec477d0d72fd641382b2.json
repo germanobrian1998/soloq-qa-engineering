@@ -1,0 +1,41 @@
+{
+  "data": [
+    {
+      "id": "f6c1e464-e97a-44a1-9b52-7f9f74b0d231",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "f6c2c5df-5eaf-4d44-9dfb-d9d850cc6d47",
+      "invoice_number": "SQ447-c7cb698a-A",
+      "issue_date": "2026-12-28",
+      "due_date": "2027-01-02",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 3153,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 21,
+      "tax_amount": 662.13,
+      "total": 3815.13,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-28T04:00:33.502661+00:00",
+      "updated_at": "2026-12-28T04:00:33.557292+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "f6c2c5df-5eaf-4d44-9dfb-d9d850cc6d47",
+        "name": "QA Laurianne Toy",
+        "email": "qa.client.howell.skcesl@example.com",
+        "tax_id": null,
+        "company": "Effertz - Skiles"
+      }
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "limit": 20,
+    "total": 1,
+    "totalPages": 1
+  }
+}

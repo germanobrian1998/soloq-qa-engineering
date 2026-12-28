@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "87adb532-a608-445e-998d-ab831ea654b1",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "932f1753-afc7-4bd4-a3b9-a5382436e368",
+    "invoice_number": "SQ371-656b26a5-B",
+    "issue_date": "2026-12-28",
+    "due_date": "2027-01-27",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 50,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 0,
+    "tax_amount": 0,
+    "total": 50,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-28T04:01:26.060695+00:00",
+    "updated_at": "2026-12-28T04:01:26.060695+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "932f1753-afc7-4bd4-a3b9-a5382436e368",
+      "name": "QA Mr. Cleve Hoeger V",
+      "email": "qa.client.stacy.d4ar8l@example.com",
+      "company": "Welch - Douglas",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "388d261b-cac9-416d-8eaa-8e6b47af47e3",
+        "description": "QA draft B",
+        "quantity": 1,
+        "unit_price": 50,
+        "subtotal": 50
+      }
+    ]
+  }
+}

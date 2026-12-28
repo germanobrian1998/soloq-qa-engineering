@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "b6245229-089c-45d2-af7f-2d2ad6b8f904",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "f683364a-e9bc-400a-9054-abb6cb2e6c4e",
+    "invoice_number": "INV-2026-0424",
+    "issue_date": "2026-12-28",
+    "due_date": "2027-01-27",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 153,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 32.13,
+    "total": 185.13,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-28T04:02:56.814877+00:00",
+    "updated_at": "2026-12-28T04:02:56.814877+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "f683364a-e9bc-400a-9054-abb6cb2e6c4e",
+      "name": "QA Christelle Altenwerth",
+      "email": "qa.client.giovanny.lqgqzv@example.com",
+      "company": "Stamm - Renner",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "bf0674d0-5c99-4c26-aabf-da9df3e926fb",
+        "description": "QA service 5bJJR1",
+        "quantity": 9,
+        "unit_price": 17,
+        "subtotal": 153
+      }
+    ]
+  }
+}

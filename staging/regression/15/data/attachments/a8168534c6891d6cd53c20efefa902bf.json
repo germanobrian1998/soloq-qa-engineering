@@ -1,0 +1,4 @@
+{
+  "error": "La factura ya fue enviada o esta en proceso de envio",
+  "code": "ALREADY_SENT"
+}

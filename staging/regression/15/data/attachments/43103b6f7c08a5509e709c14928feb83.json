@@ -1,0 +1,17 @@
+{
+  "clientId": "10e0c82d-cb77-4fb8-a150-5d9b0a07b8c6",
+  "dueDate": "2027-01-27",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service Rzbs7E",
+      "quantity": 1,
+      "unitPrice": 283
+    },
+    {
+      "description": "QA support 78UkvV",
+      "quantity": 10,
+      "unitPrice": 19
+    }
+  ]
+}

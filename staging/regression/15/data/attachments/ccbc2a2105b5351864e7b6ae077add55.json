@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "a6ec32ce-78fc-4f27-a490-5c878e1b15e7",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "5df042b9-0748-4c17-aad2-eeccb989c744",
+    "invoice_number": "INV-2026-0423",
+    "issue_date": "2026-12-28",
+    "due_date": "2027-01-21",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 5119,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 1074.99,
+    "total": 6193.99,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-28T04:01:45.178681+00:00",
+    "updated_at": "2026-12-28T04:01:45.178681+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "5df042b9-0748-4c17-aad2-eeccb989c744",
+      "name": "QA Robb Prosacco",
+      "email": "qa.client.jody.4dlt9d@example.com",
+      "company": "Hirthe, Kozey and O'Hara",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "e5b97899-c2f8-4816-8e99-89f032d951f4",
+        "description": "QA service awCXf6",
+        "quantity": 5,
+        "unit_price": 485,
+        "subtotal": 2425
+      },
+      {
+        "id": "781629a1-90ab-4975-b012-f68da3500058",
+        "description": "QA support OxS5E1",
+        "quantity": 6,
+        "unit_price": 449,
+        "subtotal": 2694
+      }
+    ]
+  }
+}

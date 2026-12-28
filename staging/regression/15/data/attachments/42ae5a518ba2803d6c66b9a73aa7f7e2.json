@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "72c986c3-79f1-44f7-ad1a-43cc58c7c7c6",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "65abceb4-82dd-4aa7-85f3-9607d37dffc3",
+    "invoice_number": "INV-2026-0419",
+    "issue_date": "2026-12-28",
+    "due_date": "2027-01-27",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 56,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 11.76,
+    "total": 67.76,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-28T04:00:54.378123+00:00",
+    "updated_at": "2026-12-28T04:00:54.378123+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "65abceb4-82dd-4aa7-85f3-9607d37dffc3",
+      "name": "QA Carroll Funk II",
+      "email": "qa.client.kelly.x0yrlj@example.com",
+      "company": "Tremblay - Lehner",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "3943a848-6bbf-41b0-9b16-4b229a46f75d",
+        "description": "QA service 5KXNMF",
+        "quantity": 1,
+        "unit_price": 56,
+        "subtotal": 56
+      }
+    ]
+  }
+}

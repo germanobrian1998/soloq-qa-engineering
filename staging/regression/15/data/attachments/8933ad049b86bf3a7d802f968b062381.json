@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "2d2cfca3-0dad-4b24-96b3-81b9590e26ec",
+    "user_id": "10bada17-b432-42d7-b66f-e4f8a1e0e704",
+    "client_id": "b3e5dbbf-73c2-4c1b-9a78-ec76f73b5215",
+    "invoice_number": "SQ393-4c2af591-B",
+    "issue_date": "2026-12-28",
+    "due_date": "2027-01-10",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 3554,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 746.34,
+    "total": 4300.34,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-28T04:01:12.816667+00:00",
+    "updated_at": "2026-12-28T04:01:12.816667+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "b3e5dbbf-73c2-4c1b-9a78-ec76f73b5215",
+      "name": "QA Izaiah Gutkowski Jr.",
+      "email": "qa.client.naomie.4pipch@example.com",
+      "company": "Dach Group",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "53a2857e-35ec-47ee-a6fe-92cf807bcb3f",
+        "description": "QA service ppQ6ca",
+        "quantity": 10,
+        "unit_price": 205,
+        "subtotal": 2050
+      },
+      {
+        "id": "86cfb09f-7ffb-47c0-b2af-25538da4943c",
+        "description": "QA support aMu5eL",
+        "quantity": 8,
+        "unit_price": 188,
+        "subtotal": 1504
+      }
+    ]
+  }
+}

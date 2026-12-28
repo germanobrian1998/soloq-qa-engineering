@@ -1,0 +1,18 @@
+{
+  "clientId": "b3e5dbbf-73c2-4c1b-9a78-ec76f73b5215",
+  "dueDate": "2027-01-10",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service ppQ6ca",
+      "quantity": 10,
+      "unitPrice": 205
+    },
+    {
+      "description": "QA support aMu5eL",
+      "quantity": 8,
+      "unitPrice": 188
+    }
+  ],
+  "invoiceNumber": "SQ393-4c2af591-B"
+}

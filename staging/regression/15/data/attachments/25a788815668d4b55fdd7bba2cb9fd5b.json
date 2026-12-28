@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "391fee35-aa85-46df-b74a-f156b066ab75",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Jesse Lemke",
+    "email": "delivered+sq42-02f92665@resend.dev",
+    "company": "Brekke and Sons",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-28T04:00:49.502271+00:00",
+    "updated_at": "2026-12-28T04:00:49.502271+00:00",
+    "deleted_at": null
+  }
+}

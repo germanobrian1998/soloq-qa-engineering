@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "4b42d8b2-2f4c-4ee5-81be-e2cc19e8c16c",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "711ba48e-a0ef-48ed-93ed-ccfd70221704",
+    "invoice_number": "INV-2026-0421",
+    "issue_date": "2026-12-28",
+    "due_date": "2027-01-27",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1734,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 364.14,
+    "total": 2098.14,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-28T04:00:59.291128+00:00",
+    "updated_at": "2026-12-28T04:00:59.291128+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "711ba48e-a0ef-48ed-93ed-ccfd70221704",
+      "name": "QA Brigitte Hermiston IV",
+      "email": "delivered+sq42-04811da3@resend.dev",
+      "company": "Ortiz, Weissnat and Lowe",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "82dbebe5-dfbb-4809-ad05-60b00cc1ce42",
+        "description": "QA service LfitN5",
+        "quantity": 2,
+        "unit_price": 498,
+        "subtotal": 996
+      },
+      {
+        "id": "bf2f5172-006e-4cac-a2a9-8fa7344d3f5b",
+        "description": "QA support cAw12n",
+        "quantity": 9,
+        "unit_price": 82,
+        "subtotal": 738
+      }
+    ]
+  }
+}

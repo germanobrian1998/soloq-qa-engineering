@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "49b9338e-e607-4efd-99c2-16127830a602",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Kiel Doyle",
+    "email": "delivered+sq42-1fc5d625@resend.dev",
+    "company": "Ebert, Torphy and Herman",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-28T04:00:42.927218+00:00",
+    "updated_at": "2026-12-28T04:00:42.927218+00:00",
+    "deleted_at": null
+  }
+}

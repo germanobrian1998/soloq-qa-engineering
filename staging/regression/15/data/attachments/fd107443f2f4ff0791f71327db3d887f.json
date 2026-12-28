@@ -1,0 +1,17 @@
+{
+  "clientId": "45c332e8-5ec8-4d5a-aabf-87d2e81a8180",
+  "dueDate": "2027-01-27",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service k8PtQ3",
+      "quantity": 10,
+      "unitPrice": 446
+    },
+    {
+      "description": "QA support gFkC8A",
+      "quantity": 7,
+      "unitPrice": 441
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "10e0c82d-cb77-4fb8-a150-5d9b0a07b8c6",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Benton Renner",
+    "email": "delivered+sq42-a14289eb@resend.dev",
+    "company": "Schmidt Inc",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-28T04:02:49.418097+00:00",
+    "updated_at": "2026-12-28T04:02:49.418097+00:00",
+    "deleted_at": null
+  }
+}

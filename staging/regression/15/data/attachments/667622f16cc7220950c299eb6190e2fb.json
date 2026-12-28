@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "f15d3db5-e765-44ea-9454-1f55012c6b5e",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "5f9557a2-00e2-4207-be3f-d4e142708981",
+    "invoice_number": "INV-2026-0422",
+    "issue_date": "2026-12-28",
+    "due_date": "2027-01-27",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1263,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 265.23,
+    "total": 1528.23,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-28T04:01:02.714444+00:00",
+    "updated_at": "2026-12-28T04:01:02.714444+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "5f9557a2-00e2-4207-be3f-d4e142708981",
+      "name": "QA Lamar Jaskolski",
+      "email": "delivered+sq42-fa80d395@resend.dev",
+      "company": "Effertz - Carter",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "0670c104-c292-4a54-8470-d36970df93e9",
+        "description": "QA service x1a3xv",
+        "quantity": 7,
+        "unit_price": 169,
+        "subtotal": 1183
+      },
+      {
+        "id": "aaab6c79-5c1c-45d3-8024-723c1fe04934",
+        "description": "QA support 3hCWhg",
+        "quantity": 4,
+        "unit_price": 20,
+        "subtotal": 80
+      }
+    ]
+  }
+}

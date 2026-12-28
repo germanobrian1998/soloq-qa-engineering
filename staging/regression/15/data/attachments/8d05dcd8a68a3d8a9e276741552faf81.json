@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "d8c4d3cd-d611-4fd6-a70c-7564f1ad6496",
+    "user_id": "10bada17-b432-42d7-b66f-e4f8a1e0e704",
+    "name": "QA Weldon Hoppe",
+    "email": "qa.client.wava.3pzdws@example.com",
+    "company": "Beer - Barton",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-28T04:00:28.608038+00:00",
+    "updated_at": "2026-12-28T04:00:28.608038+00:00",
+    "deleted_at": null
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "cd0b9d65-c3bd-4fe2-843a-10ad2cd89e47",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Claire Ziemann",
+    "email": "qa.client.hailie.opmtty@example.com",
+    "company": "Schiller, Douglas and Cassin",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-28T04:01:43.167583+00:00",
+    "updated_at": "2026-12-28T04:01:43.167583+00:00",
+    "deleted_at": null
+  }
+}

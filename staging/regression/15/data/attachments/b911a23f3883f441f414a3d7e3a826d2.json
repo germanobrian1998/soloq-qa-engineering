@@ -1,0 +1,18 @@
+{
+  "clientId": "cd874f9e-79c4-483a-91c2-9a371a8ddd89",
+  "dueDate": "2027-01-20",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service xkEDkn",
+      "quantity": 5,
+      "unitPrice": 260
+    },
+    {
+      "description": "QA support SMOznA",
+      "quantity": 7,
+      "unitPrice": 454
+    }
+  ],
+  "invoiceNumber": "SQ393-8b0345f1-B"
+}

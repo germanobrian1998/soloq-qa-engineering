@@ -1,0 +1,18 @@
+{
+  "clientId": "b3e5dbbf-73c2-4c1b-9a78-ec76f73b5215",
+  "dueDate": "2027-01-25",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service F5cR3D",
+      "quantity": 8,
+      "unitPrice": 109
+    },
+    {
+      "description": "QA support UbPYjx",
+      "quantity": 6,
+      "unitPrice": 149
+    }
+  ],
+  "invoiceNumber": "SQ393-f2251006-B"
+}

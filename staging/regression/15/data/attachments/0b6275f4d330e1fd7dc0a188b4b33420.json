@@ -1,0 +1,72 @@
+{
+  "data": [
+    {
+      "id": "611d15d0-cc84-483b-988c-a5a30c196ae7",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "dcf21b06-0ccd-4d3f-901c-356a6bbeb852",
+      "invoice_number": "SQ371-80ea0d36-F",
+      "issue_date": "2026-12-28",
+      "due_date": "2027-01-17",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 100,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 100,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-28T04:01:32.432631+00:00",
+      "updated_at": "2026-12-28T04:01:32.472323+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "dcf21b06-0ccd-4d3f-901c-356a6bbeb852",
+        "name": "QA Mrs. Celestine Langworth DDS",
+        "email": "qa.client.alyce.ia3v64@example.com",
+        "tax_id": null,
+        "company": "Johnston - Schultz"
+      }
+    },
+    {
+      "id": "7b036b50-60e6-40ec-99dd-3f5f875e4917",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "dcf21b06-0ccd-4d3f-901c-356a6bbeb852",
+      "invoice_number": "SQ371-80ea0d36-A",
+      "issue_date": "2026-12-28",
+      "due_date": "2027-01-07",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 1000,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 1000,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-28T04:01:30.414694+00:00",
+      "updated_at": "2026-12-28T04:01:30.629355+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "dcf21b06-0ccd-4d3f-901c-356a6bbeb852",
+        "name": "QA Mrs. Celestine Langworth DDS",
+        "email": "qa.client.alyce.ia3v64@example.com",
+        "tax_id": null,
+        "company": "Johnston - Schultz"
+      }
+    }
+  ],
+  "pagination": {
+    "page": 3,
+    "limit": 2,
+    "total": 6,
+    "totalPages": 3
+  }
+}

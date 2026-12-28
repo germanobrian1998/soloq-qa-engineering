@@ -1,0 +1,17 @@
+{
+  "clientId": "711ba48e-a0ef-48ed-93ed-ccfd70221704",
+  "dueDate": "2027-01-27",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service LfitN5",
+      "quantity": 2,
+      "unitPrice": 498
+    },
+    {
+      "description": "QA support cAw12n",
+      "quantity": 9,
+      "unitPrice": 82
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "f52fd316-88af-44ff-82bf-62cbc0c6711b",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "312dfaf5-f080-4c5e-add7-727bb97aedb9",
+    "invoice_number": "SQ393-1bdc52da-A",
+    "issue_date": "2026-12-28",
+    "due_date": "2027-01-08",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 5575,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 1170.75,
+    "total": 6745.75,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-28T04:01:04.882155+00:00",
+    "updated_at": "2026-12-28T04:01:04.882155+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "312dfaf5-f080-4c5e-add7-727bb97aedb9",
+      "name": "QA Benny Wilderman",
+      "email": "qa.client.steve.117sbn@example.com",
+      "company": "Jast - Stiedemann",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "ac1db5a0-8c7d-4c14-a792-e8ea229ce106",
+        "description": "QA service ExUMMM",
+        "quantity": 5,
+        "unit_price": 141,
+        "subtotal": 705
+      },
+      {
+        "id": "f7797181-75da-4562-9345-e25361563de8",
+        "description": "QA support VombYc",
+        "quantity": 10,
+        "unit_price": 487,
+        "subtotal": 4870
+      }
+    ]
+  }
+}

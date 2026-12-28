@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "45c332e8-5ec8-4d5a-aabf-87d2e81a8180",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Miss Josiane Shields",
+    "email": "delivered+sq42-4b7aaf8f@resend.dev",
+    "company": "Swift LLC",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-28T04:00:56.977665+00:00",
+    "updated_at": "2026-12-28T04:00:56.977665+00:00",
+    "deleted_at": null
+  }
+}

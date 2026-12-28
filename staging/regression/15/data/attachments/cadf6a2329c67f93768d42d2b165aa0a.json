@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "b7330da5-c873-4556-af85-529bc8b00132",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Derick Vandervort",
+    "email": "qa.client.everardo.cu8sxc@example.com",
+    "company": "Runte - Stark",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-28T04:01:37.971906+00:00",
+    "updated_at": "2026-12-28T04:01:37.971906+00:00",
+    "deleted_at": null
+  }
+}

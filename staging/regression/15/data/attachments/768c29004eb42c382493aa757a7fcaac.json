@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "c2312feb-3999-4d48-ab74-539017760003",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "10e0c82d-cb77-4fb8-a150-5d9b0a07b8c6",
+    "invoice_number": "INV-2026-0423",
+    "issue_date": "2026-12-28",
+    "due_date": "2027-01-27",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 473,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 99.33,
+    "total": 572.33,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-28T04:02:49.733521+00:00",
+    "updated_at": "2026-12-28T04:02:49.733521+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "10e0c82d-cb77-4fb8-a150-5d9b0a07b8c6",
+      "name": "QA Benton Renner",
+      "email": "delivered+sq42-a14289eb@resend.dev",
+      "company": "Schmidt Inc",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "5ce6c6a5-fb17-4e99-9b09-1f5348f2cbea",
+        "description": "QA service Rzbs7E",
+        "quantity": 1,
+        "unit_price": 283,
+        "subtotal": 283
+      },
+      {
+        "id": "4cae4f34-9354-4957-9f02-c2f46da19ca5",
+        "description": "QA support 78UkvV",
+        "quantity": 10,
+        "unit_price": 19,
+        "subtotal": 190
+      }
+    ]
+  }
+}

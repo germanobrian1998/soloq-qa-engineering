@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "7c35f90e-416c-4e28-9c22-8f90e2d3834a",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "f3f9d7e6-e8e1-40e3-bb06-321cf9a097f4",
+    "invoice_number": "SQ393-4c2af591-A",
+    "issue_date": "2026-12-28",
+    "due_date": "2027-01-04",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 5444,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 1143.24,
+    "total": 6587.24,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-28T04:01:11.923979+00:00",
+    "updated_at": "2026-12-28T04:01:11.923979+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "f3f9d7e6-e8e1-40e3-bb06-321cf9a097f4",
+      "name": "QA Jackson Schmidt",
+      "email": "qa.client.tamia.6a1ign@example.com",
+      "company": "Jacobs-Feil - Dach",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "90521843-b013-49a1-a432-3f8b86cd4618",
+        "description": "QA service 9scbFo",
+        "quantity": 8,
+        "unit_price": 430,
+        "subtotal": 3440
+      },
+      {
+        "id": "2880e7d0-0a1c-48ef-bdd2-ac0f0c00df28",
+        "description": "QA support QrQntC",
+        "quantity": 6,
+        "unit_price": 334,
+        "subtotal": 2004
+      }
+    ]
+  }
+}

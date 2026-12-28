@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "32b314a5-8b18-4685-b498-04257730cbbc",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "517cc96a-43f5-423d-b0d5-607e1d2c036a",
+    "invoice_number": "SQ351-3845fc59",
+    "issue_date": "2026-12-28",
+    "due_date": "2027-01-26",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 2328,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 488.88,
+    "total": 2816.88,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-28T04:01:36.594049+00:00",
+    "updated_at": "2026-12-28T04:01:36.594049+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "517cc96a-43f5-423d-b0d5-607e1d2c036a",
+      "name": "QA Lamont Funk-Lueilwitz",
+      "email": "qa.client.vito.8djdlx@example.com",
+      "company": "Dare - Brekke",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "dc4700cc-3eb0-4f04-99d9-6f6450cf37db",
+        "description": "QA service 4u9ggQ",
+        "quantity": 2,
+        "unit_price": 303,
+        "subtotal": 606
+      },
+      {
+        "id": "687474c6-af4c-45fa-8fb8-0d3acc740242",
+        "description": "QA support v6UQ7O",
+        "quantity": 6,
+        "unit_price": 287,
+        "subtotal": 1722
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "clientId": "c3b5b7e7-a35e-4574-a772-a4f7955d184c",
+  "dueDate": "2027-01-27",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service 5Oecfr",
+      "quantity": 5,
+      "unitPrice": 218
+    },
+    {
+      "description": "QA support IiIPx5",
+      "quantity": 1,
+      "unitPrice": 494
+    }
+  ]
+}

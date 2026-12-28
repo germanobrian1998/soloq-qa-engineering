@@ -1,0 +1,18 @@
+{
+  "clientId": "312dfaf5-f080-4c5e-add7-727bb97aedb9",
+  "dueDate": "2027-01-08",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service ExUMMM",
+      "quantity": 5,
+      "unitPrice": 141
+    },
+    {
+      "description": "QA support VombYc",
+      "quantity": 10,
+      "unitPrice": 487
+    }
+  ],
+  "invoiceNumber": "SQ393-1bdc52da-A"
+}

@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "f6c2c5df-5eaf-4d44-9dfb-d9d850cc6d47",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Laurianne Toy",
+    "email": "qa.client.howell.skcesl@example.com",
+    "company": "Effertz - Skiles",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-28T04:00:32.961174+00:00",
+    "updated_at": "2026-12-28T04:00:32.961174+00:00",
+    "deleted_at": null
+  }
+}

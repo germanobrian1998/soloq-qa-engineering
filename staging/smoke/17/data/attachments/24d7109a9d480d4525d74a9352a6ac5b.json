@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "af3b3e8b-a63e-40fe-a382-36bfac0969f9",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "8cf1708f-5c1f-4b85-a8a5-79a5513d9f4b",
+    "invoice_number": "SQ371-2e3ff42b-B",
+    "issue_date": "2026-12-28",
+    "due_date": "2027-01-27",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 50,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 0,
+    "tax_amount": 0,
+    "total": 50,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-28T09:31:11.585897+00:00",
+    "updated_at": "2026-12-28T09:31:11.585897+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "8cf1708f-5c1f-4b85-a8a5-79a5513d9f4b",
+      "name": "QA Ronny Abernathy Sr.",
+      "email": "qa.client.shane.vax9ye@example.com",
+      "company": "Gerhold LLC",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "cb1f5171-b2d7-4b3f-92fa-918830e0ec90",
+        "description": "QA draft B",
+        "quantity": 1,
+        "unit_price": 50,
+        "subtotal": 50
+      }
+    ]
+  }
+}

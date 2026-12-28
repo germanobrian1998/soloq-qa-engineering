@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "8cf1708f-5c1f-4b85-a8a5-79a5513d9f4b",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Ronny Abernathy Sr.",
+    "email": "qa.client.shane.vax9ye@example.com",
+    "company": "Gerhold LLC",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-28T09:31:10.845838+00:00",
+    "updated_at": "2026-12-28T09:31:10.845838+00:00",
+    "deleted_at": null
+  }
+}

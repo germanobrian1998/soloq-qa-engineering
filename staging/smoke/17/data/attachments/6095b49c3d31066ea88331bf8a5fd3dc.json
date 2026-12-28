@@ -1,0 +1,72 @@
+{
+  "data": [
+    {
+      "id": "cd06b0e3-6f0b-4355-9729-78a383efe3d4",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "94958cf3-3a3b-4f72-a498-70c96cc75c7e",
+      "invoice_number": "SQ371-d01a3464-B",
+      "issue_date": "2026-12-28",
+      "due_date": "2027-01-27",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 50,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 50,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-28T09:30:52.984077+00:00",
+      "updated_at": "2026-12-28T09:30:53.024666+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "94958cf3-3a3b-4f72-a498-70c96cc75c7e",
+        "name": "QA Maxime Feil",
+        "email": "qa.client.aimee.asija3@example.com",
+        "tax_id": null,
+        "company": "Upton Inc"
+      }
+    },
+    {
+      "id": "3c664f4d-2ac6-46c4-b40a-cdacf454ce0e",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "94958cf3-3a3b-4f72-a498-70c96cc75c7e",
+      "invoice_number": "SQ371-d01a3464-E",
+      "issue_date": "2026-12-28",
+      "due_date": "2027-01-02",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 9,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 9,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-28T09:30:54.199899+00:00",
+      "updated_at": "2026-12-28T09:30:54.238276+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "94958cf3-3a3b-4f72-a498-70c96cc75c7e",
+        "name": "QA Maxime Feil",
+        "email": "qa.client.aimee.asija3@example.com",
+        "tax_id": null,
+        "company": "Upton Inc"
+      }
+    }
+  ],
+  "pagination": {
+    "page": 3,
+    "limit": 2,
+    "total": 6,
+    "totalPages": 3
+  }
+}

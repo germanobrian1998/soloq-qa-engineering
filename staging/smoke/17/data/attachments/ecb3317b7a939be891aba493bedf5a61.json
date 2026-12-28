@@ -1,0 +1,72 @@
+{
+  "data": [
+    {
+      "id": "769a9821-4c76-42da-ab4c-bf923a87357e",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "8cf1708f-5c1f-4b85-a8a5-79a5513d9f4b",
+      "invoice_number": "SQ371-2e3ff42b-F",
+      "issue_date": "2026-12-28",
+      "due_date": "2027-01-17",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 100,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 100,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-28T09:31:13.239079+00:00",
+      "updated_at": "2026-12-28T09:31:13.307028+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "8cf1708f-5c1f-4b85-a8a5-79a5513d9f4b",
+        "name": "QA Ronny Abernathy Sr.",
+        "email": "qa.client.shane.vax9ye@example.com",
+        "tax_id": null,
+        "company": "Gerhold LLC"
+      }
+    },
+    {
+      "id": "2c9495d7-83a8-4145-b043-80fd3e2a3a85",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "8cf1708f-5c1f-4b85-a8a5-79a5513d9f4b",
+      "invoice_number": "SQ371-2e3ff42b-A",
+      "issue_date": "2026-12-28",
+      "due_date": "2027-01-07",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 1000,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 1000,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-28T09:31:11.18481+00:00",
+      "updated_at": "2026-12-28T09:31:11.242016+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "8cf1708f-5c1f-4b85-a8a5-79a5513d9f4b",
+        "name": "QA Ronny Abernathy Sr.",
+        "email": "qa.client.shane.vax9ye@example.com",
+        "tax_id": null,
+        "company": "Gerhold LLC"
+      }
+    }
+  ],
+  "pagination": {
+    "page": 3,
+    "limit": 2,
+    "total": 6,
+    "totalPages": 3
+  }
+}

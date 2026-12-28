@@ -1,0 +1,62 @@
+{
+  "data": {
+    "id": "a10f7680-4e6d-4dc9-a5d5-f2e7a4d212bb",
+    "invoice_number": "INV-2026-0425",
+    "issue_date": "2026-12-28",
+    "due_date": "2027-01-27",
+    "status": "sent",
+    "notes": null,
+    "terms": null,
+    "subtotal": 166,
+    "discount_type": null,
+    "discount_value": 0,
+    "tax_rate": 21,
+    "tax_amount": 34.86,
+    "total": 200.86,
+    "currency": "USD",
+    "client": {
+      "id": "972add6c-51c9-4a27-9b9e-cbd143c1ba32",
+      "name": "QA Rocio Tremblay",
+      "email": "delivered+sq42-f87a0869@resend.dev",
+      "phone": null,
+      "tax_id": null,
+      "address": null,
+      "company": "Cormier - Padberg"
+    },
+    "items": [
+      {
+        "id": "28a536d0-50db-4f52-b2c5-7fdb7be1aae8",
+        "description": "QA service YOUXg5",
+        "quantity": 2,
+        "unit_price": 83,
+        "subtotal": 166
+      }
+    ],
+    "business_profile": {
+      "business_name": "SoloQ QA Automation",
+      "contact_email": "***",
+      "contact_phone": null,
+      "address": null,
+      "tax_id": null,
+      "logo_url": null,
+      "default_terms": null
+    },
+    "payment_methods": [
+      {
+        "type": "bank_transfer",
+        "label": "Bank transfer",
+        "value": "{\"bank_name\":\"QA Bank\",\"account_number\":\"ES9121000418450200051332\",\"clabe\":\"\",\"cbu\":\"\"}"
+      },
+      {
+        "type": "paypal",
+        "label": "<script>x</script>",
+        "value": "{\"email\":\"brian@example.com\"}"
+      },
+      {
+        "type": "bank_transfer",
+        "label": "Third method",
+        "value": "{\"bank_name\":\"QA Bank 3\",\"account_number\":\"ABC123456\",\"clabe\":\"\",\"cbu\":\"\"}"
+      }
+    ]
+  }
+}

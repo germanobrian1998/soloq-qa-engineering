@@ -1,0 +1,12 @@
+{
+  "clientId": "972add6c-51c9-4a27-9b9e-cbd143c1ba32",
+  "dueDate": "2027-01-27",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service YOUXg5",
+      "quantity": 2,
+      "unitPrice": 83
+    }
+  ]
+}

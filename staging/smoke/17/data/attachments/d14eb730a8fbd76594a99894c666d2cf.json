@@ -1,0 +1,69 @@
+{
+  "data": {
+    "id": "53c6783e-b281-4d8d-b1ad-6d443ea95d71",
+    "invoice_number": "INV-2026-0427",
+    "issue_date": "2026-12-28",
+    "due_date": "2027-01-24",
+    "status": "draft",
+    "notes": null,
+    "terms": null,
+    "subtotal": 1447,
+    "discount_type": null,
+    "discount_value": 0,
+    "tax_rate": 21,
+    "tax_amount": 303.87,
+    "total": 1750.87,
+    "currency": "USD",
+    "client": {
+      "id": "a90a10f9-4606-48e8-af99-842b0088f4ee",
+      "name": "QA Vernice Abshire",
+      "email": "qa.client.laurie.pte2cy@example.com",
+      "phone": null,
+      "tax_id": null,
+      "address": null,
+      "company": "Balistreri LLC"
+    },
+    "items": [
+      {
+        "id": "6e7191b5-ba4f-4873-a454-e548b8c5c8cd",
+        "description": "QA service KV7o5H",
+        "quantity": 3,
+        "unit_price": 289,
+        "subtotal": 867
+      },
+      {
+        "id": "7d6abaf1-52d8-4a9f-8491-c86ecf149b6c",
+        "description": "QA support FaUksc",
+        "quantity": 2,
+        "unit_price": 290,
+        "subtotal": 580
+      }
+    ],
+    "business_profile": {
+      "business_name": "SoloQ QA Automation",
+      "contact_email": "***",
+      "contact_phone": null,
+      "address": null,
+      "tax_id": null,
+      "logo_url": null,
+      "default_terms": null
+    },
+    "payment_methods": [
+      {
+        "type": "bank_transfer",
+        "label": "Bank transfer",
+        "value": "{\"bank_name\":\"QA Bank\",\"account_number\":\"ES9121000418450200051332\",\"clabe\":\"\",\"cbu\":\"\"}"
+      },
+      {
+        "type": "paypal",
+        "label": "<script>x</script>",
+        "value": "{\"email\":\"brian@example.com\"}"
+      },
+      {
+        "type": "bank_transfer",
+        "label": "Third method",
+        "value": "{\"bank_name\":\"QA Bank 3\",\"account_number\":\"ABC123456\",\"clabe\":\"\",\"cbu\":\"\"}"
+      }
+    ]
+  }
+}

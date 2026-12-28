@@ -1,0 +1,72 @@
+{
+  "data": [
+    {
+      "id": "68a82c62-17c5-4a2c-aaff-9376ea4dea8d",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "41e3344d-57f4-43ab-9ead-56b64fa95bcc",
+      "invoice_number": "SQ371-a3587ac2-F",
+      "issue_date": "2026-12-28",
+      "due_date": "2027-01-17",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 100,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 100,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-28T09:31:07.44136+00:00",
+      "updated_at": "2026-12-28T09:31:07.4746+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "41e3344d-57f4-43ab-9ead-56b64fa95bcc",
+        "name": "QA Mellie Kshlerin",
+        "email": "qa.client.paris.0xtqbe@example.com",
+        "tax_id": null,
+        "company": "Champlin, Berge and Moore"
+      }
+    },
+    {
+      "id": "9f9c64da-02b5-415e-8d7f-37945f87320f",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "41e3344d-57f4-43ab-9ead-56b64fa95bcc",
+      "invoice_number": "SQ371-a3587ac2-E",
+      "issue_date": "2026-12-28",
+      "due_date": "2027-01-02",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 9,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 9,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-28T09:31:07.079994+00:00",
+      "updated_at": "2026-12-28T09:31:07.118513+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "41e3344d-57f4-43ab-9ead-56b64fa95bcc",
+        "name": "QA Mellie Kshlerin",
+        "email": "qa.client.paris.0xtqbe@example.com",
+        "tax_id": null,
+        "company": "Champlin, Berge and Moore"
+      }
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "limit": 2,
+    "total": 6,
+    "totalPages": 3
+  }
+}

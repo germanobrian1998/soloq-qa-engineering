@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "1546d5eb-3b16-4010-8c3c-4f6a980b7612",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "ac390089-c395-4152-aea5-2910399a2e92",
+    "invoice_number": "SQ371-382b935a-B",
+    "issue_date": "2026-12-28",
+    "due_date": "2027-01-27",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 50,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 0,
+    "tax_amount": 0,
+    "total": 50,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-28T09:30:59.263372+00:00",
+    "updated_at": "2026-12-28T09:30:59.263372+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "ac390089-c395-4152-aea5-2910399a2e92",
+      "name": "QA Stefan Dare",
+      "email": "qa.client.josephine.oklnx6@example.com",
+      "company": "Crooks and Sons",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "c8a6318d-c48f-46b1-8d27-5ecdb383f5be",
+        "description": "QA draft B",
+        "quantity": 1,
+        "unit_price": 50,
+        "subtotal": 50
+      }
+    ]
+  }
+}

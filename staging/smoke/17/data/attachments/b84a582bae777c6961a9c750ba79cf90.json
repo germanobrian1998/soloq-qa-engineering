@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "94958cf3-3a3b-4f72-a498-70c96cc75c7e",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Maxime Feil",
+    "email": "qa.client.aimee.asija3@example.com",
+    "company": "Upton Inc",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-28T09:30:52.194273+00:00",
+    "updated_at": "2026-12-28T09:30:52.194273+00:00",
+    "deleted_at": null
+  }
+}

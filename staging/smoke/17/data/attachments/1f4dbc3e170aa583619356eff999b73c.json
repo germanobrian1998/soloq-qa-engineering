@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "2766cafb-f919-413f-b73f-10a1a7132a10",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "674cef40-c5c8-40b1-964e-30ee9de89132",
+    "invoice_number": "INV-2026-0426",
+    "issue_date": "2026-12-28",
+    "due_date": "2027-01-27",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 5071,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 1064.91,
+    "total": 6135.91,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-28T09:30:49.622928+00:00",
+    "updated_at": "2026-12-28T09:30:49.622928+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "674cef40-c5c8-40b1-964e-30ee9de89132",
+      "name": "QA Gaetano Frami",
+      "email": "delivered+sq42-57471064@resend.dev",
+      "company": "Schoen - Hoppe-Koss",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "8453c2ec-22d4-429e-90d0-47c680523e13",
+        "description": "QA service bDHXvm",
+        "quantity": 8,
+        "unit_price": 492,
+        "subtotal": 3936
+      },
+      {
+        "id": "bba9d7df-5737-4dfb-827c-2e6410264751",
+        "description": "QA support 1FVpls",
+        "quantity": 5,
+        "unit_price": 227,
+        "subtotal": 1135
+      }
+    ]
+  }
+}

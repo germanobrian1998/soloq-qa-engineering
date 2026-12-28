@@ -1,0 +1,3 @@
+[API Setup] Starting API authentication...
+[API Setup] Target: https://czuusjchqpgvanvbdrnz.supabase.co/auth/v1/token?grant_type=password
+---- API OK: 200 - https://czuusjchqpgvanvbdrnz.supabase.co/auth/v1/token

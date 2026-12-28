@@ -1,0 +1,17 @@
+{
+  "clientId": "84ebb994-11c6-4963-b984-1e2f485c1f84",
+  "dueDate": "2027-01-27",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service Q50NZ4",
+      "quantity": 10,
+      "unitPrice": 237
+    },
+    {
+      "description": "QA support Cyf4iu",
+      "quantity": 7,
+      "unitPrice": 210
+    }
+  ]
+}

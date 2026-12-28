@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "1bb1f777-7112-46e8-8a1d-c07d5d8467d8",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "84ebb994-11c6-4963-b984-1e2f485c1f84",
+    "invoice_number": "INV-2026-0425",
+    "issue_date": "2026-12-28",
+    "due_date": "2027-01-27",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 3840,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 806.4,
+    "total": 4646.4,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-28T09:30:44.484314+00:00",
+    "updated_at": "2026-12-28T09:30:44.484314+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "84ebb994-11c6-4963-b984-1e2f485c1f84",
+      "name": "QA Philip Zemlak-Kilback",
+      "email": "delivered+sq42-28b03f30@resend.dev",
+      "company": "Smith, Swaniawski and Ward",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "c1085b29-943e-422e-a343-595bf1f42758",
+        "description": "QA service Q50NZ4",
+        "quantity": 10,
+        "unit_price": 237,
+        "subtotal": 2370
+      },
+      {
+        "id": "7d885a86-bea4-4f70-be22-f8a3aa94f7e1",
+        "description": "QA support Cyf4iu",
+        "quantity": 7,
+        "unit_price": 210,
+        "subtotal": 1470
+      }
+    ]
+  }
+}

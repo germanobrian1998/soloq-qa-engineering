@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "41e3344d-57f4-43ab-9ead-56b64fa95bcc",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Mellie Kshlerin",
+    "email": "qa.client.paris.0xtqbe@example.com",
+    "company": "Champlin, Berge and Moore",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-28T09:31:05.006149+00:00",
+    "updated_at": "2026-12-28T09:31:05.006149+00:00",
+    "deleted_at": null
+  }
+}

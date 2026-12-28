@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "83d23573-b646-4c7b-9eb6-9f8021dffadb",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "41e3344d-57f4-43ab-9ead-56b64fa95bcc",
+    "invoice_number": "SQ371-a3587ac2-A",
+    "issue_date": "2026-12-28",
+    "due_date": "2027-01-07",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1000,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 0,
+    "tax_amount": 0,
+    "total": 1000,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-28T09:31:05.33034+00:00",
+    "updated_at": "2026-12-28T09:31:05.33034+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "41e3344d-57f4-43ab-9ead-56b64fa95bcc",
+      "name": "QA Mellie Kshlerin",
+      "email": "qa.client.paris.0xtqbe@example.com",
+      "company": "Champlin, Berge and Moore",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "39f4bfb2-c2aa-4f88-9eaa-6014a2ba1c3a",
+        "description": "QA draft A",
+        "quantity": 1,
+        "unit_price": 1000,
+        "subtotal": 1000
+      }
+    ]
+  }
+}

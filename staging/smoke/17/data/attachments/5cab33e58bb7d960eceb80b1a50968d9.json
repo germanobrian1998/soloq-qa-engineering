@@ -1,0 +1,69 @@
+{
+  "data": {
+    "id": "2766cafb-f919-413f-b73f-10a1a7132a10",
+    "invoice_number": "INV-2026-0426",
+    "issue_date": "2026-12-28",
+    "due_date": "2027-01-27",
+    "status": "sent",
+    "notes": null,
+    "terms": null,
+    "subtotal": 5071,
+    "discount_type": null,
+    "discount_value": 0,
+    "tax_rate": 21,
+    "tax_amount": 1064.91,
+    "total": 6135.91,
+    "currency": "USD",
+    "client": {
+      "id": "674cef40-c5c8-40b1-964e-30ee9de89132",
+      "name": "QA Gaetano Frami",
+      "email": "delivered+sq42-57471064@resend.dev",
+      "phone": null,
+      "tax_id": null,
+      "address": null,
+      "company": "Schoen - Hoppe-Koss"
+    },
+    "items": [
+      {
+        "id": "8453c2ec-22d4-429e-90d0-47c680523e13",
+        "description": "QA service bDHXvm",
+        "quantity": 8,
+        "unit_price": 492,
+        "subtotal": 3936
+      },
+      {
+        "id": "bba9d7df-5737-4dfb-827c-2e6410264751",
+        "description": "QA support 1FVpls",
+        "quantity": 5,
+        "unit_price": 227,
+        "subtotal": 1135
+      }
+    ],
+    "business_profile": {
+      "business_name": "SoloQ QA Automation",
+      "contact_email": "***",
+      "contact_phone": null,
+      "address": null,
+      "tax_id": null,
+      "logo_url": null,
+      "default_terms": null
+    },
+    "payment_methods": [
+      {
+        "type": "bank_transfer",
+        "label": "Bank transfer",
+        "value": "{\"bank_name\":\"QA Bank\",\"account_number\":\"ES9121000418450200051332\",\"clabe\":\"\",\"cbu\":\"\"}"
+      },
+      {
+        "type": "paypal",
+        "label": "<script>x</script>",
+        "value": "{\"email\":\"brian@example.com\"}"
+      },
+      {
+        "type": "bank_transfer",
+        "label": "Third method",
+        "value": "{\"bank_name\":\"QA Bank 3\",\"account_number\":\"ABC123456\",\"clabe\":\"\",\"cbu\":\"\"}"
+      }
+    ]
+  }
+}

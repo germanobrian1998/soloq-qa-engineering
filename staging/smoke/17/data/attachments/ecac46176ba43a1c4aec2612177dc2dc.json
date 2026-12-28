@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "ac390089-c395-4152-aea5-2910399a2e92",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Stefan Dare",
+    "email": "qa.client.josephine.oklnx6@example.com",
+    "company": "Crooks and Sons",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-28T09:30:58.654776+00:00",
+    "updated_at": "2026-12-28T09:30:58.654776+00:00",
+    "deleted_at": null
+  }
+}

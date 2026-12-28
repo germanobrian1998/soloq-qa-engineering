@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "972add6c-51c9-4a27-9b9e-cbd143c1ba32",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Rocio Tremblay",
+    "email": "delivered+sq42-f87a0869@resend.dev",
+    "company": "Cormier - Padberg",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-28T09:30:46.354278+00:00",
+    "updated_at": "2026-12-28T09:30:46.354278+00:00",
+    "deleted_at": null
+  }
+}

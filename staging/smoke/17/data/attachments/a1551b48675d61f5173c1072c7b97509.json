@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "53c6783e-b281-4d8d-b1ad-6d443ea95d71",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "a90a10f9-4606-48e8-af99-842b0088f4ee",
+    "invoice_number": "INV-2026-0427",
+    "issue_date": "2026-12-28",
+    "due_date": "2027-01-24",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1447,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 303.87,
+    "total": 1750.87,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-28T09:31:17.933339+00:00",
+    "updated_at": "2026-12-28T09:31:17.933339+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "a90a10f9-4606-48e8-af99-842b0088f4ee",
+      "name": "QA Vernice Abshire",
+      "email": "qa.client.laurie.pte2cy@example.com",
+      "company": "Balistreri LLC",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "6e7191b5-ba4f-4873-a454-e548b8c5c8cd",
+        "description": "QA service KV7o5H",
+        "quantity": 3,
+        "unit_price": 289,
+        "subtotal": 867
+      },
+      {
+        "id": "7d6abaf1-52d8-4a9f-8491-c86ecf149b6c",
+        "description": "QA support FaUksc",
+        "quantity": 2,
+        "unit_price": 290,
+        "subtotal": 580
+      }
+    ]
+  }
+}

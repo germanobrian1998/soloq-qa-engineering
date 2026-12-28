@@ -1,0 +1,17 @@
+{
+  "clientId": "674cef40-c5c8-40b1-964e-30ee9de89132",
+  "dueDate": "2027-01-27",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service bDHXvm",
+      "quantity": 8,
+      "unitPrice": 492
+    },
+    {
+      "description": "QA support 1FVpls",
+      "quantity": 5,
+      "unitPrice": 227
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "data": [
+    {
+      "id": "daf2895d-6901-4d47-be47-b3828ebefb5c",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "09687638-b45d-4e91-a606-a33b82ad769e",
+      "invoice_number": "SQ371-6bf3935f-F",
+      "issue_date": "2026-12-29",
+      "due_date": "2027-01-18",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 100,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 100,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-29T09:16:17.694523+00:00",
+      "updated_at": "2026-12-29T09:16:17.72877+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "09687638-b45d-4e91-a606-a33b82ad769e",
+        "name": "QA Norberto Padberg-Daniel",
+        "email": "qa.client.liam.qm4jrg@example.com",
+        "tax_id": null,
+        "company": "Kuvalis Inc"
+      }
+    },
+    {
+      "id": "553dc9e0-65af-4254-af50-5dbb035a64c2",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "09687638-b45d-4e91-a606-a33b82ad769e",
+      "invoice_number": "SQ371-6bf3935f-A",
+      "issue_date": "2026-12-29",
+      "due_date": "2027-01-08",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 1000,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 1000,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-29T09:16:15.543717+00:00",
+      "updated_at": "2026-12-29T09:16:15.577796+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "09687638-b45d-4e91-a606-a33b82ad769e",
+        "name": "QA Norberto Padberg-Daniel",
+        "email": "qa.client.liam.qm4jrg@example.com",
+        "tax_id": null,
+        "company": "Kuvalis Inc"
+      }
+    }
+  ],
+  "pagination": {
+    "page": 3,
+    "limit": 2,
+    "total": 6,
+    "totalPages": 3
+  }
+}

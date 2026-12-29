@@ -1,0 +1,17 @@
+{
+  "clientId": "844a00c7-1191-4fc5-939d-953aeeae7c57",
+  "dueDate": "2027-01-04",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service WROaep",
+      "quantity": 8,
+      "unitPrice": 406
+    },
+    {
+      "description": "QA support Nsqp6W",
+      "quantity": 6,
+      "unitPrice": 100
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "7932bd41-7537-45ca-bb44-cc12588366d9",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "3427d7b8-3b44-4373-a5ae-702ccf7679e6",
+    "invoice_number": "INV-2026-0437",
+    "issue_date": "2026-12-29",
+    "due_date": "2027-01-28",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 673,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 141.33,
+    "total": 814.33,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-29T09:16:12.18227+00:00",
+    "updated_at": "2026-12-29T09:16:12.18227+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "3427d7b8-3b44-4373-a5ae-702ccf7679e6",
+      "name": "QA Johnathan McClure",
+      "email": "delivered+sq42-bcea92a8@resend.dev",
+      "company": "Quitzon, Gerlach and Torp",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "4f864b55-7825-4ed0-a308-76a7586a5d08",
+        "description": "QA service zP8x65",
+        "quantity": 1,
+        "unit_price": 398,
+        "subtotal": 398
+      },
+      {
+        "id": "75d5e534-e526-4cfc-91f5-bad5cc55d3aa",
+        "description": "QA support IIOS9f",
+        "quantity": 5,
+        "unit_price": 55,
+        "subtotal": 275
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "clientId": "14590cd6-1794-4e39-bf98-3994ed89ffb3",
+  "dueDate": "2027-01-28",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service j6TIgo",
+      "quantity": 6,
+      "unitPrice": 263
+    }
+  ]
+}

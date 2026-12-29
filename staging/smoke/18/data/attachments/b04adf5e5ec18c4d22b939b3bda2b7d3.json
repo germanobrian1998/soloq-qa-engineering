@@ -1,0 +1,69 @@
+{
+  "data": {
+    "id": "7932bd41-7537-45ca-bb44-cc12588366d9",
+    "invoice_number": "INV-2026-0437",
+    "issue_date": "2026-12-29",
+    "due_date": "2027-01-28",
+    "status": "sent",
+    "notes": null,
+    "terms": null,
+    "subtotal": 673,
+    "discount_type": null,
+    "discount_value": 0,
+    "tax_rate": 21,
+    "tax_amount": 141.33,
+    "total": 814.33,
+    "currency": "USD",
+    "client": {
+      "id": "3427d7b8-3b44-4373-a5ae-702ccf7679e6",
+      "name": "QA Johnathan McClure",
+      "email": "delivered+sq42-bcea92a8@resend.dev",
+      "phone": null,
+      "tax_id": null,
+      "address": null,
+      "company": "Quitzon, Gerlach and Torp"
+    },
+    "items": [
+      {
+        "id": "4f864b55-7825-4ed0-a308-76a7586a5d08",
+        "description": "QA service zP8x65",
+        "quantity": 1,
+        "unit_price": 398,
+        "subtotal": 398
+      },
+      {
+        "id": "75d5e534-e526-4cfc-91f5-bad5cc55d3aa",
+        "description": "QA support IIOS9f",
+        "quantity": 5,
+        "unit_price": 55,
+        "subtotal": 275
+      }
+    ],
+    "business_profile": {
+      "business_name": "SoloQ QA Automation",
+      "contact_email": "***",
+      "contact_phone": null,
+      "address": null,
+      "tax_id": null,
+      "logo_url": null,
+      "default_terms": null
+    },
+    "payment_methods": [
+      {
+        "type": "bank_transfer",
+        "label": "Bank transfer",
+        "value": "{\"bank_name\":\"QA Bank\",\"account_number\":\"ES9121000418450200051332\",\"clabe\":\"\",\"cbu\":\"\"}"
+      },
+      {
+        "type": "paypal",
+        "label": "<script>x</script>",
+        "value": "{\"email\":\"brian@example.com\"}"
+      },
+      {
+        "type": "bank_transfer",
+        "label": "Third method",
+        "value": "{\"bank_name\":\"QA Bank 3\",\"account_number\":\"ABC123456\",\"clabe\":\"\",\"cbu\":\"\"}"
+      }
+    ]
+  }
+}

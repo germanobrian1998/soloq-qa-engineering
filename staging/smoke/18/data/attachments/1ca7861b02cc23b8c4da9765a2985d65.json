@@ -1,0 +1,72 @@
+{
+  "data": [
+    {
+      "id": "1a4b7080-df13-4f05-a3cb-634faaa956f0",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "09687638-b45d-4e91-a606-a33b82ad769e",
+      "invoice_number": "SQ371-6bf3935f-E",
+      "issue_date": "2026-12-29",
+      "due_date": "2027-01-03",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 9,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 9,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-29T09:16:17.291826+00:00",
+      "updated_at": "2026-12-29T09:16:17.332831+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "09687638-b45d-4e91-a606-a33b82ad769e",
+        "name": "QA Norberto Padberg-Daniel",
+        "email": "qa.client.liam.qm4jrg@example.com",
+        "tax_id": null,
+        "company": "Kuvalis Inc"
+      }
+    },
+    {
+      "id": "739f8f80-b69b-419f-8c2e-d5597f8315f4",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "09687638-b45d-4e91-a606-a33b82ad769e",
+      "invoice_number": "SQ371-6bf3935f-D",
+      "issue_date": "2026-12-29",
+      "due_date": "2027-01-18",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 50,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 50,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-29T09:16:16.757411+00:00",
+      "updated_at": "2026-12-29T09:16:16.947786+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "09687638-b45d-4e91-a606-a33b82ad769e",
+        "name": "QA Norberto Padberg-Daniel",
+        "email": "qa.client.liam.qm4jrg@example.com",
+        "tax_id": null,
+        "company": "Kuvalis Inc"
+      }
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "limit": 2,
+    "total": 6,
+    "totalPages": 3
+  }
+}

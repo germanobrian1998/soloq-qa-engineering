@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "e05bbc46-2973-46df-8025-778fdff2fadc",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "681d4c07-fba0-476d-8a10-af7018cd167b",
+    "invoice_number": "SQ371-5e2e0efc-B",
+    "issue_date": "2026-12-29",
+    "due_date": "2027-01-28",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 50,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 0,
+    "tax_amount": 0,
+    "total": 50,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-29T09:16:22.407008+00:00",
+    "updated_at": "2026-12-29T09:16:22.407008+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "681d4c07-fba0-476d-8a10-af7018cd167b",
+      "name": "QA Pamela Franey",
+      "email": "qa.client.domenic.0p946s@example.com",
+      "company": "Torphy and Sons",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "33d44e68-2ac0-44a2-9682-7f53f2aa42f0",
+        "description": "QA draft B",
+        "quantity": 1,
+        "unit_price": 50,
+        "subtotal": 50
+      }
+    ]
+  }
+}

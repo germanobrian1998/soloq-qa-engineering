@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "c99dabde-104d-49b0-bb1f-b263e8cd9b51",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "850dbe87-7702-4037-8dae-b8dc99aff08e",
+    "invoice_number": "INV-2026-0436",
+    "issue_date": "2026-12-29",
+    "due_date": "2027-01-28",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1545,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 324.45,
+    "total": 1869.45,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-29T09:16:05.932898+00:00",
+    "updated_at": "2026-12-29T09:16:05.932898+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "850dbe87-7702-4037-8dae-b8dc99aff08e",
+      "name": "QA Maximilian Schiller",
+      "email": "delivered+sq42-47a19fb3@resend.dev",
+      "company": "Tremblay, Schultz and Kihn",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "83c99181-3b2c-48d7-9be3-58d3f3769d9f",
+        "description": "QA service EETqF2",
+        "quantity": 4,
+        "unit_price": 319,
+        "subtotal": 1276
+      },
+      {
+        "id": "3b606800-6553-4220-8ba1-6d24f189d0a1",
+        "description": "QA support YU4ImR",
+        "quantity": 1,
+        "unit_price": 269,
+        "subtotal": 269
+      }
+    ]
+  }
+}

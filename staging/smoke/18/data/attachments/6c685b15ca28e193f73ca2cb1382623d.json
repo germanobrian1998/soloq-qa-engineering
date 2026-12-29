@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "3b22adda-2b7b-4e8e-ac65-6ccf8f30d0cc",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "844a00c7-1191-4fc5-939d-953aeeae7c57",
+    "invoice_number": "INV-2026-0438",
+    "issue_date": "2026-12-29",
+    "due_date": "2027-01-04",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 3848,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 808.08,
+    "total": 4656.08,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-29T09:16:42.079529+00:00",
+    "updated_at": "2026-12-29T09:16:42.079529+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "844a00c7-1191-4fc5-939d-953aeeae7c57",
+      "name": "QA Eladio Pfannerstill",
+      "email": "qa.client.leland.4wvks1@example.com",
+      "company": "Larson Inc",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "c6db85c4-f629-4fc3-a842-dcfb6c3d44b5",
+        "description": "QA service WROaep",
+        "quantity": 8,
+        "unit_price": 406,
+        "subtotal": 3248
+      },
+      {
+        "id": "79c3c7cd-809f-4c2d-adac-c82b5b13a95e",
+        "description": "QA support Nsqp6W",
+        "quantity": 6,
+        "unit_price": 100,
+        "subtotal": 600
+      }
+    ]
+  }
+}

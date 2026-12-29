@@ -1,0 +1,72 @@
+{
+  "data": [
+    {
+      "id": "26434e87-b633-423f-8178-e1f9d64d2397",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "0986a09e-e35c-4d3b-8938-239346622b3f",
+      "invoice_number": "SQ371-c8c8effc-D",
+      "issue_date": "2026-12-29",
+      "due_date": "2027-01-18",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 50,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 50,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-29T09:16:36.031301+00:00",
+      "updated_at": "2026-12-29T09:16:36.066489+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "0986a09e-e35c-4d3b-8938-239346622b3f",
+        "name": "QA Marta Schamberger",
+        "email": "qa.client.lessie.js6mgt@example.com",
+        "tax_id": null,
+        "company": "Altenwerth - Stoltenberg"
+      }
+    },
+    {
+      "id": "2b533718-91c2-47d6-a66a-74ed739ba0c6",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "0986a09e-e35c-4d3b-8938-239346622b3f",
+      "invoice_number": "SQ371-c8c8effc-C",
+      "issue_date": "2026-12-29",
+      "due_date": "2027-01-18",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 99.99,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 99.99,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-29T09:16:35.670377+00:00",
+      "updated_at": "2026-12-29T09:16:35.707737+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "0986a09e-e35c-4d3b-8938-239346622b3f",
+        "name": "QA Marta Schamberger",
+        "email": "qa.client.lessie.js6mgt@example.com",
+        "tax_id": null,
+        "company": "Altenwerth - Stoltenberg"
+      }
+    }
+  ],
+  "pagination": {
+    "page": 2,
+    "limit": 2,
+    "total": 6,
+    "totalPages": 3
+  }
+}

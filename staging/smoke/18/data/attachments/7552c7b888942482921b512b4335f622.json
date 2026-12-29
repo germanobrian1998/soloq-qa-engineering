@@ -1,0 +1,62 @@
+{
+  "data": {
+    "id": "feb42ca4-34d2-4697-a2a2-37536db582f4",
+    "invoice_number": "INV-2026-0436",
+    "issue_date": "2026-12-29",
+    "due_date": "2027-01-28",
+    "status": "sent",
+    "notes": null,
+    "terms": null,
+    "subtotal": 1578,
+    "discount_type": null,
+    "discount_value": 0,
+    "tax_rate": 21,
+    "tax_amount": 331.38,
+    "total": 1909.38,
+    "currency": "USD",
+    "client": {
+      "id": "14590cd6-1794-4e39-bf98-3994ed89ffb3",
+      "name": "QA Fern Greenholt",
+      "email": "delivered+sq42-6e417d4a@resend.dev",
+      "phone": null,
+      "tax_id": null,
+      "address": null,
+      "company": "Wyman LLC"
+    },
+    "items": [
+      {
+        "id": "2380e35f-58e1-4c8c-9d49-9303e3f98a02",
+        "description": "QA service j6TIgo",
+        "quantity": 6,
+        "unit_price": 263,
+        "subtotal": 1578
+      }
+    ],
+    "business_profile": {
+      "business_name": "SoloQ QA Automation",
+      "contact_email": "***",
+      "contact_phone": null,
+      "address": null,
+      "tax_id": null,
+      "logo_url": null,
+      "default_terms": null
+    },
+    "payment_methods": [
+      {
+        "type": "bank_transfer",
+        "label": "Bank transfer",
+        "value": "{\"bank_name\":\"QA Bank\",\"account_number\":\"ES9121000418450200051332\",\"clabe\":\"\",\"cbu\":\"\"}"
+      },
+      {
+        "type": "paypal",
+        "label": "<script>x</script>",
+        "value": "{\"email\":\"brian@example.com\"}"
+      },
+      {
+        "type": "bank_transfer",
+        "label": "Third method",
+        "value": "{\"bank_name\":\"QA Bank 3\",\"account_number\":\"ABC123456\",\"clabe\":\"\",\"cbu\":\"\"}"
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "3427d7b8-3b44-4373-a5ae-702ccf7679e6",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Johnathan McClure",
+    "email": "delivered+sq42-bcea92a8@resend.dev",
+    "company": "Quitzon, Gerlach and Torp",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-29T09:16:11.509794+00:00",
+    "updated_at": "2026-12-29T09:16:11.509794+00:00",
+    "deleted_at": null
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "clientId": "3427d7b8-3b44-4373-a5ae-702ccf7679e6",
+  "dueDate": "2027-01-28",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service zP8x65",
+      "quantity": 1,
+      "unitPrice": 398
+    },
+    {
+      "description": "QA support IIOS9f",
+      "quantity": 5,
+      "unitPrice": 55
+    }
+  ]
+}

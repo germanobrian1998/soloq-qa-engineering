@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "0986a09e-e35c-4d3b-8938-239346622b3f",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Marta Schamberger",
+    "email": "qa.client.lessie.js6mgt@example.com",
+    "company": "Altenwerth - Stoltenberg",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-29T09:16:34.580787+00:00",
+    "updated_at": "2026-12-29T09:16:34.580787+00:00",
+    "deleted_at": null
+  }
+}

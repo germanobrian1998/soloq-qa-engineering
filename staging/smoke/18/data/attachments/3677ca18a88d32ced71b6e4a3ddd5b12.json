@@ -1,0 +1,72 @@
+{
+  "data": [
+    {
+      "id": "343697e4-984f-4a5d-8ab2-7c983aad360f",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "8a2e5923-58ab-4ae3-a034-68269768b9e1",
+      "invoice_number": "SQ371-fc72f576-F",
+      "issue_date": "2026-12-29",
+      "due_date": "2027-01-18",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 100,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 100,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-29T09:16:30.337686+00:00",
+      "updated_at": "2026-12-29T09:16:30.371466+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "8a2e5923-58ab-4ae3-a034-68269768b9e1",
+        "name": "QA Weldon McDermott",
+        "email": "qa.client.laurie.rfviyf@example.com",
+        "tax_id": null,
+        "company": "Sanford Group"
+      }
+    },
+    {
+      "id": "f308d1bf-8cf5-41ae-898a-a029b0beb9fb",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "8a2e5923-58ab-4ae3-a034-68269768b9e1",
+      "invoice_number": "SQ371-fc72f576-E",
+      "issue_date": "2026-12-29",
+      "due_date": "2027-01-03",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 9,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 9,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-29T09:16:30.007202+00:00",
+      "updated_at": "2026-12-29T09:16:30.039718+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "8a2e5923-58ab-4ae3-a034-68269768b9e1",
+        "name": "QA Weldon McDermott",
+        "email": "qa.client.laurie.rfviyf@example.com",
+        "tax_id": null,
+        "company": "Sanford Group"
+      }
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "limit": 2,
+    "total": 6,
+    "totalPages": 3
+  }
+}

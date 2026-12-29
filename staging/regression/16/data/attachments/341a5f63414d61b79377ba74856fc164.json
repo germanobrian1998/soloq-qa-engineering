@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "c945e17b-de7a-47a8-a8e1-99ca48abaa3b",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "9d377898-3bee-40f7-9aa0-0d990aadc769",
+    "invoice_number": "INV-2026-0431",
+    "issue_date": "2026-12-29",
+    "due_date": "2027-01-28",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 994,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 208.74,
+    "total": 1202.74,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-29T05:24:56.963821+00:00",
+    "updated_at": "2026-12-29T05:24:56.963821+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "9d377898-3bee-40f7-9aa0-0d990aadc769",
+      "name": "QA Chase Sporer",
+      "email": "delivered+sq42-f9d0611b@resend.dev",
+      "company": "Bode, Kozey and Armstrong",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "030898eb-2815-4f69-bfce-ea2260edf3b0",
+        "description": "QA service pv4HMz",
+        "quantity": 5,
+        "unit_price": 172,
+        "subtotal": 860
+      },
+      {
+        "id": "accaf67e-8660-4f43-a21c-78713711af2c",
+        "description": "QA support DV5fXJ",
+        "quantity": 2,
+        "unit_price": 67,
+        "subtotal": 134
+      }
+    ]
+  }
+}

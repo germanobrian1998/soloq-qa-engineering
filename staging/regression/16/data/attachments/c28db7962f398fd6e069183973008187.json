@@ -1,0 +1,17 @@
+{
+  "clientId": "9d377898-3bee-40f7-9aa0-0d990aadc769",
+  "dueDate": "2027-01-28",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service pv4HMz",
+      "quantity": 5,
+      "unitPrice": 172
+    },
+    {
+      "description": "QA support DV5fXJ",
+      "quantity": 2,
+      "unitPrice": 67
+    }
+  ]
+}

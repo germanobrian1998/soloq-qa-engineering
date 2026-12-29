@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "7249be40-b32b-462b-acf0-19cff1ee7788",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Kristie Stroman",
+    "email": "qa.client.viviane.bgmumh@example.com",
+    "company": "Will - Fritsch",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-29T05:25:35.514863+00:00",
+    "updated_at": "2026-12-29T05:25:35.514863+00:00",
+    "deleted_at": null
+  }
+}

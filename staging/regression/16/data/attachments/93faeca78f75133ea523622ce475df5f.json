@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "d41439b5-f1e2-457c-8b26-579a9728f3ed",
+    "user_id": "10bada17-b432-42d7-b66f-e4f8a1e0e704",
+    "name": "QA Arlo Price",
+    "email": "qa.client.alessia.iximvy@example.com",
+    "company": "Runte Group",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-29T05:24:38.649945+00:00",
+    "updated_at": "2026-12-29T05:24:38.649945+00:00",
+    "deleted_at": null
+  }
+}

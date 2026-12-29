@@ -1,0 +1,18 @@
+{
+  "clientId": "86170bf8-1457-443d-a7fd-1f7826a644c2",
+  "dueDate": "2027-01-11",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service KFSZBq",
+      "quantity": 4,
+      "unitPrice": 150
+    },
+    {
+      "description": "QA support VybkPL",
+      "quantity": 1,
+      "unitPrice": 48
+    }
+  ],
+  "invoiceNumber": "SQ393-a30440ee-A"
+}

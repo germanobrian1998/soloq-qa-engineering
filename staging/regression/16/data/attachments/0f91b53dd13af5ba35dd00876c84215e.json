@@ -1,0 +1,12 @@
+{
+  "clientId": "7f575e42-78ff-4217-a593-53f35b77a572",
+  "dueDate": "2027-01-28",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service 96VKPM",
+      "quantity": 2,
+      "unitPrice": 79
+    }
+  ]
+}

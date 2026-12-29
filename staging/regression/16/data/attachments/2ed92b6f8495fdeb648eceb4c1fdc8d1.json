@@ -1,0 +1,17 @@
+{
+  "clientId": "aa4e2be9-8da4-4b23-94c8-22986bb8a899",
+  "dueDate": "2027-01-28",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service CyAIKA",
+      "quantity": 7,
+      "unitPrice": 67
+    },
+    {
+      "description": "QA support I8DKt3",
+      "quantity": 10,
+      "unitPrice": 388
+    }
+  ]
+}

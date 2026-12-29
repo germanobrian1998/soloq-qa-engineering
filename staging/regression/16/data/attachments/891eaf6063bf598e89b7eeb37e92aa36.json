@@ -1,0 +1,18 @@
+{
+  "clientId": "773c3412-40c6-43fb-994d-fe814bc9b7ff",
+  "dueDate": "2027-01-07",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service PCfY72",
+      "quantity": 8,
+      "unitPrice": 474
+    },
+    {
+      "description": "QA support igqmjO",
+      "quantity": 10,
+      "unitPrice": 229
+    }
+  ],
+  "invoiceNumber": "SQ393-da1aac1c-B"
+}

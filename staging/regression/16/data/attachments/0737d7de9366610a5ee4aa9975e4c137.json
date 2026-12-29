@@ -1,0 +1,69 @@
+{
+  "data": {
+    "id": "9fc611ee-d909-41de-9195-af35779c1019",
+    "invoice_number": "INV-2026-0429",
+    "issue_date": "2026-12-29",
+    "due_date": "2027-01-28",
+    "status": "sent",
+    "notes": null,
+    "terms": null,
+    "subtotal": 4411,
+    "discount_type": null,
+    "discount_value": 0,
+    "tax_rate": 21,
+    "tax_amount": 926.31,
+    "total": 5337.31,
+    "currency": "USD",
+    "client": {
+      "id": "870a9a91-b1c4-40e3-bcfc-27fc7ac5704e",
+      "name": "QA Kelley Mante",
+      "email": "delivered+sq42-e5de1a02@resend.dev",
+      "phone": null,
+      "tax_id": null,
+      "address": null,
+      "company": "Rippin and Sons"
+    },
+    "items": [
+      {
+        "id": "93cd244a-a2fa-46e7-b85b-bf8abbd40657",
+        "description": "QA service Qx8sAG",
+        "quantity": 5,
+        "unit_price": 389,
+        "subtotal": 1945
+      },
+      {
+        "id": "b5b9cbfc-cbca-4763-bb78-0ce9f0f27686",
+        "description": "QA support gspaml",
+        "quantity": 6,
+        "unit_price": 411,
+        "subtotal": 2466
+      }
+    ],
+    "business_profile": {
+      "business_name": "SoloQ QA Automation",
+      "contact_email": "***",
+      "contact_phone": null,
+      "address": null,
+      "tax_id": null,
+      "logo_url": null,
+      "default_terms": null
+    },
+    "payment_methods": [
+      {
+        "type": "bank_transfer",
+        "label": "Bank transfer",
+        "value": "{\"bank_name\":\"QA Bank\",\"account_number\":\"ES9121000418450200051332\",\"clabe\":\"\",\"cbu\":\"\"}"
+      },
+      {
+        "type": "paypal",
+        "label": "<script>x</script>",
+        "value": "{\"email\":\"brian@example.com\"}"
+      },
+      {
+        "type": "bank_transfer",
+        "label": "Third method",
+        "value": "{\"bank_name\":\"QA Bank 3\",\"account_number\":\"ABC123456\",\"clabe\":\"\",\"cbu\":\"\"}"
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "clientId": "6377db51-eef5-41ab-8432-153179707032",
+  "dueDate": "2027-01-28",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service k5OLcL",
+      "quantity": 7,
+      "unitPrice": 298
+    }
+  ]
+}

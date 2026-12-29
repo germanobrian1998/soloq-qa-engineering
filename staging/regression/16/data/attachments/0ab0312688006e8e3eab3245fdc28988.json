@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "c7f476d7-b45d-4559-a575-c53cd6881ff6",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Armand Labadie II",
+    "email": "qa.client.jailyn.0xnlsf@example.com",
+    "company": "Treutel, Kunde and Von",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-29T05:25:30.912094+00:00",
+    "updated_at": "2026-12-29T05:25:30.912094+00:00",
+    "deleted_at": null
+  }
+}

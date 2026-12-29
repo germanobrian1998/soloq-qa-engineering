@@ -1,0 +1,18 @@
+{
+  "clientId": "5ac4148c-864e-40db-9516-33e293114a9c",
+  "dueDate": "2026-12-30",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service DVNoBW",
+      "quantity": 9,
+      "unitPrice": 371
+    },
+    {
+      "description": "QA support fPsbp1",
+      "quantity": 9,
+      "unitPrice": 125
+    }
+  ],
+  "invoiceNumber": "SQ393-d97d2744-A"
+}

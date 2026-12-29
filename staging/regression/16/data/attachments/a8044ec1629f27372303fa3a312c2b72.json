@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "6c1c08be-6a09-4335-b60e-83b43057e08a",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Kelsie Mertz",
+    "email": "qa.client.eveline.luoleu@example.com",
+    "company": "Windler - Carroll",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-29T05:24:33.17054+00:00",
+    "updated_at": "2026-12-29T05:24:33.17054+00:00",
+    "deleted_at": null
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "7d8489ce-10d8-48d9-974b-29ff3320ca16",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "7aa774bc-93ba-43a5-9f4e-9e6c27d94900",
+    "invoice_number": "SQ371-0b9360fc-E",
+    "issue_date": "2026-12-29",
+    "due_date": "2027-01-03",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 9,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 0,
+    "tax_amount": 0,
+    "total": 9,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-29T05:25:21.586679+00:00",
+    "updated_at": "2026-12-29T05:25:21.586679+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "7aa774bc-93ba-43a5-9f4e-9e6c27d94900",
+      "name": "QA Brenna Hammes",
+      "email": "qa.client.dewitt.ybo61w@example.com",
+      "company": "Reichert, Gerlach and Hills",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "4a0f66e9-3bfe-461a-be58-29165b734bd9",
+        "description": "QA draft E",
+        "quantity": 1,
+        "unit_price": 9,
+        "subtotal": 9
+      }
+    ]
+  }
+}

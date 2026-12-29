@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "4a2d53ee-b318-4ce2-ac5a-3a6ebc7ff0ef",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Katarina Krajcik",
+    "email": "qa.client.dulce.zjyl2s@example.com",
+    "company": "Bogan, Beatty and Marquardt-Schmeler",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-29T05:25:32.348527+00:00",
+    "updated_at": "2026-12-29T05:25:32.348527+00:00",
+    "deleted_at": null
+  }
+}

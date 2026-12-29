@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "13c519cf-c56d-4856-9fbe-68ca18e14e1c",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "7748c031-380d-4a25-b330-b770c637870a",
+    "invoice_number": "INV-2026-0427",
+    "issue_date": "2026-12-29",
+    "due_date": "2027-01-28",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 2094,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 439.74,
+    "total": 2533.74,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-29T05:24:41.628603+00:00",
+    "updated_at": "2026-12-29T05:24:41.628603+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "7748c031-380d-4a25-b330-b770c637870a",
+      "name": "QA Keshawn Dietrich",
+      "email": "delivered+sq42-7850c579@resend.dev",
+      "company": "Moore, Mayert and McCullough",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "ee2784ec-6732-4382-b614-51ee0f8a50ec",
+        "description": "QA service Mppu60",
+        "quantity": 5,
+        "unit_price": 228,
+        "subtotal": 1140
+      },
+      {
+        "id": "755e7cac-97f5-4485-bb7a-29f54aee4457",
+        "description": "QA support PztNpO",
+        "quantity": 6,
+        "unit_price": 159,
+        "subtotal": 954
+      }
+    ]
+  }
+}

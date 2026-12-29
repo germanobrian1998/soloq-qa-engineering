@@ -1,0 +1,18 @@
+{
+  "clientId": "09c4c2cc-8702-4e31-bc56-6206ae81b63b",
+  "dueDate": "2027-01-06",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service uXXISA",
+      "quantity": 3,
+      "unitPrice": 206
+    },
+    {
+      "description": "QA support vWf7rx",
+      "quantity": 4,
+      "unitPrice": 88
+    }
+  ],
+  "invoiceNumber": "SQ393-d182f3fd-B"
+}

@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "c0c3c75f-d16e-4475-a979-5fcc2598b0d6",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "b9d2c139-3373-4f4f-bbf8-ace3bcb25739",
+    "invoice_number": "INV-2026-0428",
+    "issue_date": "2026-12-29",
+    "due_date": "2027-01-28",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 740,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 155.4,
+    "total": 895.4,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-29T05:24:48.866268+00:00",
+    "updated_at": "2026-12-29T05:24:48.866268+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "b9d2c139-3373-4f4f-bbf8-ace3bcb25739",
+      "name": "QA Katlynn Satterfield",
+      "email": "qa.client.lela.sudrh7@example.com",
+      "company": "Wiza, Effertz and Altenwerth",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "c7d19104-d404-4edf-a8d2-ebcf02a99efd",
+        "description": "QA service yfI5wG",
+        "quantity": 5,
+        "unit_price": 148,
+        "subtotal": 740
+      }
+    ]
+  }
+}

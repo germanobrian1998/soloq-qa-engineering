@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "74d7871c-6633-4259-bfc8-d1fe40d8789a",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "4a2d53ee-b318-4ce2-ac5a-3a6ebc7ff0ef",
+    "invoice_number": "SQ351-1e65971c",
+    "issue_date": "2026-12-29",
+    "due_date": "2027-01-20",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1558,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 327.18,
+    "total": 1885.18,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-29T05:25:32.633892+00:00",
+    "updated_at": "2026-12-29T05:25:32.633892+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "4a2d53ee-b318-4ce2-ac5a-3a6ebc7ff0ef",
+      "name": "QA Katarina Krajcik",
+      "email": "qa.client.dulce.zjyl2s@example.com",
+      "company": "Bogan, Beatty and Marquardt-Schmeler",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "7925deb4-7483-4fe0-a790-200f81bf1183",
+        "description": "QA service K9qEeA",
+        "quantity": 1,
+        "unit_price": 48,
+        "subtotal": 48
+      },
+      {
+        "id": "f8806600-61fa-4b1b-ab33-320a3dd1a3de",
+        "description": "QA support t2WFJR",
+        "quantity": 5,
+        "unit_price": 302,
+        "subtotal": 1510
+      }
+    ]
+  }
+}

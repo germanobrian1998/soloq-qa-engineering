@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "de17aee1-cdeb-4d12-8ce2-6e4e826cb8f6",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "c7f476d7-b45d-4559-a575-c53cd6881ff6",
+    "invoice_number": "SQ351-579c421d",
+    "issue_date": "2026-12-29",
+    "due_date": "2027-01-16",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 2730,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 573.3,
+    "total": 3303.3,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-29T05:25:31.138126+00:00",
+    "updated_at": "2026-12-29T05:25:31.138126+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "c7f476d7-b45d-4559-a575-c53cd6881ff6",
+      "name": "QA Armand Labadie II",
+      "email": "qa.client.jailyn.0xnlsf@example.com",
+      "company": "Treutel, Kunde and Von",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "5685ae00-a58f-4982-94a5-21ab7e9bf995",
+        "description": "QA service 9VMmpU",
+        "quantity": 9,
+        "unit_price": 90,
+        "subtotal": 810
+      },
+      {
+        "id": "88538aa6-6972-4a38-ad4d-a7c3eafbc5e9",
+        "description": "QA support kidpAU",
+        "quantity": 4,
+        "unit_price": 480,
+        "subtotal": 1920
+      }
+    ]
+  }
+}

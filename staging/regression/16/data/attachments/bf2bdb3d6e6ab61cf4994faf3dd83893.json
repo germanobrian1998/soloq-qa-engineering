@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "691fd8b9-a80f-4756-8542-e0859dacb238",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "f44d2249-9caf-4177-bb98-d53ac7e0aa2f",
+    "invoice_number": "SQ371-fce7f179-F",
+    "issue_date": "2026-12-29",
+    "due_date": "2027-01-18",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 100,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 0,
+    "tax_amount": 0,
+    "total": 100,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-29T05:25:26.184553+00:00",
+    "updated_at": "2026-12-29T05:25:26.184553+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "f44d2249-9caf-4177-bb98-d53ac7e0aa2f",
+      "name": "QA Stacy Wehner",
+      "email": "qa.client.itzel.dsuthx@example.com",
+      "company": "Hilpert - Hettinger",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "ff1dfc11-6a5f-495f-854a-846705de89de",
+        "description": "QA draft F",
+        "quantity": 1,
+        "unit_price": 100,
+        "subtotal": 100
+      }
+    ]
+  }
+}

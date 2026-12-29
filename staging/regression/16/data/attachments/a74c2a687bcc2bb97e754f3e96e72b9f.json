@@ -1,0 +1,62 @@
+{
+  "data": {
+    "id": "e473dae3-78f1-418c-b77a-5eddd9570d60",
+    "invoice_number": "INV-2026-0428",
+    "issue_date": "2026-12-29",
+    "due_date": "2027-01-28",
+    "status": "sent",
+    "notes": null,
+    "terms": null,
+    "subtotal": 2464,
+    "discount_type": null,
+    "discount_value": 0,
+    "tax_rate": 21,
+    "tax_amount": 517.44,
+    "total": 2981.44,
+    "currency": "USD",
+    "client": {
+      "id": "9f49c607-2a64-4edc-82da-49a2bd8e79af",
+      "name": "QA Marquise Wolf-O'Reilly",
+      "email": "delivered+sq42-6168c58a@resend.dev",
+      "phone": null,
+      "tax_id": null,
+      "address": null,
+      "company": "Hodkiewicz - Hamill"
+    },
+    "items": [
+      {
+        "id": "96713a72-9a6c-4807-ad6f-f089537f7560",
+        "description": "QA service pXAxs0",
+        "quantity": 7,
+        "unit_price": 352,
+        "subtotal": 2464
+      }
+    ],
+    "business_profile": {
+      "business_name": "SoloQ QA Automation",
+      "contact_email": "***",
+      "contact_phone": null,
+      "address": null,
+      "tax_id": null,
+      "logo_url": null,
+      "default_terms": null
+    },
+    "payment_methods": [
+      {
+        "type": "bank_transfer",
+        "label": "Bank transfer",
+        "value": "{\"bank_name\":\"QA Bank\",\"account_number\":\"ES9121000418450200051332\",\"clabe\":\"\",\"cbu\":\"\"}"
+      },
+      {
+        "type": "paypal",
+        "label": "<script>x</script>",
+        "value": "{\"email\":\"brian@example.com\"}"
+      },
+      {
+        "type": "bank_transfer",
+        "label": "Third method",
+        "value": "{\"bank_name\":\"QA Bank 3\",\"account_number\":\"ABC123456\",\"clabe\":\"\",\"cbu\":\"\"}"
+      }
+    ]
+  }
+}

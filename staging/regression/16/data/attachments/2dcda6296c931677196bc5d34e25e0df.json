@@ -1,0 +1,17 @@
+{
+  "clientId": "870a9a91-b1c4-40e3-bcfc-27fc7ac5704e",
+  "dueDate": "2027-01-28",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service Qx8sAG",
+      "quantity": 5,
+      "unitPrice": 389
+    },
+    {
+      "description": "QA support gspaml",
+      "quantity": 6,
+      "unitPrice": 411
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "3e0426ef-5944-4a5a-9a8d-f0ead59a5120",
+    "user_id": "10bada17-b432-42d7-b66f-e4f8a1e0e704",
+    "client_id": "d41439b5-f1e2-457c-8b26-579a9728f3ed",
+    "invoice_number": "SQ447-68ac1caf-B",
+    "issue_date": "2026-12-29",
+    "due_date": "2027-01-23",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 168,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 35.28,
+    "total": 203.28,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-29T05:24:38.991287+00:00",
+    "updated_at": "2026-12-29T05:24:38.991287+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "d41439b5-f1e2-457c-8b26-579a9728f3ed",
+      "name": "QA Arlo Price",
+      "email": "qa.client.alessia.iximvy@example.com",
+      "company": "Runte Group",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "cede2e0c-9b4f-4c41-a3ab-aada88fc2bcc",
+        "description": "QA service OgY5do",
+        "quantity": 2,
+        "unit_price": 37,
+        "subtotal": 74
+      },
+      {
+        "id": "b0384868-004e-4114-8655-0756f1c8aae1",
+        "description": "QA support MCXy52",
+        "quantity": 2,
+        "unit_price": 47,
+        "subtotal": 94
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "5ac4148c-864e-40db-9516-33e293114a9c",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Demario Terry V",
+    "email": "qa.client.jada.ddzivx@example.com",
+    "company": "Glover Group",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-29T05:25:08.552388+00:00",
+    "updated_at": "2026-12-29T05:25:08.552388+00:00",
+    "deleted_at": null
+  }
+}

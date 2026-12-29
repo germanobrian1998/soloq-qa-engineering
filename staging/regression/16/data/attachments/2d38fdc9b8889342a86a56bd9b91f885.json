@@ -1,0 +1,17 @@
+{
+  "clientId": "7748c031-380d-4a25-b330-b770c637870a",
+  "dueDate": "2027-01-28",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service Mppu60",
+      "quantity": 5,
+      "unitPrice": 228
+    },
+    {
+      "description": "QA support PztNpO",
+      "quantity": 6,
+      "unitPrice": 159
+    }
+  ]
+}

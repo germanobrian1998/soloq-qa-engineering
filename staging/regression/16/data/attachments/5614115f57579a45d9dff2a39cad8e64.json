@@ -1,0 +1,72 @@
+{
+  "data": [
+    {
+      "id": "3870394d-13a0-48ce-9023-42ca94dca096",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "ec2ea9ae-ee8b-4469-ae8c-593418ce9b44",
+      "invoice_number": "SQ371-7ebceb71-E",
+      "issue_date": "2026-12-29",
+      "due_date": "2027-01-03",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 9,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 9,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-29T05:25:13.2776+00:00",
+      "updated_at": "2026-12-29T05:25:13.338129+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "ec2ea9ae-ee8b-4469-ae8c-593418ce9b44",
+        "name": "QA Anastacio Crist-Parisian",
+        "email": "qa.client.bryant.62sl3h@example.com",
+        "tax_id": null,
+        "company": "Larson, Wiza-Ondricka and Haley"
+      }
+    },
+    {
+      "id": "f2b3f90d-a541-44ed-9430-03f83d1f0763",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "ec2ea9ae-ee8b-4469-ae8c-593418ce9b44",
+      "invoice_number": "SQ371-7ebceb71-D",
+      "issue_date": "2026-12-29",
+      "due_date": "2027-01-18",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 50,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 50,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-29T05:25:12.977943+00:00",
+      "updated_at": "2026-12-29T05:25:13.043764+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "ec2ea9ae-ee8b-4469-ae8c-593418ce9b44",
+        "name": "QA Anastacio Crist-Parisian",
+        "email": "qa.client.bryant.62sl3h@example.com",
+        "tax_id": null,
+        "company": "Larson, Wiza-Ondricka and Haley"
+      }
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "limit": 2,
+    "total": 6,
+    "totalPages": 3
+  }
+}

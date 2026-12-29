@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "9fc611ee-d909-41de-9195-af35779c1019",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "870a9a91-b1c4-40e3-bcfc-27fc7ac5704e",
+    "invoice_number": "INV-2026-0429",
+    "issue_date": "2026-12-29",
+    "due_date": "2027-01-28",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 4411,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 926.31,
+    "total": 5337.31,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-29T05:24:52.649527+00:00",
+    "updated_at": "2026-12-29T05:24:52.649527+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "870a9a91-b1c4-40e3-bcfc-27fc7ac5704e",
+      "name": "QA Kelley Mante",
+      "email": "delivered+sq42-e5de1a02@resend.dev",
+      "company": "Rippin and Sons",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "93cd244a-a2fa-46e7-b85b-bf8abbd40657",
+        "description": "QA service Qx8sAG",
+        "quantity": 5,
+        "unit_price": 389,
+        "subtotal": 1945
+      },
+      {
+        "id": "b5b9cbfc-cbca-4763-bb78-0ce9f0f27686",
+        "description": "QA support gspaml",
+        "quantity": 6,
+        "unit_price": 411,
+        "subtotal": 2466
+      }
+    ]
+  }
+}

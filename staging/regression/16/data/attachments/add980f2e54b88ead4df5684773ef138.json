@@ -1,0 +1,72 @@
+{
+  "data": [
+    {
+      "id": "ca484887-a4a1-404b-95ea-4989319030a9",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "ec2ea9ae-ee8b-4469-ae8c-593418ce9b44",
+      "invoice_number": "SQ371-7ebceb71-A",
+      "issue_date": "2026-12-29",
+      "due_date": "2027-01-08",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 1000,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 1000,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-29T05:25:12.021598+00:00",
+      "updated_at": "2026-12-29T05:25:12.08447+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "ec2ea9ae-ee8b-4469-ae8c-593418ce9b44",
+        "name": "QA Anastacio Crist-Parisian",
+        "email": "qa.client.bryant.62sl3h@example.com",
+        "tax_id": null,
+        "company": "Larson, Wiza-Ondricka and Haley"
+      }
+    },
+    {
+      "id": "a2df9428-8324-4f7a-af9d-e6ae6b10e173",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "ec2ea9ae-ee8b-4469-ae8c-593418ce9b44",
+      "invoice_number": "SQ371-7ebceb71-F",
+      "issue_date": "2026-12-29",
+      "due_date": "2027-01-18",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 100,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 100,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-29T05:25:13.571527+00:00",
+      "updated_at": "2026-12-29T05:25:13.706096+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "ec2ea9ae-ee8b-4469-ae8c-593418ce9b44",
+        "name": "QA Anastacio Crist-Parisian",
+        "email": "qa.client.bryant.62sl3h@example.com",
+        "tax_id": null,
+        "company": "Larson, Wiza-Ondricka and Haley"
+      }
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "limit": 2,
+    "total": 6,
+    "totalPages": 3
+  }
+}

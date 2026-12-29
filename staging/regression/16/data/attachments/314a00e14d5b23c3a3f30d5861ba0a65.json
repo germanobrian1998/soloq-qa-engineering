@@ -1,0 +1,18 @@
+{
+  "clientId": "d41439b5-f1e2-457c-8b26-579a9728f3ed",
+  "dueDate": "2027-01-15",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service iQSEE1",
+      "quantity": 9,
+      "unitPrice": 439
+    },
+    {
+      "description": "QA support 3mWSgW",
+      "quantity": 1,
+      "unitPrice": 357
+    }
+  ],
+  "invoiceNumber": "SQ447-c8bd1c56-B"
+}

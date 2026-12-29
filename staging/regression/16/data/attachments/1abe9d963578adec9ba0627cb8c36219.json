@@ -1,0 +1,18 @@
+{
+  "clientId": "cd079f14-94a6-4ed4-b531-9fd015cad8de",
+  "dueDate": "2027-01-03",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service STyyIN",
+      "quantity": 2,
+      "unitPrice": 22
+    },
+    {
+      "description": "QA support PQ5DTx",
+      "quantity": 1,
+      "unitPrice": 445
+    }
+  ],
+  "invoiceNumber": "SQ447-68ac1caf-A"
+}

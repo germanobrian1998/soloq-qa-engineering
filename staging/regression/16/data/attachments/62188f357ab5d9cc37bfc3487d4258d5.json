@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "f44d2249-9caf-4177-bb98-d53ac7e0aa2f",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Stacy Wehner",
+    "email": "qa.client.itzel.dsuthx@example.com",
+    "company": "Hilpert - Hettinger",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-29T05:25:24.517952+00:00",
+    "updated_at": "2026-12-29T05:25:24.517952+00:00",
+    "deleted_at": null
+  }
+}

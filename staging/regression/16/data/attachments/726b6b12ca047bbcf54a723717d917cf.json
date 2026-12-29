@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "7aa774bc-93ba-43a5-9f4e-9e6c27d94900",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Brenna Hammes",
+    "email": "qa.client.dewitt.ybo61w@example.com",
+    "company": "Reichert, Gerlach and Hills",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-29T05:25:20.234142+00:00",
+    "updated_at": "2026-12-29T05:25:20.234142+00:00",
+    "deleted_at": null
+  }
+}

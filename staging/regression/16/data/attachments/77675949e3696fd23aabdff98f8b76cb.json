@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "9f49c607-2a64-4edc-82da-49a2bd8e79af",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Marquise Wolf-O'Reilly",
+    "email": "delivered+sq42-6168c58a@resend.dev",
+    "company": "Hodkiewicz - Hamill",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-29T05:24:50.350626+00:00",
+    "updated_at": "2026-12-29T05:24:50.350626+00:00",
+    "deleted_at": null
+  }
+}

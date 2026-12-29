@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "526fafa3-4e1a-4961-bd1e-6b9a4a545d3a",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "86170bf8-1457-443d-a7fd-1f7826a644c2",
+    "invoice_number": "SQ393-a30440ee-A",
+    "issue_date": "2026-12-29",
+    "due_date": "2027-01-11",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 648,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 136.08,
+    "total": 784.08,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-29T05:25:03.050216+00:00",
+    "updated_at": "2026-12-29T05:25:03.050216+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "86170bf8-1457-443d-a7fd-1f7826a644c2",
+      "name": "QA Dashawn Gibson",
+      "email": "qa.client.ned.z0txpm@example.com",
+      "company": "Turner Inc",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "7896e171-d414-446c-88cb-19c66a8dba1d",
+        "description": "QA service KFSZBq",
+        "quantity": 4,
+        "unit_price": 150,
+        "subtotal": 600
+      },
+      {
+        "id": "2a0ee077-df9c-40fb-8a02-ba74b8afabdb",
+        "description": "QA support VybkPL",
+        "quantity": 1,
+        "unit_price": 48,
+        "subtotal": 48
+      }
+    ]
+  }
+}

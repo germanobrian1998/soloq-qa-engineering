@@ -1,0 +1,18 @@
+{
+  "clientId": "248d26bd-d994-46f3-9980-cf62012b5131",
+  "dueDate": "2026-12-30",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service seOeaM",
+      "quantity": 2,
+      "unitPrice": 73
+    },
+    {
+      "description": "QA support 0zB8FN",
+      "quantity": 1,
+      "unitPrice": 302
+    }
+  ],
+  "invoiceNumber": "SQ351-a73e8cb2"
+}

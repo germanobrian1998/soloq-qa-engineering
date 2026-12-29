@@ -1,0 +1,18 @@
+{
+  "clientId": "6c1c08be-6a09-4335-b60e-83b43057e08a",
+  "dueDate": "2027-01-12",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service 4v0CRB",
+      "quantity": 9,
+      "unitPrice": 85
+    },
+    {
+      "description": "QA support DETUpj",
+      "quantity": 5,
+      "unitPrice": 47
+    }
+  ],
+  "invoiceNumber": "SQ447-178121e4-A"
+}

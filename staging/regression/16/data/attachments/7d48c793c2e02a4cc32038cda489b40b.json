@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "b9aa9d9e-7d36-4fe0-a953-782e06706ff0",
+    "user_id": "10bada17-b432-42d7-b66f-e4f8a1e0e704",
+    "client_id": "236442a6-4e13-4239-86ce-08203689423c",
+    "invoice_number": "SQ447-178121e4-B",
+    "issue_date": "2026-12-29",
+    "due_date": "2026-12-31",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1172,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 246.12,
+    "total": 1418.12,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-29T05:24:34.877913+00:00",
+    "updated_at": "2026-12-29T05:24:34.877913+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "236442a6-4e13-4239-86ce-08203689423c",
+      "name": "QA Aubrey Huel",
+      "email": "qa.client.serena.jbrf0t@example.com",
+      "company": "Bogisich Group",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "42280628-609c-4781-8ee7-a7002e472d7e",
+        "description": "QA service AUQxPD",
+        "quantity": 3,
+        "unit_price": 59,
+        "subtotal": 177
+      },
+      {
+        "id": "435ff407-0c24-4696-bcee-211420db8546",
+        "description": "QA support JBiINr",
+        "quantity": 5,
+        "unit_price": 199,
+        "subtotal": 995
+      }
+    ]
+  }
+}

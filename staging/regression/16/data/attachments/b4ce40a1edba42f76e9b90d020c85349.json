@@ -1,0 +1,18 @@
+{
+  "clientId": "c7f476d7-b45d-4559-a575-c53cd6881ff6",
+  "dueDate": "2027-01-16",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service 9VMmpU",
+      "quantity": 9,
+      "unitPrice": 90
+    },
+    {
+      "description": "QA support kidpAU",
+      "quantity": 4,
+      "unitPrice": 480
+    }
+  ],
+  "invoiceNumber": "SQ351-579c421d"
+}

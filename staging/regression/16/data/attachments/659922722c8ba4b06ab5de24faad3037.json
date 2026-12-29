@@ -1,0 +1,12 @@
+{
+  "clientId": "9f49c607-2a64-4edc-82da-49a2bd8e79af",
+  "dueDate": "2027-01-28",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service pXAxs0",
+      "quantity": 7,
+      "unitPrice": 352
+    }
+  ]
+}

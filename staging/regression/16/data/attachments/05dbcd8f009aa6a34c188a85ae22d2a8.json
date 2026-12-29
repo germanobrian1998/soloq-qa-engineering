@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "86144558-d17f-45e9-ae04-66b6d6580753",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "d3fea0f3-39f2-42f4-901e-ed65952d02ed",
+    "invoice_number": "SQ351-bad7cb63",
+    "issue_date": "2026-12-29",
+    "due_date": "2027-01-07",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1920,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 403.2,
+    "total": 2323.2,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-29T05:25:29.721953+00:00",
+    "updated_at": "2026-12-29T05:25:29.721953+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "d3fea0f3-39f2-42f4-901e-ed65952d02ed",
+      "name": "QA Evangeline Bruen",
+      "email": "qa.client.karson.lv6wzj@example.com",
+      "company": "Rath LLC",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "2bbbf9ae-4146-4e6b-a20e-d1cb1a1fdda5",
+        "description": "QA service 8MOwSH",
+        "quantity": 9,
+        "unit_price": 196,
+        "subtotal": 1764
+      },
+      {
+        "id": "f5a59c74-b768-46fa-aea8-e0e6c9db3e0e",
+        "description": "QA support 66oK6i",
+        "quantity": 6,
+        "unit_price": 26,
+        "subtotal": 156
+      }
+    ]
+  }
+}

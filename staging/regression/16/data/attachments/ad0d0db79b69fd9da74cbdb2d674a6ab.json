@@ -1,0 +1,18 @@
+{
+  "clientId": "09c4c2cc-8702-4e31-bc56-6206ae81b63b",
+  "dueDate": "2027-01-22",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service JTAHPO",
+      "quantity": 7,
+      "unitPrice": 451
+    },
+    {
+      "description": "QA support qqrZbc",
+      "quantity": 9,
+      "unitPrice": 44
+    }
+  ],
+  "invoiceNumber": "SQ393-a30440ee-B"
+}

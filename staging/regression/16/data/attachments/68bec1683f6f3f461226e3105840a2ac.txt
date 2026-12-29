@@ -1,0 +1,7 @@
+---- API OK: 201 - https://staging-upexsoloq.vercel.app/api/clients
+✅ [SQ-9021] createClientSuccessfully - PASS (312ms)
+---- API OK: 201 - https://staging-upexsoloq.vercel.app/api/invoices
+✅ [SQ-9031] createInvoiceSuccessfully - PASS (488ms)
+---- Intercepted POST 500 - https://staging-upexsoloq.vercel.app/api/invoices/873a2f05-49df-46e9-b30b-d63c4b4b5da4/send
+---- API OK: 200 - https://staging-upexsoloq.vercel.app/api/invoices/873a2f05-49df-46e9-b30b-d63c4b4b5da4
+---- API OK: 200 - https://staging-upexsoloq.vercel.app/api/clients/6377db51-eef5-41ab-8432-153179707032

@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "20cf2871-5ae4-4fc4-ab12-1cca2263da49",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Sarah Kiehn",
+    "email": "delivered+sq42-f6b0af19@resend.dev",
+    "company": "Breitenberg and Sons",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-29T05:24:45.014234+00:00",
+    "updated_at": "2026-12-29T05:24:45.014234+00:00",
+    "deleted_at": null
+  }
+}

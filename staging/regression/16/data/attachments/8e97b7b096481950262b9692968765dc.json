@@ -1,0 +1,18 @@
+{
+  "clientId": "236442a6-4e13-4239-86ce-08203689423c",
+  "dueDate": "2026-12-31",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service AUQxPD",
+      "quantity": 3,
+      "unitPrice": 59
+    },
+    {
+      "description": "QA support JBiINr",
+      "quantity": 5,
+      "unitPrice": 199
+    }
+  ],
+  "invoiceNumber": "SQ447-178121e4-B"
+}

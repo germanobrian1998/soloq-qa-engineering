@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "e77d07fe-f01a-4f75-8738-250cac518f5a",
+    "user_id": "10bada17-b432-42d7-b66f-e4f8a1e0e704",
+    "client_id": "09c4c2cc-8702-4e31-bc56-6206ae81b63b",
+    "invoice_number": "SQ393-a30440ee-B",
+    "issue_date": "2026-12-29",
+    "due_date": "2027-01-22",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 3553,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 746.13,
+    "total": 4299.13,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-29T05:25:03.780349+00:00",
+    "updated_at": "2026-12-29T05:25:03.780349+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "09c4c2cc-8702-4e31-bc56-6206ae81b63b",
+      "name": "QA Nolan Schuster",
+      "email": "qa.client.kellen.cpntao@example.com",
+      "company": "Schuppe Inc",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "9a6c1e74-be4f-44c3-9cde-63ece7508bdc",
+        "description": "QA service JTAHPO",
+        "quantity": 7,
+        "unit_price": 451,
+        "subtotal": 3157
+      },
+      {
+        "id": "03961823-267f-4886-a1e6-30b3d85f5fdb",
+        "description": "QA support qqrZbc",
+        "quantity": 9,
+        "unit_price": 44,
+        "subtotal": 396
+      }
+    ]
+  }
+}

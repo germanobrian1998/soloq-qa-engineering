@@ -1,0 +1,18 @@
+{
+  "clientId": "d41439b5-f1e2-457c-8b26-579a9728f3ed",
+  "dueDate": "2027-01-23",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service OgY5do",
+      "quantity": 2,
+      "unitPrice": 37
+    },
+    {
+      "description": "QA support MCXy52",
+      "quantity": 2,
+      "unitPrice": 47
+    }
+  ],
+  "invoiceNumber": "SQ447-68ac1caf-B"
+}

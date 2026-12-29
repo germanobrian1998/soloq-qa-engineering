@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "248d26bd-d994-46f3-9980-cf62012b5131",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Jaylin Wolff II",
+    "email": "qa.client.pattie.y5laih@example.com",
+    "company": "Lang and Sons",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-29T05:25:34.054875+00:00",
+    "updated_at": "2026-12-29T05:25:34.054875+00:00",
+    "deleted_at": null
+  }
+}

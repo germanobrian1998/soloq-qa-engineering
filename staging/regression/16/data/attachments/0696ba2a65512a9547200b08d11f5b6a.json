@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "4a845792-1ab9-472f-b17d-1c926e138567",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "7f575e42-78ff-4217-a593-53f35b77a572",
+    "invoice_number": "INV-2026-0435",
+    "issue_date": "2026-12-29",
+    "due_date": "2027-01-28",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 158,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 33.18,
+    "total": 191.18,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-29T05:26:36.97117+00:00",
+    "updated_at": "2026-12-29T05:26:36.97117+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "7f575e42-78ff-4217-a593-53f35b77a572",
+      "name": "QA Dr. Kristy Lind",
+      "email": "delivered+sq42-127bb002@resend.dev",
+      "company": "Toy - Mann",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "418dab40-0162-4eb1-8975-1c5b80204a6d",
+        "description": "QA service 96VKPM",
+        "quantity": 2,
+        "unit_price": 79,
+        "subtotal": 158
+      }
+    ]
+  }
+}

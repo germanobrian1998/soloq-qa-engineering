@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "afc82a93-7c73-4ca4-b544-bbf404f2c1c6",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "aa4e2be9-8da4-4b23-94c8-22986bb8a899",
+    "invoice_number": "INV-2026-0433",
+    "issue_date": "2026-12-29",
+    "due_date": "2027-01-28",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 4349,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 913.29,
+    "total": 5262.29,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-29T05:25:01.236273+00:00",
+    "updated_at": "2026-12-29T05:25:01.236273+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "aa4e2be9-8da4-4b23-94c8-22986bb8a899",
+      "name": "QA Terence Toy",
+      "email": "delivered+sq42-8d6a96c3@resend.dev",
+      "company": "Jenkins, Kulas and Hilll",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "67f610aa-4ccb-4997-98b7-474aa8836142",
+        "description": "QA service CyAIKA",
+        "quantity": 7,
+        "unit_price": 67,
+        "subtotal": 469
+      },
+      {
+        "id": "b6306aa0-2ba0-4854-8812-87c6cc27b9e9",
+        "description": "QA support I8DKt3",
+        "quantity": 10,
+        "unit_price": 388,
+        "subtotal": 3880
+      }
+    ]
+  }
+}

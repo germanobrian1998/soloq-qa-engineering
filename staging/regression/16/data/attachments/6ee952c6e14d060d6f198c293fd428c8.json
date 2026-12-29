@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "6377db51-eef5-41ab-8432-153179707032",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Vernice Grimes-Zboncak",
+    "email": "qa.client.wanda.zjr0ks@example.com",
+    "company": "Bechtelar Inc",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-29T05:26:21.693289+00:00",
+    "updated_at": "2026-12-29T05:26:21.693289+00:00",
+    "deleted_at": null
+  }
+}

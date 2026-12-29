@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "e06d3748-686b-4f15-a80e-af033e2bb8d7",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "8327b5c4-982b-4b42-a9c5-99dd40cf5d47",
+    "invoice_number": "INV-2026-0434",
+    "issue_date": "2026-12-29",
+    "due_date": "2027-01-28",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 4724,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 992.04,
+    "total": 5716.04,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-29T05:26:27.514465+00:00",
+    "updated_at": "2026-12-29T05:26:27.514465+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "8327b5c4-982b-4b42-a9c5-99dd40cf5d47",
+      "name": "QA Brain Spinka",
+      "email": "delivered+sq42-686ddfbc@resend.dev",
+      "company": "Kris - Mohr",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "5f46e31d-5d42-4fa4-a0a0-93fe0744f17b",
+        "description": "QA service MMuJd6",
+        "quantity": 8,
+        "unit_price": 487,
+        "subtotal": 3896
+      },
+      {
+        "id": "c103602a-eb93-4478-87e4-38279a3d883f",
+        "description": "QA support 6YvpRm",
+        "quantity": 6,
+        "unit_price": 138,
+        "subtotal": 828
+      }
+    ]
+  }
+}

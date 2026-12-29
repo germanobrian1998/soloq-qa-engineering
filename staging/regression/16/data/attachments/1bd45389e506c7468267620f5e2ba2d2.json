@@ -1,0 +1,17 @@
+{
+  "clientId": "20cf2871-5ae4-4fc4-ab12-1cca2263da49",
+  "dueDate": "2027-01-28",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service CrCWrf",
+      "quantity": 1,
+      "unitPrice": 376
+    },
+    {
+      "description": "QA support PdPB7P",
+      "quantity": 7,
+      "unitPrice": 98
+    }
+  ]
+}

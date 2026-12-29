@@ -1,0 +1,18 @@
+{
+  "clientId": "4f68fbc5-1111-41b3-a2f4-55c1757c728a",
+  "dueDate": "2027-01-05",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service 60dbX6",
+      "quantity": 10,
+      "unitPrice": 290
+    },
+    {
+      "description": "QA support SqoJDF",
+      "quantity": 5,
+      "unitPrice": 349
+    }
+  ],
+  "invoiceNumber": "SQ393-e2dfc656-B"
+}

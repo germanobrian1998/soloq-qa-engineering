@@ -1,0 +1,69 @@
+{
+  "data": {
+    "id": "17264045-78e2-442f-b487-a710aa02a5e8",
+    "invoice_number": "INV-2026-0434",
+    "issue_date": "2026-12-29",
+    "due_date": "2027-01-18",
+    "status": "draft",
+    "notes": null,
+    "terms": null,
+    "subtotal": 3858,
+    "discount_type": null,
+    "discount_value": 0,
+    "tax_rate": 21,
+    "tax_amount": 810.18,
+    "total": 4668.18,
+    "currency": "USD",
+    "client": {
+      "id": "1b0c2ce9-86aa-469a-a77e-14a7b7f14af6",
+      "name": "QA Elyse Casper",
+      "email": "qa.client.ivory.kc7463@example.com",
+      "phone": null,
+      "tax_id": null,
+      "address": null,
+      "company": "Auer - Kshlerin"
+    },
+    "items": [
+      {
+        "id": "fb065254-b056-4a43-9ef3-0a05dd72f6e1",
+        "description": "QA service M6Rf2M",
+        "quantity": 9,
+        "unit_price": 382,
+        "subtotal": 3438
+      },
+      {
+        "id": "4d66e741-6b4a-4fa3-a516-2e8806375c93",
+        "description": "QA support TJ7zUw",
+        "quantity": 5,
+        "unit_price": 84,
+        "subtotal": 420
+      }
+    ],
+    "business_profile": {
+      "business_name": "SoloQ QA Automation",
+      "contact_email": "***",
+      "contact_phone": null,
+      "address": null,
+      "tax_id": null,
+      "logo_url": null,
+      "default_terms": null
+    },
+    "payment_methods": [
+      {
+        "type": "bank_transfer",
+        "label": "Bank transfer",
+        "value": "{\"bank_name\":\"QA Bank\",\"account_number\":\"ES9121000418450200051332\",\"clabe\":\"\",\"cbu\":\"\"}"
+      },
+      {
+        "type": "paypal",
+        "label": "<script>x</script>",
+        "value": "{\"email\":\"brian@example.com\"}"
+      },
+      {
+        "type": "bank_transfer",
+        "label": "Third method",
+        "value": "{\"bank_name\":\"QA Bank 3\",\"account_number\":\"ABC123456\",\"clabe\":\"\",\"cbu\":\"\"}"
+      }
+    ]
+  }
+}

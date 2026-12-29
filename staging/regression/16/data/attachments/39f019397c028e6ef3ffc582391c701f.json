@@ -1,0 +1,41 @@
+{
+  "data": [
+    {
+      "id": "b3b702d4-c23a-40fe-a9da-192e6114f885",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "cd079f14-94a6-4ed4-b531-9fd015cad8de",
+      "invoice_number": "SQ447-68ac1caf-A",
+      "issue_date": "2026-12-29",
+      "due_date": "2027-01-03",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 489,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 21,
+      "tax_amount": 102.69,
+      "total": 591.69,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-29T05:24:38.175416+00:00",
+      "updated_at": "2026-12-29T05:24:38.21386+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "cd079f14-94a6-4ed4-b531-9fd015cad8de",
+        "name": "QA Rosemary Daniel",
+        "email": "qa.client.natalia.z0do84@example.com",
+        "tax_id": null,
+        "company": "Skiles, Bernhard and Johnson"
+      }
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "limit": 20,
+    "total": 1,
+    "totalPages": 1
+  }
+}

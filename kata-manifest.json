@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-26T16:19:28.094Z",
+  "generatedAt": "2026-12-29T15:28:07.962Z",
   "components": {
     "api": [
       {
@@ -26,14 +26,24 @@
         "relativePath": "tests/components/api/ClientsApi.ts",
         "atcs": [
           {
+            "id": "SQ-490",
+            "method": "rejectHistoryOfForeignClient",
+            "line": 78
+          },
+          {
+            "id": "SQ-491",
+            "method": "rejectHistoryWithoutSession",
+            "line": 91
+          },
+          {
             "id": "SQ-9021",
             "method": "createClientSuccessfully",
-            "line": 35
+            "line": 51
           },
           {
             "id": "SQ-9022",
             "method": "getClientSuccessfully",
-            "line": 52
+            "line": 68
           }
         ]
       },
@@ -178,7 +188,7 @@
   ],
   "summary": {
     "totalComponents": 6,
-    "totalATCs": 23,
+    "totalATCs": 25,
     "apiComponents": 3,
     "uiComponents": 3,
     "stepsModules": 1

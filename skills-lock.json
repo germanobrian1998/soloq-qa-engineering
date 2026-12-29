@@ -29,8 +29,8 @@
       "sourceType": "github"
     },
     "resend-cli": {
-      "commit": "d662bf09883db8d38bfe3c1edd6ea15aca842fc1",
-      "computedHash": "114e4761a25733f451f433972e624e395dc5db2b3b01b3b8af940ffc3ac8f59e",
+      "commit": "cf55671722e130d74afe5166d222095007eb02c8",
+      "computedHash": "dc2b7cc338a54bc2c0eca8a300971d302599dedd1a0a1f53361702678d538003",
       "skillPath": "skills/resend-cli/SKILL.md",
       "source": "resend/resend-skills",
       "sourceType": "github"

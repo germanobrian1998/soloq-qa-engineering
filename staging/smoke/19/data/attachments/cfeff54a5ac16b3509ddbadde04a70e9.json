@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "bde7b18e-4030-4569-8c6c-14d33bd70b8c",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "93536be8-10b5-47fa-849b-94268f7ea556",
+    "invoice_number": "SQ371-d0b998d5-A",
+    "issue_date": "2026-12-30",
+    "due_date": "2027-01-09",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1000,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 0,
+    "tax_amount": 0,
+    "total": 1000,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-30T09:06:00.774361+00:00",
+    "updated_at": "2026-12-30T09:06:00.774361+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "93536be8-10b5-47fa-849b-94268f7ea556",
+      "name": "QA Maybell Barton",
+      "email": "qa.client.harvey.pzkrax@example.com",
+      "company": "Crona-Gutkowski - Von",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "bdebe007-465f-4379-bb27-2ab1e71eb500",
+        "description": "QA draft A",
+        "quantity": 1,
+        "unit_price": 1000,
+        "subtotal": 1000
+      }
+    ]
+  }
+}

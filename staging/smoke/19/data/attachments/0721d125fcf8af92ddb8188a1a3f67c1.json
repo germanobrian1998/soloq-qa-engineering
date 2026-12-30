@@ -1,0 +1,69 @@
+{
+  "data": {
+    "id": "af46179b-ec23-405e-85a9-a4bf4e58226f",
+    "invoice_number": "INV-2026-0470",
+    "issue_date": "2026-12-30",
+    "due_date": "2027-01-29",
+    "status": "sent",
+    "notes": null,
+    "terms": null,
+    "subtotal": 3677,
+    "discount_type": null,
+    "discount_value": 0,
+    "tax_rate": 21,
+    "tax_amount": 772.17,
+    "total": 4449.17,
+    "currency": "USD",
+    "client": {
+      "id": "5348f7b0-37d3-41cb-9c25-2e2fdbf5f057",
+      "name": "QA Gail Klein",
+      "email": "delivered+sq42-94afba7c@resend.dev",
+      "phone": null,
+      "tax_id": null,
+      "address": null,
+      "company": "Botsford - Feil"
+    },
+    "items": [
+      {
+        "id": "c3de5ec9-b522-4ce8-963a-c080513d6aae",
+        "description": "QA service L4T51T",
+        "quantity": 9,
+        "unit_price": 321,
+        "subtotal": 2889
+      },
+      {
+        "id": "5fe203e4-0e89-497d-b8b7-4727caf35043",
+        "description": "QA support 9lRGDd",
+        "quantity": 4,
+        "unit_price": 197,
+        "subtotal": 788
+      }
+    ],
+    "business_profile": {
+      "business_name": "SoloQ QA Automation",
+      "contact_email": "***",
+      "contact_phone": null,
+      "address": null,
+      "tax_id": null,
+      "logo_url": null,
+      "default_terms": null
+    },
+    "payment_methods": [
+      {
+        "type": "bank_transfer",
+        "label": "Bank transfer",
+        "value": "{\"bank_name\":\"QA Bank\",\"account_number\":\"ES9121000418450200051332\",\"clabe\":\"\",\"cbu\":\"\"}"
+      },
+      {
+        "type": "paypal",
+        "label": "<script>x</script>",
+        "value": "{\"email\":\"brian@example.com\"}"
+      },
+      {
+        "type": "bank_transfer",
+        "label": "Third method",
+        "value": "{\"bank_name\":\"QA Bank 3\",\"account_number\":\"ABC123456\",\"clabe\":\"\",\"cbu\":\"\"}"
+      }
+    ]
+  }
+}

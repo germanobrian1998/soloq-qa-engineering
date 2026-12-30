@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "0e638fc1-0cc6-4211-b2fd-ec03feb03fc8",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "024c71cd-ce64-4d9f-868f-00d2dc70f271",
+    "invoice_number": "SQ371-93cd6528-B",
+    "issue_date": "2026-12-30",
+    "due_date": "2027-01-29",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 50,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 0,
+    "tax_amount": 0,
+    "total": 50,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-30T09:06:14.515102+00:00",
+    "updated_at": "2026-12-30T09:06:14.515102+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "024c71cd-ce64-4d9f-868f-00d2dc70f271",
+      "name": "QA Annabel Hane",
+      "email": "qa.client.dee.six1hn@example.com",
+      "company": "Sanford LLC",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "e7448b01-8841-449a-ae6a-0aa8e7290aa4",
+        "description": "QA draft B",
+        "quantity": 1,
+        "unit_price": 50,
+        "subtotal": 50
+      }
+    ]
+  }
+}

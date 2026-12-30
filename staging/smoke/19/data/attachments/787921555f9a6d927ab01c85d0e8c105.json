@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "42b4cd97-770c-4243-8319-a08e0968ce3d",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Lorenz Gleichner",
+    "email": "qa.client.charley.p0rjaw@example.com",
+    "company": "Hilpert, Pagac and Tromp",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-30T09:06:20.711743+00:00",
+    "updated_at": "2026-12-30T09:06:20.711743+00:00",
+    "deleted_at": null
+  }
+}

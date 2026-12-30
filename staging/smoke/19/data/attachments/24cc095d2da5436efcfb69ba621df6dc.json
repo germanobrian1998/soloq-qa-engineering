@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "fa78183e-4141-4046-83fd-21e97ad1426d",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Rogers Krajcik",
+    "email": "qa.client.georgianna.df0asq@example.com",
+    "company": "Wolff - Mitchell",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-30T09:05:53.363715+00:00",
+    "updated_at": "2026-12-30T09:05:53.363715+00:00",
+    "deleted_at": null
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "data": [
+    {
+      "id": "6e201b9b-174a-406a-bcaf-0997f139d531",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "c46f5537-5ad9-40ba-80a4-4b521808ddca",
+      "invoice_number": "SQ371-76d52a76-D",
+      "issue_date": "2026-12-30",
+      "due_date": "2027-01-19",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 50,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 50,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-30T09:06:08.852838+00:00",
+      "updated_at": "2026-12-30T09:06:08.885854+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "c46f5537-5ad9-40ba-80a4-4b521808ddca",
+        "name": "QA Esta Kihn",
+        "email": "qa.client.jeanne.wlftw4@example.com",
+        "tax_id": null,
+        "company": "Strosin - Feest"
+      }
+    },
+    {
+      "id": "d14252a6-d383-45c7-beee-9be49f18f584",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "c46f5537-5ad9-40ba-80a4-4b521808ddca",
+      "invoice_number": "SQ371-76d52a76-C",
+      "issue_date": "2026-12-30",
+      "due_date": "2027-01-19",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 99.99,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 99.99,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-30T09:06:08.447522+00:00",
+      "updated_at": "2026-12-30T09:06:08.48461+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "c46f5537-5ad9-40ba-80a4-4b521808ddca",
+        "name": "QA Esta Kihn",
+        "email": "qa.client.jeanne.wlftw4@example.com",
+        "tax_id": null,
+        "company": "Strosin - Feest"
+      }
+    }
+  ],
+  "pagination": {
+    "page": 2,
+    "limit": 2,
+    "total": 6,
+    "totalPages": 3
+  }
+}

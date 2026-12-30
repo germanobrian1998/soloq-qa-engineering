@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "93536be8-10b5-47fa-849b-94268f7ea556",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Maybell Barton",
+    "email": "qa.client.harvey.pzkrax@example.com",
+    "company": "Crona-Gutkowski - Von",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-30T09:06:00.452253+00:00",
+    "updated_at": "2026-12-30T09:06:00.452253+00:00",
+    "deleted_at": null
+  }
+}

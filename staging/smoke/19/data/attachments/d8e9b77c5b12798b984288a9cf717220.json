@@ -1,0 +1,62 @@
+{
+  "data": {
+    "id": "fe3f4ecb-553d-49d7-a706-7de52c19ca95",
+    "invoice_number": "INV-2026-0469",
+    "issue_date": "2026-12-30",
+    "due_date": "2027-01-29",
+    "status": "sent",
+    "notes": null,
+    "terms": null,
+    "subtotal": 340,
+    "discount_type": null,
+    "discount_value": 0,
+    "tax_rate": 21,
+    "tax_amount": 71.4,
+    "total": 411.4,
+    "currency": "USD",
+    "client": {
+      "id": "6e80e2f2-eb11-4b54-a27b-11d05a90915d",
+      "name": "QA Ezekiel Leuschke",
+      "email": "delivered+sq42-98e482c4@resend.dev",
+      "phone": null,
+      "tax_id": null,
+      "address": null,
+      "company": "Kutch, Ullrich and Shanahan"
+    },
+    "items": [
+      {
+        "id": "5ece3bf0-58a8-4dd7-b5ac-84cba793c872",
+        "description": "QA service mZzWNy",
+        "quantity": 10,
+        "unit_price": 34,
+        "subtotal": 340
+      }
+    ],
+    "business_profile": {
+      "business_name": "SoloQ QA Automation",
+      "contact_email": "***",
+      "contact_phone": null,
+      "address": null,
+      "tax_id": null,
+      "logo_url": null,
+      "default_terms": null
+    },
+    "payment_methods": [
+      {
+        "type": "bank_transfer",
+        "label": "Bank transfer",
+        "value": "{\"bank_name\":\"QA Bank\",\"account_number\":\"ES9121000418450200051332\",\"clabe\":\"\",\"cbu\":\"\"}"
+      },
+      {
+        "type": "paypal",
+        "label": "<script>x</script>",
+        "value": "{\"email\":\"brian@example.com\"}"
+      },
+      {
+        "type": "bank_transfer",
+        "label": "Third method",
+        "value": "{\"bank_name\":\"QA Bank 3\",\"account_number\":\"ABC123456\",\"clabe\":\"\",\"cbu\":\"\"}"
+      }
+    ]
+  }
+}

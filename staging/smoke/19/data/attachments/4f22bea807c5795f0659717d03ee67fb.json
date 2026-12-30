@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "fe3f4ecb-553d-49d7-a706-7de52c19ca95",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "6e80e2f2-eb11-4b54-a27b-11d05a90915d",
+    "invoice_number": "INV-2026-0469",
+    "issue_date": "2026-12-30",
+    "due_date": "2027-01-29",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 340,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 71.4,
+    "total": 411.4,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-30T09:05:47.010557+00:00",
+    "updated_at": "2026-12-30T09:05:47.010557+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "6e80e2f2-eb11-4b54-a27b-11d05a90915d",
+      "name": "QA Ezekiel Leuschke",
+      "email": "delivered+sq42-98e482c4@resend.dev",
+      "company": "Kutch, Ullrich and Shanahan",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "5ece3bf0-58a8-4dd7-b5ac-84cba793c872",
+        "description": "QA service mZzWNy",
+        "quantity": 10,
+        "unit_price": 34,
+        "subtotal": 340
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "60bca761-0a0a-4ecb-8322-6d1091a56ab8",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "e79fc98a-7c7f-4b16-b4c6-3667f58e83ad",
+    "invoice_number": "INV-2026-0469",
+    "issue_date": "2026-12-30",
+    "due_date": "2027-01-29",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 4000,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 840,
+    "total": 4840,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-30T09:05:44.263155+00:00",
+    "updated_at": "2026-12-30T09:05:44.263155+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "e79fc98a-7c7f-4b16-b4c6-3667f58e83ad",
+      "name": "QA Edgar Metz-Cole",
+      "email": "delivered+sq42-de55e0c3@resend.dev",
+      "company": "Berge Group",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "716ac26d-0904-46c6-8885-fe101461f1c3",
+        "description": "QA service vAUil3",
+        "quantity": 10,
+        "unit_price": 190,
+        "subtotal": 1900
+      },
+      {
+        "id": "67a5c8a2-a8fa-47a9-aa5b-8a580750c5f1",
+        "description": "QA support ihHTw3",
+        "quantity": 10,
+        "unit_price": 210,
+        "subtotal": 2100
+      }
+    ]
+  }
+}

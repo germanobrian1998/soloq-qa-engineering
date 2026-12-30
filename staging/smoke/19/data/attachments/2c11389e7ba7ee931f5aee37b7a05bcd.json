@@ -1,0 +1,17 @@
+{
+  "clientId": "5348f7b0-37d3-41cb-9c25-2e2fdbf5f057",
+  "dueDate": "2027-01-29",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service L4T51T",
+      "quantity": 9,
+      "unitPrice": 321
+    },
+    {
+      "description": "QA support 9lRGDd",
+      "quantity": 4,
+      "unitPrice": 197
+    }
+  ]
+}

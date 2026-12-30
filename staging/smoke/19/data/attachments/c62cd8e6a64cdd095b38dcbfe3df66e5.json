@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "024c71cd-ce64-4d9f-868f-00d2dc70f271",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Annabel Hane",
+    "email": "qa.client.dee.six1hn@example.com",
+    "company": "Sanford LLC",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-30T09:06:13.83419+00:00",
+    "updated_at": "2026-12-30T09:06:13.83419+00:00",
+    "deleted_at": null
+  }
+}

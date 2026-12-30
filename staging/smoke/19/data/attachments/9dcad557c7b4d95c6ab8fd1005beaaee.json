@@ -1,0 +1,17 @@
+{
+  "clientId": "e79fc98a-7c7f-4b16-b4c6-3667f58e83ad",
+  "dueDate": "2027-01-29",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service vAUil3",
+      "quantity": 10,
+      "unitPrice": 190
+    },
+    {
+      "description": "QA support ihHTw3",
+      "quantity": 10,
+      "unitPrice": 210
+    }
+  ]
+}

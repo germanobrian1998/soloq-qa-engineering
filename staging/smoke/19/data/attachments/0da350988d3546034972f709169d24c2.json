@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "6e80e2f2-eb11-4b54-a27b-11d05a90915d",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Ezekiel Leuschke",
+    "email": "delivered+sq42-98e482c4@resend.dev",
+    "company": "Kutch, Ullrich and Shanahan",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-30T09:05:46.492901+00:00",
+    "updated_at": "2026-12-30T09:05:46.492901+00:00",
+    "deleted_at": null
+  }
+}

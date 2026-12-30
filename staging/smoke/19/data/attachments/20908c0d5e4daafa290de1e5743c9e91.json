@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "5348f7b0-37d3-41cb-9c25-2e2fdbf5f057",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Gail Klein",
+    "email": "delivered+sq42-94afba7c@resend.dev",
+    "company": "Botsford - Feil",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-30T09:05:49.793384+00:00",
+    "updated_at": "2026-12-30T09:05:49.793384+00:00",
+    "deleted_at": null
+  }
+}

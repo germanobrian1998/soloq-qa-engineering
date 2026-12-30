@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "f88e9dec-9e3b-47b8-baa4-f61f0d261303",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "fa78183e-4141-4046-83fd-21e97ad1426d",
+    "invoice_number": "SQ371-4a4b2622-E",
+    "issue_date": "2026-12-30",
+    "due_date": "2027-01-04",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 9,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 0,
+    "tax_amount": 0,
+    "total": 9,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-30T09:05:55.401309+00:00",
+    "updated_at": "2026-12-30T09:05:55.401309+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "fa78183e-4141-4046-83fd-21e97ad1426d",
+      "name": "QA Rogers Krajcik",
+      "email": "qa.client.georgianna.df0asq@example.com",
+      "company": "Wolff - Mitchell",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "0f85a65d-6b50-4657-8a55-60da8f292f5d",
+        "description": "QA draft E",
+        "quantity": 1,
+        "unit_price": 9,
+        "subtotal": 9
+      }
+    ]
+  }
+}

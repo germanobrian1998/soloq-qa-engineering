@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "c46f5537-5ad9-40ba-80a4-4b521808ddca",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Esta Kihn",
+    "email": "qa.client.jeanne.wlftw4@example.com",
+    "company": "Strosin - Feest",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-30T09:06:07.297715+00:00",
+    "updated_at": "2026-12-30T09:06:07.297715+00:00",
+    "deleted_at": null
+  }
+}

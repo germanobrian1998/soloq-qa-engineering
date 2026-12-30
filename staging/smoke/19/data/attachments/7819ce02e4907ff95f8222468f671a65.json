@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "e79fc98a-7c7f-4b16-b4c6-3667f58e83ad",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Edgar Metz-Cole",
+    "email": "delivered+sq42-de55e0c3@resend.dev",
+    "company": "Berge Group",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-30T09:05:43.666316+00:00",
+    "updated_at": "2026-12-30T09:05:43.666316+00:00",
+    "deleted_at": null
+  }
+}

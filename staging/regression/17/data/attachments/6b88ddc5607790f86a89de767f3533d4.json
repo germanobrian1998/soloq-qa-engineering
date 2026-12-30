@@ -1,0 +1,17 @@
+{
+  "clientId": "8c0a8fb0-a731-4de5-ae3f-7f54b97636d2",
+  "dueDate": "2027-01-15",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service zpWrZg",
+      "quantity": 4,
+      "unitPrice": 153
+    },
+    {
+      "description": "QA support Br2NPd",
+      "quantity": 7,
+      "unitPrice": 98
+    }
+  ]
+}

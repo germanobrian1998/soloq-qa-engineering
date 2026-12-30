@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "43a4105f-3384-4788-a0b9-ba151ecdae20",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Kale Kessler-Abernathy",
+    "email": "qa.client.sean.xqxip8@example.com",
+    "company": "Conroy Group",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-30T04:20:49.93942+00:00",
+    "updated_at": "2026-12-30T04:20:49.93942+00:00",
+    "deleted_at": null
+  }
+}

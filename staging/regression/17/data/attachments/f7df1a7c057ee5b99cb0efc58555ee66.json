@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "246100c0-b66f-4655-bc0e-8f246962e5c3",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "68e1404a-fd9a-41d5-873c-75ddaaf1ff18",
+    "invoice_number": "INV-2026-0460",
+    "issue_date": "2026-12-30",
+    "due_date": "2027-01-29",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 775,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 162.75,
+    "total": 937.75,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-30T04:20:03.790351+00:00",
+    "updated_at": "2026-12-30T04:20:03.790351+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "68e1404a-fd9a-41d5-873c-75ddaaf1ff18",
+      "name": "QA Dexter Jacobson",
+      "email": "delivered+sq42-c52382ea@resend.dev",
+      "company": "Leannon LLC",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "f891473e-d962-4391-a8d6-479cdbc04539",
+        "description": "QA service 0ZgnuC",
+        "quantity": 1,
+        "unit_price": 430,
+        "subtotal": 430
+      },
+      {
+        "id": "c0f4a379-4d65-41d2-ba23-f1889344d1f9",
+        "description": "QA support 6q5an5",
+        "quantity": 5,
+        "unit_price": 69,
+        "subtotal": 345
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "clientId": "d2178329-9cfa-44e2-951c-4726dc3c994c",
+  "dueDate": "2027-01-29",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service 9Hf5v6",
+      "quantity": 7,
+      "unitPrice": 20
+    },
+    {
+      "description": "QA support b3BrUI",
+      "quantity": 5,
+      "unitPrice": 191
+    }
+  ]
+}

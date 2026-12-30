@@ -1,0 +1,17 @@
+{
+  "clientId": "68e1404a-fd9a-41d5-873c-75ddaaf1ff18",
+  "dueDate": "2027-01-29",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service 0ZgnuC",
+      "quantity": 1,
+      "unitPrice": 430
+    },
+    {
+      "description": "QA support 6q5an5",
+      "quantity": 5,
+      "unitPrice": 69
+    }
+  ]
+}

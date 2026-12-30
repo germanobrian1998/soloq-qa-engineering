@@ -1,0 +1,12 @@
+{
+  "clientId": "dd8ed288-652e-42f4-801a-c1729f7d73a3",
+  "dueDate": "2027-01-29",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service DteWNg",
+      "quantity": 8,
+      "unitPrice": 49
+    }
+  ]
+}

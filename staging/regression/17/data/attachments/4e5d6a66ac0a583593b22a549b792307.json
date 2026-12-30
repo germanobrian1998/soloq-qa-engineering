@@ -1,0 +1,18 @@
+{
+  "clientId": "5844343f-87ee-46bd-a057-167617f188c9",
+  "dueDate": "2026-12-30",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service wG24vg",
+      "quantity": 7,
+      "unitPrice": 95
+    },
+    {
+      "description": "QA support mfmPCw",
+      "quantity": 4,
+      "unitPrice": 174
+    }
+  ],
+  "invoiceNumber": "SQ351-68536590"
+}

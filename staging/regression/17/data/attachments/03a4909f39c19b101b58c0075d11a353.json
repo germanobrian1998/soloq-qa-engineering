@@ -1,0 +1,12 @@
+{
+  "clientId": "1d6da763-f7f4-495e-9bb4-6dc5953ed56a",
+  "dueDate": "2027-01-29",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service TAontH",
+      "quantity": 4,
+      "unitPrice": 27
+    }
+  ]
+}

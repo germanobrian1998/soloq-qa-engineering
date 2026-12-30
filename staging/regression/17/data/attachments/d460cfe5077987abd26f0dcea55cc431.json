@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "4dc91fc1-1ca6-421f-babc-dce6a374cd35",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "38d52415-2caa-4a91-9435-fdee33eb52af",
+    "invoice_number": "SQ371-020beab2-D",
+    "issue_date": "2026-12-30",
+    "due_date": "2027-01-19",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 50,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 0,
+    "tax_amount": 0,
+    "total": 50,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-30T04:20:42.359252+00:00",
+    "updated_at": "2026-12-30T04:20:42.359252+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "38d52415-2caa-4a91-9435-fdee33eb52af",
+      "name": "QA Bridget Bogisich",
+      "email": "qa.client.darius.fzf8ia@example.com",
+      "company": "Collins, McGlynn and Lebsack",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "1b679408-6104-4025-bc9b-97a7eeb2bf67",
+        "description": "QA draft D",
+        "quantity": 1,
+        "unit_price": 50,
+        "subtotal": 50
+      }
+    ]
+  }
+}

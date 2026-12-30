@@ -1,0 +1,18 @@
+{
+  "clientId": "2e589a30-dc49-4912-bac1-2fd77b62f3c2",
+  "dueDate": "2027-01-21",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service 2tKEBt",
+      "quantity": 5,
+      "unitPrice": 69
+    },
+    {
+      "description": "QA support kdwgAd",
+      "quantity": 7,
+      "unitPrice": 134
+    }
+  ],
+  "invoiceNumber": "SQ393-10635d31-B"
+}

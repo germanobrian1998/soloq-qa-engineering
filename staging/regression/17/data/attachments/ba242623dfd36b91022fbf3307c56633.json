@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "76cfb616-6fd1-48cf-bb59-8b972eb9b5a6",
+    "user_id": "10bada17-b432-42d7-b66f-e4f8a1e0e704",
+    "name": "QA Sunny Carter",
+    "email": "qa.client.aisha.mo8blr@example.com",
+    "company": "Adams, Pagac and Renner",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-30T04:20:00.245508+00:00",
+    "updated_at": "2026-12-30T04:20:00.245508+00:00",
+    "deleted_at": null
+  }
+}

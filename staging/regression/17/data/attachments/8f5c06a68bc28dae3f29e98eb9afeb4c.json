@@ -1,0 +1,17 @@
+{
+  "clientId": "ca4352d6-e76f-4a90-86ff-048307a927a9",
+  "dueDate": "2027-01-29",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service m2C2Mt",
+      "quantity": 5,
+      "unitPrice": 481
+    },
+    {
+      "description": "QA support iMERcj",
+      "quantity": 5,
+      "unitPrice": 241
+    }
+  ]
+}

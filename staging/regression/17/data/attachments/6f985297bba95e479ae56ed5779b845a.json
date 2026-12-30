@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "5cc8be89-9a0e-4ea8-9512-52421c98cccc",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "00c1de7a-98d4-43c4-a6cd-083ee0c10822",
+    "invoice_number": "INV-2026-0467",
+    "issue_date": "2026-12-30",
+    "due_date": "2027-01-29",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 2435,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 511.35,
+    "total": 2946.35,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-30T04:21:46.118202+00:00",
+    "updated_at": "2026-12-30T04:21:46.118202+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "00c1de7a-98d4-43c4-a6cd-083ee0c10822",
+      "name": "QA Louise Walter-Jast",
+      "email": "qa.client.dalton.yq6ab7@example.com",
+      "company": "Schamberger - Bernier",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "8a1aa7ac-beb9-4602-b346-0f53f5f4ede4",
+        "description": "QA service liikFW",
+        "quantity": 5,
+        "unit_price": 487,
+        "subtotal": 2435
+      }
+    ]
+  }
+}

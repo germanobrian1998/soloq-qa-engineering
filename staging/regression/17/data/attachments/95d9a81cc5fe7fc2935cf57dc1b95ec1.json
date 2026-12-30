@@ -1,0 +1,72 @@
+{
+  "data": [
+    {
+      "id": "a4b22300-204a-4d59-b73b-e9db99230bb8",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "43a4105f-3384-4788-a0b9-ba151ecdae20",
+      "invoice_number": "SQ371-175964ef-B",
+      "issue_date": "2026-12-30",
+      "due_date": "2027-01-29",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 50,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 50,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-30T04:20:50.383031+00:00",
+      "updated_at": "2026-12-30T04:20:50.418557+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "43a4105f-3384-4788-a0b9-ba151ecdae20",
+        "name": "QA Kale Kessler-Abernathy",
+        "email": "qa.client.sean.xqxip8@example.com",
+        "tax_id": null,
+        "company": "Conroy Group"
+      }
+    },
+    {
+      "id": "9da9851f-e27e-4bee-aa88-448e0f3a672f",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "43a4105f-3384-4788-a0b9-ba151ecdae20",
+      "invoice_number": "SQ371-175964ef-F",
+      "issue_date": "2026-12-30",
+      "due_date": "2027-01-19",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 100,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 100,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-30T04:20:51.410918+00:00",
+      "updated_at": "2026-12-30T04:20:51.444868+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "43a4105f-3384-4788-a0b9-ba151ecdae20",
+        "name": "QA Kale Kessler-Abernathy",
+        "email": "qa.client.sean.xqxip8@example.com",
+        "tax_id": null,
+        "company": "Conroy Group"
+      }
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "limit": 2,
+    "total": 6,
+    "totalPages": 3
+  }
+}

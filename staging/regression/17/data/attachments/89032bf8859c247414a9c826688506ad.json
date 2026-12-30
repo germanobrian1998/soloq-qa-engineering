@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "75cd0b2c-8e46-4bda-9c09-b8aaa631e609",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Westley Bahringer",
+    "email": "qa.client.timmy.exdzac@example.com",
+    "company": "Russel - Gislason",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-30T04:20:30.703494+00:00",
+    "updated_at": "2026-12-30T04:20:30.703494+00:00",
+    "deleted_at": null
+  }
+}

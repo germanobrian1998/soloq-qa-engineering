@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "dd8ed288-652e-42f4-801a-c1729f7d73a3",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Miss Estella Nader",
+    "email": "qa.client.abigayle.wavria@example.com",
+    "company": "Grimes Inc",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-30T04:21:58.476696+00:00",
+    "updated_at": "2026-12-30T04:21:58.476696+00:00",
+    "deleted_at": null
+  }
+}

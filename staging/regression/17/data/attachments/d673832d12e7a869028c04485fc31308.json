@@ -1,0 +1,13 @@
+{
+  "data": {
+    "id": "cb68ee02-28ec-4616-91f0-49dafc9aa248",
+    "invoice_id": "8df25182-995e-4930-a961-6d13b48024d6",
+    "payment_method": "cash",
+    "amount_received": 1324.95,
+    "payment_date": "2026-12-30",
+    "reference": null,
+    "notes": null,
+    "created_at": "2026-12-30T04:20:24.287748+00:00",
+    "deleted_at": null
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "clientId": "edf575c0-1276-484d-aa7c-679e1476b584",
+  "dueDate": "2027-01-29",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service LeN7hn",
+      "quantity": 10,
+      "unitPrice": 50
+    }
+  ]
+}

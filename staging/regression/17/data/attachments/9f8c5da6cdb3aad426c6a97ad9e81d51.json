@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "c58c8dd4-ecf6-433d-82df-a37aaba550a8",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "4cc5fc1d-a353-4083-8a2d-5b8bb9fa611b",
+    "invoice_number": "INV-2026-0463",
+    "issue_date": "2026-12-30",
+    "due_date": "2027-01-29",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 2359,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 495.39,
+    "total": 2854.39,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-30T04:20:18.58192+00:00",
+    "updated_at": "2026-12-30T04:20:18.58192+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "4cc5fc1d-a353-4083-8a2d-5b8bb9fa611b",
+      "name": "QA Isabel Reichel",
+      "email": "qa.client.amely.hoyajp@example.com",
+      "company": "Torphy - Swift",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "4f32cae2-ec53-47d2-8920-bfa1fe75204c",
+        "description": "QA service qReKTg",
+        "quantity": 7,
+        "unit_price": 337,
+        "subtotal": 2359
+      }
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "error": "El cliente fue eliminado, no se puede enviar la factura",
+  "code": "CLIENT_DELETED"
+}

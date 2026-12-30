@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "f8655a37-e0b7-4a8f-af3a-50f16cf390b0",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "b28372d4-c978-403f-b4bc-139057a3308a",
+    "invoice_number": "SQ393-88c4d304-A",
+    "issue_date": "2026-12-30",
+    "due_date": "2027-01-19",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1711,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 359.31,
+    "total": 2070.31,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-30T04:20:33.876499+00:00",
+    "updated_at": "2026-12-30T04:20:33.876499+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "b28372d4-c978-403f-b4bc-139057a3308a",
+      "name": "QA Urban Sporer",
+      "email": "qa.client.walter.gydm3t@example.com",
+      "company": "Oberbrunner, Schoen and Kohler",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "12eb8734-6e64-41d6-b09e-d661f970fae3",
+        "description": "QA service uwLDfE",
+        "quantity": 1,
+        "unit_price": 298,
+        "subtotal": 298
+      },
+      {
+        "id": "0e429d45-7762-4637-917a-268cd34299ea",
+        "description": "QA support YpGu4x",
+        "quantity": 3,
+        "unit_price": 471,
+        "subtotal": 1413
+      }
+    ]
+  }
+}

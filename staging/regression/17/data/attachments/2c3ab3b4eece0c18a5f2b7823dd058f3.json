@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "0e124b1c-581e-41be-a395-95cf977dea99",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "fb817094-e8af-4e26-8b3a-083f4a803fdb",
+    "invoice_number": "SQ371-23f85e19-C",
+    "issue_date": "2026-12-30",
+    "due_date": "2027-01-19",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 99.99,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 0,
+    "tax_amount": 0,
+    "total": 99.99,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-30T04:20:46.338481+00:00",
+    "updated_at": "2026-12-30T04:20:46.338481+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "fb817094-e8af-4e26-8b3a-083f4a803fdb",
+      "name": "QA Name Legros",
+      "email": "qa.client.marisol.xnhzzy@example.com",
+      "company": "Stamm LLC",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "fdb07321-3275-4d9e-9c84-5029505f5fb8",
+        "description": "QA draft C",
+        "quantity": 1,
+        "unit_price": 99.99,
+        "subtotal": 99.99
+      }
+    ]
+  }
+}

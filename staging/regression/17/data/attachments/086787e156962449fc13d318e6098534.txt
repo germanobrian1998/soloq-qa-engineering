@@ -1,0 +1,16 @@
+
+============================================================
+KATA Architecture - Global Teardown
+============================================================
+
+ATC Coverage:
+   20 unique ATC tracked (139 total executions)
+   ✅ Passed: 20 | ❌ Failed: 0 | ⏭️ Skipped: 0
+
+[SKIP] TMS sync is OFF — these results were NOT written back to the TMS. Set AUTO_SYNC=true to enable it, then run `bun run test:sync` after the suite.
+       Then set STP_EXECUTION_KEY to the RTR (the Test Execution for this regression run, linked to the RTP) or, at sprint close, to the STR; otherwise a new Execution is minted per run (set RTP_KEY so it is at least plan-linked).
+
+============================================================
+[OK] Global teardown complete
+============================================================
+

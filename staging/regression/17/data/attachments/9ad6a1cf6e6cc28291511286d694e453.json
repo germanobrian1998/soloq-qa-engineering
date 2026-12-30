@@ -1,0 +1,17 @@
+{
+  "clientId": "6612b08c-d8e6-4af4-8048-3c11e3ff978d",
+  "dueDate": "2027-01-29",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service NptrGB",
+      "quantity": 6,
+      "unitPrice": 298
+    },
+    {
+      "description": "QA support 18XbEQ",
+      "quantity": 2,
+      "unitPrice": 209
+    }
+  ]
+}

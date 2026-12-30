@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "ad50bbaf-7c45-4e2a-8a08-5c9922944341",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Miss Latoya Lind",
+    "email": "qa.client.hunter.zqbhlr@example.com",
+    "company": "Howell - Botsford-Schaden",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-30T04:20:54.696467+00:00",
+    "updated_at": "2026-12-30T04:20:54.696467+00:00",
+    "deleted_at": null
+  }
+}

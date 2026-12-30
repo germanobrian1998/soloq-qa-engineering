@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "b0a2cdbe-98e9-49dc-8162-badf1ccf675a",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "dd8ed288-652e-42f4-801a-c1729f7d73a3",
+    "invoice_number": "INV-2026-0468",
+    "issue_date": "2026-12-30",
+    "due_date": "2027-01-29",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 392,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 82.32,
+    "total": 474.32,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-30T04:21:58.814791+00:00",
+    "updated_at": "2026-12-30T04:21:58.814791+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "dd8ed288-652e-42f4-801a-c1729f7d73a3",
+      "name": "QA Miss Estella Nader",
+      "email": "qa.client.abigayle.wavria@example.com",
+      "company": "Grimes Inc",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "a293ae6a-1749-427f-960c-a203c5cb1d60",
+        "description": "QA service DteWNg",
+        "quantity": 8,
+        "unit_price": 49,
+        "subtotal": 392
+      }
+    ]
+  }
+}

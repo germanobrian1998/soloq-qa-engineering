@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "8f9ac175-ee1d-4ab1-87e1-219a90b92b36",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "5844343f-87ee-46bd-a057-167617f188c9",
+    "invoice_number": "SQ351-68536590",
+    "issue_date": "2026-12-30",
+    "due_date": "2026-12-30",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1361,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 285.81,
+    "total": 1646.81,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-30T04:20:58.041007+00:00",
+    "updated_at": "2026-12-30T04:20:58.041007+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "5844343f-87ee-46bd-a057-167617f188c9",
+      "name": "QA German Hand",
+      "email": "qa.client.cade.rbwqmj@example.com",
+      "company": "Volkman Inc",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "a64a4320-f646-4324-a22e-7ba2a073f512",
+        "description": "QA service wG24vg",
+        "quantity": 7,
+        "unit_price": 95,
+        "subtotal": 665
+      },
+      {
+        "id": "56fa3eb5-ec26-4d78-9a70-f2a212cb4037",
+        "description": "QA support mfmPCw",
+        "quantity": 4,
+        "unit_price": 174,
+        "subtotal": 696
+      }
+    ]
+  }
+}

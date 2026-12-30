@@ -1,0 +1,18 @@
+{
+  "clientId": "2d187401-e174-41f4-a52f-31985416b2be",
+  "dueDate": "2027-01-15",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service VpcJA1",
+      "quantity": 9,
+      "unitPrice": 297
+    },
+    {
+      "description": "QA support ipTRhd",
+      "quantity": 4,
+      "unitPrice": 192
+    }
+  ],
+  "invoiceNumber": "SQ351-bd7c8471"
+}

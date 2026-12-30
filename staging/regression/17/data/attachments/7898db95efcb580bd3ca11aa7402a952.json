@@ -1,0 +1,18 @@
+{
+  "clientId": "76cfb616-6fd1-48cf-bb59-8b972eb9b5a6",
+  "dueDate": "2027-01-18",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service UNgkzH",
+      "quantity": 6,
+      "unitPrice": 399
+    },
+    {
+      "description": "QA support HDM4Y4",
+      "quantity": 2,
+      "unitPrice": 429
+    }
+  ],
+  "invoiceNumber": "SQ447-27aae9f1-B"
+}

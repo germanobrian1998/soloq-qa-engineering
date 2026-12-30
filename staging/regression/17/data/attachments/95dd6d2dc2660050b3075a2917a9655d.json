@@ -1,0 +1,18 @@
+{
+  "clientId": "ad50bbaf-7c45-4e2a-8a08-5c9922944341",
+  "dueDate": "2027-01-11",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service onVeI6",
+      "quantity": 2,
+      "unitPrice": 56
+    },
+    {
+      "description": "QA support tFPwBE",
+      "quantity": 8,
+      "unitPrice": 419
+    }
+  ],
+  "invoiceNumber": "SQ351-446eca6d"
+}

@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "ca4352d6-e76f-4a90-86ff-048307a927a9",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Jeremy Ward",
+    "email": "delivered+sq42-ced9acda@resend.dev",
+    "company": "Hartmann, Hudson and Hansen",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-30T04:21:52.47724+00:00",
+    "updated_at": "2026-12-30T04:21:52.47724+00:00",
+    "deleted_at": null
+  }
+}

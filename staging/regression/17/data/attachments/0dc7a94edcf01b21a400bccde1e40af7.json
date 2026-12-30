@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "41810de3-d7de-4d7a-a9c6-ea2dbd4cfe24",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "75cd0b2c-8e46-4bda-9c09-b8aaa631e609",
+    "invoice_number": "SQ393-10635d31-A",
+    "issue_date": "2026-12-30",
+    "due_date": "2027-01-12",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1085,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 227.85,
+    "total": 1312.85,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-30T04:20:30.926032+00:00",
+    "updated_at": "2026-12-30T04:20:30.926032+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "75cd0b2c-8e46-4bda-9c09-b8aaa631e609",
+      "name": "QA Westley Bahringer",
+      "email": "qa.client.timmy.exdzac@example.com",
+      "company": "Russel - Gislason",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "c1239981-ddcb-41a8-84b3-3a3e03401896",
+        "description": "QA service 3SYFXm",
+        "quantity": 4,
+        "unit_price": 159,
+        "subtotal": 636
+      },
+      {
+        "id": "9f2c2c52-f15c-468b-bef4-2f27dbdcfb7c",
+        "description": "QA support BaTvad",
+        "quantity": 1,
+        "unit_price": 449,
+        "subtotal": 449
+      }
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "data": {
+    "id": "bc845d7a-f58a-4bbe-ba88-672073de9544",
+    "invoice_number": "INV-2026-0462",
+    "issue_date": "2026-12-30",
+    "due_date": "2027-01-29",
+    "status": "sent",
+    "notes": null,
+    "terms": null,
+    "subtotal": 883,
+    "discount_type": null,
+    "discount_value": 0,
+    "tax_rate": 21,
+    "tax_amount": 185.43,
+    "total": 1068.43,
+    "currency": "USD",
+    "client": {
+      "id": "1c142797-2335-423f-bc13-034aafeaf8df",
+      "name": "QA Annabell Cruickshank",
+      "email": "delivered+sq42-baed1186@resend.dev",
+      "phone": null,
+      "tax_id": null,
+      "address": null,
+      "company": "Gleason, Ondricka and VonRueden"
+    },
+    "items": [
+      {
+        "id": "2177d749-2b9e-408b-8fc4-4ec44290f7da",
+        "description": "QA service gxqxHJ",
+        "quantity": 9,
+        "unit_price": 67,
+        "subtotal": 603
+      },
+      {
+        "id": "5145aeb9-1ae5-46ef-928f-502584975c44",
+        "description": "QA support nv6e5v",
+        "quantity": 1,
+        "unit_price": 280,
+        "subtotal": 280
+      }
+    ],
+    "business_profile": {
+      "business_name": "SoloQ QA Automation",
+      "contact_email": "***",
+      "contact_phone": null,
+      "address": null,
+      "tax_id": null,
+      "logo_url": null,
+      "default_terms": null
+    },
+    "payment_methods": [
+      {
+        "type": "bank_transfer",
+        "label": "Bank transfer",
+        "value": "{\"bank_name\":\"QA Bank\",\"account_number\":\"ES9121000418450200051332\",\"clabe\":\"\",\"cbu\":\"\"}"
+      },
+      {
+        "type": "paypal",
+        "label": "<script>x</script>",
+        "value": "{\"email\":\"brian@example.com\"}"
+      },
+      {
+        "type": "bank_transfer",
+        "label": "Third method",
+        "value": "{\"bank_name\":\"QA Bank 3\",\"account_number\":\"ABC123456\",\"clabe\":\"\",\"cbu\":\"\"}"
+      }
+    ]
+  }
+}

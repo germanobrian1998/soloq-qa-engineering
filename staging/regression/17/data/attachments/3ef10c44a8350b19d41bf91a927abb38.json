@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "320500e7-335f-4ad9-bf52-3eabc1bc0bc9",
+    "user_id": "10bada17-b432-42d7-b66f-e4f8a1e0e704",
+    "client_id": "bb999edd-c392-4fb1-899a-ad75bdad08a3",
+    "invoice_number": "SQ393-88c4d304-B",
+    "issue_date": "2026-12-30",
+    "due_date": "2027-01-18",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 4011,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 842.31,
+    "total": 4853.31,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-30T04:20:34.620882+00:00",
+    "updated_at": "2026-12-30T04:20:34.620882+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "bb999edd-c392-4fb1-899a-ad75bdad08a3",
+      "name": "QA Nadia Bauch",
+      "email": "qa.client.jamar.id8o2w@example.com",
+      "company": "Hills LLC",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "99fb3056-9e94-4603-94ce-f7ccc70db599",
+        "description": "QA service N61qep",
+        "quantity": 10,
+        "unit_price": 255,
+        "subtotal": 2550
+      },
+      {
+        "id": "c98abd48-af7c-489a-8c0a-edc2b7beb3df",
+        "description": "QA support fxv27N",
+        "quantity": 3,
+        "unit_price": 487,
+        "subtotal": 1461
+      }
+    ]
+  }
+}

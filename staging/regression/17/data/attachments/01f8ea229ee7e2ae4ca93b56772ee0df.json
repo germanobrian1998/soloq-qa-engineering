@@ -1,0 +1,18 @@
+{
+  "clientId": "bb999edd-c392-4fb1-899a-ad75bdad08a3",
+  "dueDate": "2027-01-18",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service N61qep",
+      "quantity": 10,
+      "unitPrice": 255
+    },
+    {
+      "description": "QA support fxv27N",
+      "quantity": 3,
+      "unitPrice": 487
+    }
+  ],
+  "invoiceNumber": "SQ393-88c4d304-B"
+}

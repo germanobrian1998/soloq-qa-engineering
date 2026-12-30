@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "1c142797-2335-423f-bc13-034aafeaf8df",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Annabell Cruickshank",
+    "email": "delivered+sq42-baed1186@resend.dev",
+    "company": "Gleason, Ondricka and VonRueden",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-30T04:20:16.32509+00:00",
+    "updated_at": "2026-12-30T04:20:16.32509+00:00",
+    "deleted_at": null
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "clientId": "3c1a77de-90dc-4457-899f-0708e0f51bff",
+  "dueDate": "2027-01-12",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service WtRs4H",
+      "quantity": 9,
+      "unitPrice": 70
+    },
+    {
+      "description": "QA support Joy8ca",
+      "quantity": 5,
+      "unitPrice": 451
+    }
+  ],
+  "invoiceNumber": "SQ393-37f4c7f5-B"
+}

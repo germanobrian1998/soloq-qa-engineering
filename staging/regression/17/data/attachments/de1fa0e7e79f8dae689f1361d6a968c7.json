@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "a07069f1-3dd4-4711-a637-a5750435136a",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "ca4352d6-e76f-4a90-86ff-048307a927a9",
+    "invoice_number": "INV-2026-0467",
+    "issue_date": "2026-12-30",
+    "due_date": "2027-01-29",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 3610,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 758.1,
+    "total": 4368.1,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-30T04:21:52.829373+00:00",
+    "updated_at": "2026-12-30T04:21:52.829373+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "ca4352d6-e76f-4a90-86ff-048307a927a9",
+      "name": "QA Jeremy Ward",
+      "email": "delivered+sq42-ced9acda@resend.dev",
+      "company": "Hartmann, Hudson and Hansen",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "76582546-9e16-42a0-9b5f-84c0a3923ea7",
+        "description": "QA service m2C2Mt",
+        "quantity": 5,
+        "unit_price": 481,
+        "subtotal": 2405
+      },
+      {
+        "id": "f1b3a4eb-69b0-4c94-bc64-a1f66c059072",
+        "description": "QA support iMERcj",
+        "quantity": 5,
+        "unit_price": 241,
+        "subtotal": 1205
+      }
+    ]
+  }
+}

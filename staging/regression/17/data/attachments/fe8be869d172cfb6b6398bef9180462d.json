@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "230467d2-a7bb-4655-bf81-ecf1c8691895",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "6612b08c-d8e6-4af4-8048-3c11e3ff978d",
+    "invoice_number": "INV-2026-0466",
+    "issue_date": "2026-12-30",
+    "due_date": "2027-01-29",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 2206,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 463.26,
+    "total": 2669.26,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-30T04:20:25.777056+00:00",
+    "updated_at": "2026-12-30T04:20:25.777056+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "6612b08c-d8e6-4af4-8048-3c11e3ff978d",
+      "name": "QA Martine Cole",
+      "email": "delivered+sq42-754cc223@resend.dev",
+      "company": "Walsh-Deckow Group",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "7c3d5c6e-8c62-407f-b792-8f967ab39573",
+        "description": "QA service NptrGB",
+        "quantity": 6,
+        "unit_price": 298,
+        "subtotal": 1788
+      },
+      {
+        "id": "78443414-d7d7-4e95-8436-c622e3309e2e",
+        "description": "QA support 18XbEQ",
+        "quantity": 2,
+        "unit_price": 209,
+        "subtotal": 418
+      }
+    ]
+  }
+}

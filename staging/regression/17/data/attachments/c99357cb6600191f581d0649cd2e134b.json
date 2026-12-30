@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "8373dd2c-8b0e-409a-9d68-94f22b958fb8",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "84661a4a-cb34-4ade-94e4-0f9b37dfe055",
+    "invoice_number": "INV-2026-0461",
+    "issue_date": "2026-12-30",
+    "due_date": "2027-01-29",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 430,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 90.3,
+    "total": 520.3,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-30T04:20:14.51991+00:00",
+    "updated_at": "2026-12-30T04:20:14.51991+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "84661a4a-cb34-4ade-94e4-0f9b37dfe055",
+      "name": "QA Candace Green",
+      "email": "delivered+sq42-2241433f@resend.dev",
+      "company": "Moen Inc",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "c589bacd-1cb8-4b98-bfbb-34166fa02d9d",
+        "description": "QA service d0yA36",
+        "quantity": 10,
+        "unit_price": 43,
+        "subtotal": 430
+      }
+    ]
+  }
+}

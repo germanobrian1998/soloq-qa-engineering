@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "a0fb1605-b1e6-43e2-b8f6-e162ce47616f",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "ad50bbaf-7c45-4e2a-8a08-5c9922944341",
+    "invoice_number": "SQ351-446eca6d",
+    "issue_date": "2026-12-30",
+    "due_date": "2027-01-11",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 3464,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 727.44,
+    "total": 4191.44,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-30T04:20:54.930599+00:00",
+    "updated_at": "2026-12-30T04:20:54.930599+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "ad50bbaf-7c45-4e2a-8a08-5c9922944341",
+      "name": "QA Miss Latoya Lind",
+      "email": "qa.client.hunter.zqbhlr@example.com",
+      "company": "Howell - Botsford-Schaden",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "97dc329a-b441-4171-a160-ffda7d7a4aa3",
+        "description": "QA service onVeI6",
+        "quantity": 2,
+        "unit_price": 56,
+        "subtotal": 112
+      },
+      {
+        "id": "07161b83-75c1-416a-971b-53409a407a6f",
+        "description": "QA support tFPwBE",
+        "quantity": 8,
+        "unit_price": 419,
+        "subtotal": 3352
+      }
+    ]
+  }
+}

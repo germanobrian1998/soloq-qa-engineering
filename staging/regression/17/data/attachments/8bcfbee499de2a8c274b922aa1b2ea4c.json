@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "66e0aa42-3624-441e-b9b6-efe307cd27b7",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Philip Kassulke",
+    "email": "qa.client.emery.qb37pc@example.com",
+    "company": "Glover, Schuppe and Marks",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-30T04:20:59.370936+00:00",
+    "updated_at": "2026-12-30T04:20:59.370936+00:00",
+    "deleted_at": null
+  }
+}

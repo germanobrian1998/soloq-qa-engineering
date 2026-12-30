@@ -1,0 +1,18 @@
+{
+  "clientId": "75cd0b2c-8e46-4bda-9c09-b8aaa631e609",
+  "dueDate": "2027-01-12",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service 3SYFXm",
+      "quantity": 4,
+      "unitPrice": 159
+    },
+    {
+      "description": "QA support BaTvad",
+      "quantity": 1,
+      "unitPrice": 449
+    }
+  ],
+  "invoiceNumber": "SQ393-10635d31-A"
+}

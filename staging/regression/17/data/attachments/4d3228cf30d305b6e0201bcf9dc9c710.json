@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "d8330b91-073f-41a0-90f8-1389d78ce108",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "acfbc693-43f8-42ff-bb7d-8f9530978a9e",
+    "invoice_number": "INV-2026-0461",
+    "issue_date": "2026-12-30",
+    "due_date": "2027-01-29",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1667,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 350.07,
+    "total": 2017.07,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-30T04:20:08.42892+00:00",
+    "updated_at": "2026-12-30T04:20:08.42892+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "acfbc693-43f8-42ff-bb7d-8f9530978a9e",
+      "name": "QA Adrien VonRueden",
+      "email": "delivered+sq42-6a27ff89@resend.dev",
+      "company": "Harber and Sons",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "ddb4d20c-c0b3-476b-ab1b-ac50bed821d8",
+        "description": "QA service nWPZ6F",
+        "quantity": 2,
+        "unit_price": 286,
+        "subtotal": 572
+      },
+      {
+        "id": "f58050a9-5f7e-4776-ae29-4a9ce5d9d0a1",
+        "description": "QA support K4C5nR",
+        "quantity": 3,
+        "unit_price": 365,
+        "subtotal": 1095
+      }
+    ]
+  }
+}

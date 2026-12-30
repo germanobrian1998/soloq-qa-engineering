@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "bc845d7a-f58a-4bbe-ba88-672073de9544",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "1c142797-2335-423f-bc13-034aafeaf8df",
+    "invoice_number": "INV-2026-0462",
+    "issue_date": "2026-12-30",
+    "due_date": "2027-01-29",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 883,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 185.43,
+    "total": 1068.43,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-30T04:20:16.566512+00:00",
+    "updated_at": "2026-12-30T04:20:16.566512+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "1c142797-2335-423f-bc13-034aafeaf8df",
+      "name": "QA Annabell Cruickshank",
+      "email": "delivered+sq42-baed1186@resend.dev",
+      "company": "Gleason, Ondricka and VonRueden",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "2177d749-2b9e-408b-8fc4-4ec44290f7da",
+        "description": "QA service gxqxHJ",
+        "quantity": 9,
+        "unit_price": 67,
+        "subtotal": 603
+      },
+      {
+        "id": "5145aeb9-1ae5-46ef-928f-502584975c44",
+        "description": "QA support nv6e5v",
+        "quantity": 1,
+        "unit_price": 280,
+        "subtotal": 280
+      }
+    ]
+  }
+}

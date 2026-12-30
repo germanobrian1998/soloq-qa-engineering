@@ -1,0 +1,12 @@
+{
+  "clientId": "2f546857-a822-4689-bdda-96726c4f3c9d",
+  "dueDate": "2027-01-29",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service FQvMoN",
+      "quantity": 10,
+      "unitPrice": 252
+    }
+  ]
+}

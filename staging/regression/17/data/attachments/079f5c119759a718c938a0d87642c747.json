@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "8c0a8fb0-a731-4de5-ae3f-7f54b97636d2",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Justina Cummerata Jr.",
+    "email": "qa.client.ena.n4al9r@example.com",
+    "company": "Boyle - Tillman",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-30T04:21:02.61973+00:00",
+    "updated_at": "2026-12-30T04:21:02.61973+00:00",
+    "deleted_at": null
+  }
+}

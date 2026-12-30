@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "fb817094-e8af-4e26-8b3a-083f4a803fdb",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Name Legros",
+    "email": "qa.client.marisol.xnhzzy@example.com",
+    "company": "Stamm LLC",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-30T04:20:45.60276+00:00",
+    "updated_at": "2026-12-30T04:20:45.60276+00:00",
+    "deleted_at": null
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "756ffc2b-53ab-42d9-97ee-7576633b81e4",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Aurelia Wisozk",
+    "email": "qa.client.johan.vhjpli@example.com",
+    "company": "Hayes, Hansen and Nikolaus",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-30T04:19:54.838009+00:00",
+    "updated_at": "2026-12-30T04:19:54.838009+00:00",
+    "deleted_at": null
+  }
+}

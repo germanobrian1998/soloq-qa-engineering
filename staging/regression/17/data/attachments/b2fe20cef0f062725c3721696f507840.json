@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "5b43018c-934a-4170-b6e0-1cc97f1fc0f8",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "2d187401-e174-41f4-a52f-31985416b2be",
+    "invoice_number": "SQ351-bd7c8471",
+    "issue_date": "2026-12-30",
+    "due_date": "2027-01-15",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 3441,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 722.61,
+    "total": 4163.61,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-30T04:21:01.150303+00:00",
+    "updated_at": "2026-12-30T04:21:01.150303+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "2d187401-e174-41f4-a52f-31985416b2be",
+      "name": "QA Ivory Anderson",
+      "email": "qa.client.delia.qcmzgj@example.com",
+      "company": "Daniel Inc",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "0599f3db-f569-47a5-9e54-5c1317c9fbf7",
+        "description": "QA service VpcJA1",
+        "quantity": 9,
+        "unit_price": 297,
+        "subtotal": 2673
+      },
+      {
+        "id": "4c765bd8-df71-4e28-bd91-5b74bfae7647",
+        "description": "QA support ipTRhd",
+        "quantity": 4,
+        "unit_price": 192,
+        "subtotal": 768
+      }
+    ]
+  }
+}

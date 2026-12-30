@@ -1,0 +1,18 @@
+{
+  "clientId": "34e5358b-1928-4911-ac15-8f09ad5a0b91",
+  "dueDate": "2027-01-05",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service lMgaST",
+      "quantity": 1,
+      "unitPrice": 218
+    },
+    {
+      "description": "QA support 7NUO3Q",
+      "quantity": 5,
+      "unitPrice": 413
+    }
+  ],
+  "invoiceNumber": "SQ351-dd49572a"
+}

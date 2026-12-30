@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "9c282de4-dd11-4747-9a43-046ec92a76f8",
+    "user_id": "10bada17-b432-42d7-b66f-e4f8a1e0e704",
+    "client_id": "3c1a77de-90dc-4457-899f-0708e0f51bff",
+    "invoice_number": "SQ393-24583967-B",
+    "issue_date": "2026-12-30",
+    "due_date": "2026-12-31",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1730,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 363.3,
+    "total": 2093.3,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-30T04:20:28.657794+00:00",
+    "updated_at": "2026-12-30T04:20:28.657794+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "3c1a77de-90dc-4457-899f-0708e0f51bff",
+      "name": "QA Jacquelyn Dietrich",
+      "email": "qa.client.selmer.odcdh0@example.com",
+      "company": "Marvin, Zulauf and Luettgen",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "84e3d80f-6fec-43e0-918d-ef757c2bb82a",
+        "description": "QA service 00DPFd",
+        "quantity": 1,
+        "unit_price": 234,
+        "subtotal": 234
+      },
+      {
+        "id": "443a5296-976d-432d-99fe-d2aac0a7a5c1",
+        "description": "QA support 6t8oZ7",
+        "quantity": 4,
+        "unit_price": 374,
+        "subtotal": 1496
+      }
+    ]
+  }
+}

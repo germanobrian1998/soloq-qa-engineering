@@ -1,0 +1,18 @@
+{
+  "clientId": "b28372d4-c978-403f-b4bc-139057a3308a",
+  "dueDate": "2027-01-19",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service uwLDfE",
+      "quantity": 1,
+      "unitPrice": 298
+    },
+    {
+      "description": "QA support YpGu4x",
+      "quantity": 3,
+      "unitPrice": 471
+    }
+  ],
+  "invoiceNumber": "SQ393-88c4d304-A"
+}

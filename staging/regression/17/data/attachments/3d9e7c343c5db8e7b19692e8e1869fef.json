@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "70974e3c-510a-4d39-8233-447d50bbb065",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "daaef435-168d-4a98-9bff-fd36eed00ede",
+    "invoice_number": "SQ447-27aae9f1-A",
+    "issue_date": "2026-12-30",
+    "due_date": "2027-01-07",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 2763,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 580.23,
+    "total": 3343.23,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-30T04:19:59.634857+00:00",
+    "updated_at": "2026-12-30T04:19:59.634857+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "daaef435-168d-4a98-9bff-fd36eed00ede",
+      "name": "QA Felton Heaney",
+      "email": "qa.client.meggie.saedql@example.com",
+      "company": "Langosh Inc",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "baada465-523f-438f-8f3c-dfbb8ed35cc6",
+        "description": "QA service lUlaUY",
+        "quantity": 2,
+        "unit_price": 439,
+        "subtotal": 878
+      },
+      {
+        "id": "3129524d-860e-4c1f-a040-a90ffa75575c",
+        "description": "QA support m1huoo",
+        "quantity": 5,
+        "unit_price": 377,
+        "subtotal": 1885
+      }
+    ]
+  }
+}

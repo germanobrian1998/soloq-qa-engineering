@@ -1,0 +1,10 @@
+---- API OK: 201 - https://staging-upexsoloq.vercel.app/api/clients
+✅ [SQ-9021] createClientSuccessfully - PASS (286ms)
+---- API OK: 201 - https://staging-upexsoloq.vercel.app/api/invoices
+✅ [SQ-9031] createInvoiceSuccessfully - PASS (262ms)
+---- API OK: 200 - https://staging-upexsoloq.vercel.app/api/invoices
+---- API OK: 200 - https://staging-upexsoloq.vercel.app/api/invoices
+---- API OK: 200 - https://staging-upexsoloq.vercel.app/api/invoices
+✅ [SQ-351] listNoRowsBeyondLastPage - PASS (652ms)
+---- API OK: 200 - https://staging-upexsoloq.vercel.app/api/invoices/c91f9fc3-c459-4d82-8b51-bcdb413ffa7b
+---- API OK: 200 - https://staging-upexsoloq.vercel.app/api/clients/66e0aa42-3624-441e-b9b6-efe307cd27b7

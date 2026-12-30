@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "0d6d9a29-dd89-4ba6-aa4f-48a762b5efd8",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "45858d67-16c6-477e-b6c6-5fe7f56278dd",
+    "invoice_number": "INV-2026-0460",
+    "issue_date": "2026-12-30",
+    "due_date": "2027-01-09",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 2112,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 443.52,
+    "total": 2555.52,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-30T04:19:52.700218+00:00",
+    "updated_at": "2026-12-30T04:19:52.700218+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "45858d67-16c6-477e-b6c6-5fe7f56278dd",
+      "name": "QA Haskell Lehner",
+      "email": "qa.client.ova.kxgmvn@example.com",
+      "company": "Yost, Prohaska and Feil",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "2ce15e92-b1ec-47c1-8b43-13024146012e",
+        "description": "QA service vHRJ8F",
+        "quantity": 6,
+        "unit_price": 229,
+        "subtotal": 1374
+      },
+      {
+        "id": "f8e31e47-4a9b-4b8e-88bc-6ac77f4abb93",
+        "description": "QA support XPm4wo",
+        "quantity": 9,
+        "unit_price": 82,
+        "subtotal": 738
+      }
+    ]
+  }
+}

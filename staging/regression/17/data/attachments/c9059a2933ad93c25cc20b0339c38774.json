@@ -1,0 +1,17 @@
+{
+  "clientId": "dfcc3173-e107-42a0-a5bb-e2f10187b5ab",
+  "dueDate": "2027-01-29",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service UXfV7F",
+      "quantity": 5,
+      "unitPrice": 14
+    },
+    {
+      "description": "QA support hGmGc8",
+      "quantity": 5,
+      "unitPrice": 199
+    }
+  ]
+}

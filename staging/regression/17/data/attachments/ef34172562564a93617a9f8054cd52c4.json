@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "fe693c9a-8e4b-4a05-b099-251720caf799",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Mrs. Maddison Yost",
+    "email": "delivered+sq42-b4018120@resend.dev",
+    "company": "Jacobs - Aufderhar",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-30T04:20:20.900205+00:00",
+    "updated_at": "2026-12-30T04:20:20.900205+00:00",
+    "deleted_at": null
+  }
+}

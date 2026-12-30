@@ -1,0 +1,18 @@
+{
+  "clientId": "76cfb616-6fd1-48cf-bb59-8b972eb9b5a6",
+  "dueDate": "2027-01-26",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service lv8R75",
+      "quantity": 5,
+      "unitPrice": 43
+    },
+    {
+      "description": "QA support JaKI7t",
+      "quantity": 7,
+      "unitPrice": 341
+    }
+  ],
+  "invoiceNumber": "SQ447-78c8ec6c-B"
+}

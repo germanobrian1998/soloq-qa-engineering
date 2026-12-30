@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "6612b08c-d8e6-4af4-8048-3c11e3ff978d",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Martine Cole",
+    "email": "delivered+sq42-754cc223@resend.dev",
+    "company": "Walsh-Deckow Group",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-30T04:20:25.443871+00:00",
+    "updated_at": "2026-12-30T04:20:25.443871+00:00",
+    "deleted_at": null
+  }
+}

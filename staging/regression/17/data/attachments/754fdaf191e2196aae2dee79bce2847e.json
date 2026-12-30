@@ -1,0 +1,41 @@
+{
+  "data": [
+    {
+      "id": "c91f9fc3-c459-4d82-8b51-bcdb413ffa7b",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "66e0aa42-3624-441e-b9b6-efe307cd27b7",
+      "invoice_number": "SQ351-4e7eb30c",
+      "issue_date": "2026-12-30",
+      "due_date": "2027-01-18",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 4924,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 21,
+      "tax_amount": 1034.04,
+      "total": 5958.04,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-30T04:20:59.582838+00:00",
+      "updated_at": "2026-12-30T04:20:59.631216+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "66e0aa42-3624-441e-b9b6-efe307cd27b7",
+        "name": "QA Philip Kassulke",
+        "email": "qa.client.emery.qb37pc@example.com",
+        "tax_id": null,
+        "company": "Glover, Schuppe and Marks"
+      }
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "limit": 20,
+    "total": 1,
+    "totalPages": 1
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "8df25182-995e-4930-a961-6d13b48024d6",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "d2178329-9cfa-44e2-951c-4726dc3c994c",
+    "invoice_number": "INV-2026-0465",
+    "issue_date": "2026-12-30",
+    "due_date": "2027-01-29",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1095,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 229.95,
+    "total": 1324.95,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-30T04:20:23.206831+00:00",
+    "updated_at": "2026-12-30T04:20:23.206831+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "d2178329-9cfa-44e2-951c-4726dc3c994c",
+      "name": "QA Doug Veum",
+      "email": "delivered+sq42-465093e7@resend.dev",
+      "company": "Okuneva LLC",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "f5ef21b6-73c2-4a69-8c0f-55fec8b14b11",
+        "description": "QA service 9Hf5v6",
+        "quantity": 7,
+        "unit_price": 20,
+        "subtotal": 140
+      },
+      {
+        "id": "43d08a30-6426-4282-9181-f9c5734260de",
+        "description": "QA support b3BrUI",
+        "quantity": 5,
+        "unit_price": 191,
+        "subtotal": 955
+      }
+    ]
+  }
+}

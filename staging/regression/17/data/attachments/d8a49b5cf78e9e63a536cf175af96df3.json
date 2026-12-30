@@ -1,0 +1,62 @@
+{
+  "data": {
+    "id": "8373dd2c-8b0e-409a-9d68-94f22b958fb8",
+    "invoice_number": "INV-2026-0461",
+    "issue_date": "2026-12-30",
+    "due_date": "2027-01-29",
+    "status": "sent",
+    "notes": null,
+    "terms": null,
+    "subtotal": 430,
+    "discount_type": null,
+    "discount_value": 0,
+    "tax_rate": 21,
+    "tax_amount": 90.3,
+    "total": 520.3,
+    "currency": "USD",
+    "client": {
+      "id": "84661a4a-cb34-4ade-94e4-0f9b37dfe055",
+      "name": "QA Candace Green",
+      "email": "delivered+sq42-2241433f@resend.dev",
+      "phone": null,
+      "tax_id": null,
+      "address": null,
+      "company": "Moen Inc"
+    },
+    "items": [
+      {
+        "id": "c589bacd-1cb8-4b98-bfbb-34166fa02d9d",
+        "description": "QA service d0yA36",
+        "quantity": 10,
+        "unit_price": 43,
+        "subtotal": 430
+      }
+    ],
+    "business_profile": {
+      "business_name": "SoloQ QA Automation",
+      "contact_email": "***",
+      "contact_phone": null,
+      "address": null,
+      "tax_id": null,
+      "logo_url": null,
+      "default_terms": null
+    },
+    "payment_methods": [
+      {
+        "type": "bank_transfer",
+        "label": "Bank transfer",
+        "value": "{\"bank_name\":\"QA Bank\",\"account_number\":\"ES9121000418450200051332\",\"clabe\":\"\",\"cbu\":\"\"}"
+      },
+      {
+        "type": "paypal",
+        "label": "<script>x</script>",
+        "value": "{\"email\":\"brian@example.com\"}"
+      },
+      {
+        "type": "bank_transfer",
+        "label": "Third method",
+        "value": "{\"bank_name\":\"QA Bank 3\",\"account_number\":\"ABC123456\",\"clabe\":\"\",\"cbu\":\"\"}"
+      }
+    ]
+  }
+}

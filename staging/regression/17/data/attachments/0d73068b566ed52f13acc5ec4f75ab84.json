@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "41b0062c-2fdd-4b62-a695-4479354a231f",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Eulah West",
+    "email": "qa.client.damion.ibnhpl@example.com",
+    "company": "Beier, Carroll and Berge",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-30T04:20:27.619827+00:00",
+    "updated_at": "2026-12-30T04:20:27.619827+00:00",
+    "deleted_at": null
+  }
+}

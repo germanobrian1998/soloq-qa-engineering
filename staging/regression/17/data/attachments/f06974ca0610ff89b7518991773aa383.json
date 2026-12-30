@@ -1,0 +1,12 @@
+{
+  "clientId": "4cc5fc1d-a353-4083-8a2d-5b8bb9fa611b",
+  "dueDate": "2027-01-29",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service qReKTg",
+      "quantity": 7,
+      "unitPrice": 337
+    }
+  ]
+}

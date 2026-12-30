@@ -1,0 +1,18 @@
+{
+  "clientId": "2e589a30-dc49-4912-bac1-2fd77b62f3c2",
+  "dueDate": "2027-01-23",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service z90sJI",
+      "quantity": 1,
+      "unitPrice": 27
+    },
+    {
+      "description": "QA support a226ev",
+      "quantity": 5,
+      "unitPrice": 248
+    }
+  ],
+  "invoiceNumber": "SQ393-d9db1c8a-B"
+}

@@ -1,0 +1,72 @@
+{
+  "data": [
+    {
+      "id": "419e19cd-a375-4629-98ff-83b50e4e1fd8",
+      "user_id": "10bada17-b432-42d7-b66f-e4f8a1e0e704",
+      "client_id": "3c1a77de-90dc-4457-899f-0708e0f51bff",
+      "invoice_number": "SQ393-37f4c7f5-B",
+      "issue_date": "2026-12-30",
+      "due_date": "2027-01-12",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 2885,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 21,
+      "tax_amount": 605.85,
+      "total": 3490.85,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-30T04:20:28.937765+00:00",
+      "updated_at": "2026-12-30T04:20:28.974353+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "3c1a77de-90dc-4457-899f-0708e0f51bff",
+        "name": "QA Jacquelyn Dietrich",
+        "email": "qa.client.selmer.odcdh0@example.com",
+        "tax_id": null,
+        "company": "Marvin, Zulauf and Luettgen"
+      }
+    },
+    {
+      "id": "9c282de4-dd11-4747-9a43-046ec92a76f8",
+      "user_id": "10bada17-b432-42d7-b66f-e4f8a1e0e704",
+      "client_id": "3c1a77de-90dc-4457-899f-0708e0f51bff",
+      "invoice_number": "SQ393-24583967-B",
+      "issue_date": "2026-12-30",
+      "due_date": "2026-12-31",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 1730,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 21,
+      "tax_amount": 363.3,
+      "total": 2093.3,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-30T04:20:28.657794+00:00",
+      "updated_at": "2026-12-30T04:20:28.704675+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "3c1a77de-90dc-4457-899f-0708e0f51bff",
+        "name": "QA Jacquelyn Dietrich",
+        "email": "qa.client.selmer.odcdh0@example.com",
+        "tax_id": null,
+        "company": "Marvin, Zulauf and Luettgen"
+      }
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "limit": 50,
+    "total": 2,
+    "totalPages": 1
+  }
+}

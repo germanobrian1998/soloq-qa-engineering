@@ -1,0 +1,2 @@
+---- API OK: 200 - https://czuusjchqpgvanvbdrnz.supabase.co/rest/v1/reminder_settings
+✅ [SQ-538] rejectDirectWriteWithoutPro - PASS (308ms)

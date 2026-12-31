@@ -11,6 +11,14 @@ export interface RequestOptions {
   timeout?: number
 }
 
+export interface RestRequestOptions {
+  method?: 'GET' | 'POST' | 'PATCH' | 'DELETE'
+  params?: Record<string, string>
+  data?: Record<string, unknown>
+  prefer?: string
+  authToken?: string | null
+}
+
 export class ApiBase extends TestContext {
   readonly apiBaseUrl: string;
 
@@ -56,6 +64,33 @@ export class ApiBase extends TestContext {
       throw new Error('SUPABASE_URL and SUPABASE_ANON_KEY must be set in .env');
     }
     return { 'Accept': '*/*', 'Content-Type': 'application/json', 'apikey': supabaseAnonKey };
+  }
+
+  protected async restRequest(table: string, options: RestRequestOptions): Promise<APIResponse> {
+    const { method = 'GET', authToken = this.authToken, prefer, params, data } = options;
+    if (!authToken) {
+      throw new Error('Calling PostgREST requires the user token');
+    }
+    const headers: Record<string, string> = { ...this.supabaseRestHeaders(), Authorization: `Bearer ${authToken}` };
+    if (prefer) {
+      headers.Prefer = prefer;
+    }
+    const url = `${this.config.auth.supabaseUrl}/rest/v1/${table}`;
+    // Playwright prints the request headers, token included, in its network error message.
+    return this.request.fetch(url, { method, headers, params, data }).catch(() => {
+      throw new Error(`${method} ${table} failed without a response`);
+    });
+  }
+
+  protected async restSelect<TRow>(
+    table: string,
+    { params, authToken }: { params: Record<string, string>, authToken: string | null },
+  ): Promise<TRow[]> {
+    const response = await this.restRequest(table, { params, authToken });
+    if (!response.ok()) {
+      throw new Error(`Reading ${table} failed with status ${response.status()}`);
+    }
+    return (await response.json()) as TRow[];
   }
 
   async getResponseJsonObject<T = Record<string, unknown>>(response: APIResponse): Promise<T> {

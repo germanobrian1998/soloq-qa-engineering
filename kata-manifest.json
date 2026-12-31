@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-29T15:28:07.962Z",
+  "generatedAt": "2026-12-31T18:01:53.416Z",
   "components": {
     "api": [
       {
@@ -55,82 +55,99 @@
           {
             "id": "SQ-258",
             "method": "sendInvoiceSuccessfully",
-            "line": 233
+            "line": 225
           },
           {
             "id": "SQ-268",
             "method": "sendInvoiceConcurrently",
-            "line": 260
+            "line": 252
           },
           {
             "id": "SQ-269",
             "method": "rejectSendForNonDraftInvoice",
-            "line": 277
+            "line": 269
           },
           {
             "id": "SQ-272",
             "method": "rejectSendForDeletedClient",
-            "line": 299
+            "line": 291
           },
           {
             "id": "SQ-277",
             "method": "rejectSendForUnavailableInvoice",
-            "line": 314
+            "line": 306
           },
           {
             "id": "SQ-278",
             "method": "rejectSendForForeignInvoice",
-            "line": 328
+            "line": 320
           },
           {
             "id": "SQ-279",
             "method": "rejectSendWithoutSession",
-            "line": 353
+            "line": 345
           },
           {
             "id": "SQ-281",
             "method": "failSendWhenProviderRejects",
-            "line": 370
+            "line": 362
           },
           {
             "id": "SQ-282",
             "method": "resendInvoiceAfterFailureSuccessfully",
-            "line": 389
+            "line": 381
           },
           {
             "id": "SQ-351",
             "method": "listNoRowsBeyondLastPage",
-            "line": 499
+            "line": 491
           },
           {
             "id": "SQ-371",
             "method": "listWholeSetInOrder",
-            "line": 474
+            "line": 466
           },
           {
             "id": "SQ-393",
             "method": "listOwnInvoicesOnly",
-            "line": 418
+            "line": 410
           },
           {
             "id": "SQ-399",
             "method": "rejectListWithoutSession",
-            "line": 408
+            "line": 400
           },
           {
             "id": "SQ-447",
             "method": "listNothingForForeignClient",
-            "line": 450
+            "line": 442
           },
           {
             "id": "SQ-9031",
             "method": "createInvoiceSuccessfully",
-            "line": 204
+            "line": 196
           },
           {
             "id": "SQ-9032",
             "method": "getInvoiceSuccessfully",
-            "line": 223
+            "line": 215
+          }
+        ]
+      },
+      {
+        "name": "ReminderSettingsApi",
+        "file": "ReminderSettingsApi.ts",
+        "relativePath": "tests/components/api/ReminderSettingsApi.ts",
+        "atcs": [
+          {
+            "id": "SQ-538",
+            "method": "rejectDirectWriteWithoutPro",
+            "line": 103
+          },
+          {
+            "id": "SQ-540",
+            "method": "rejectSaveWithoutPro",
+            "line": 91
           }
         ]
       }
@@ -187,9 +204,9 @@
     }
   ],
   "summary": {
-    "totalComponents": 6,
-    "totalATCs": 25,
-    "apiComponents": 3,
+    "totalComponents": 7,
+    "totalATCs": 27,
+    "apiComponents": 4,
     "uiComponents": 3,
     "stepsModules": 1
   }

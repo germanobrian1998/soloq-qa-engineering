@@ -54,7 +54,7 @@ Log and event insert errors are swallowed by the route (it still answers 200), s
 
 `getSendState(invoiceId, authToken?)` must **throw** when the invoice row is not visible or any read is not 200. Under RLS, reading as the wrong user returns empty lists, which would make "no email log" pass for nothing.
 
-The `apikey` header builder is `supabaseRestHeaders()`, a `protected` method of `ApiBase` (already on `main`), shared by `AuthApi` and `InvoicesApi`. Every PostgREST call in `InvoicesApi` goes through the private `restRequest`, which adds the user's token and replaces a no-response error with one that carries no headers.
+The `apikey` header builder is `supabaseRestHeaders()`, a `protected` method of `ApiBase` (already on `main`), shared by `AuthApi` and `InvoicesApi`. Every PostgREST call in `InvoicesApi` goes through `restRequest`, a `protected` method of `ApiBase` since SQ-64, which adds the user's token and replaces a no-response error with one that carries no headers.
 
 ADR candidate (owner decides): "integration tests assert rows through PostgREST with the user's own token". It will be reused across tickets.
 

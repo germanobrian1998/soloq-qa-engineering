@@ -13,6 +13,7 @@
 export type * from './auth.types';
 export type * from './clients.types';
 export type * from './invoices.types';
+export type * from './reminders.types';
 
 // Add new domain facades here:
 // export type * from './bookings.types';

@@ -64,14 +64,6 @@ export interface ListInOrderArgs {
   expectedIds: string[]
 }
 
-interface RestRequestOptions {
-  method?: 'GET' | 'PATCH'
-  params: Record<string, string>
-  data?: Record<string, string>
-  prefer?: string
-  authToken?: string | null
-}
-
 const DEFAULT_PAGE_SIZE = 20;
 const STABLE_READ_LIMIT_MS = 30_000;
 const MAX_PAGE_SIZE = 50;
@@ -574,32 +566,5 @@ export class InvoicesApi extends ApiBase {
       }
     }
     return failures;
-  }
-
-  private async restRequest(table: string, options: RestRequestOptions): Promise<APIResponse> {
-    const { method = 'GET', authToken = this.authToken, prefer, params, data } = options;
-    if (!authToken) {
-      throw new Error('Calling PostgREST requires the user token');
-    }
-    const headers: Record<string, string> = { ...this.supabaseRestHeaders(), Authorization: `Bearer ${authToken}` };
-    if (prefer) {
-      headers.Prefer = prefer;
-    }
-    const url = `${this.config.auth.supabaseUrl}/rest/v1/${table}`;
-    // Playwright prints the request headers, token included, in its network error message.
-    return this.request.fetch(url, { method, headers, params, data }).catch(() => {
-      throw new Error(`${method} ${table} failed without a response`);
-    });
-  }
-
-  private async restSelect<TRow>(
-    table: string,
-    { params, authToken }: { params: Record<string, string>, authToken: string | null },
-  ): Promise<TRow[]> {
-    const response = await this.restRequest(table, { params, authToken });
-    if (!response.ok()) {
-      throw new Error(`Reading ${table} failed with status ${response.status()}`);
-    }
-    return (await response.json()) as TRow[];
   }
 }

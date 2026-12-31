@@ -1,0 +1,18 @@
+{
+  "clientId": "41b18287-4bf0-467c-aac3-cd98a9bb1b87",
+  "dueDate": "2027-01-02",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service NDorVE",
+      "quantity": 2,
+      "unitPrice": 243
+    },
+    {
+      "description": "QA support MCHhdY",
+      "quantity": 6,
+      "unitPrice": 344
+    }
+  ],
+  "invoiceNumber": "SQ351-a0b9f4ad"
+}

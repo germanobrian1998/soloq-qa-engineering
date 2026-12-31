@@ -1,0 +1,9 @@
+{
+  "data": [],
+  "summary": {
+    "totalInvoiced": 0,
+    "totalPaid": 0,
+    "totalPending": 0,
+    "totalOverdue": 0
+  }
+}

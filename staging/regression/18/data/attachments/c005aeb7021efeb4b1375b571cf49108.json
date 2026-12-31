@@ -1,0 +1,18 @@
+{
+  "clientId": "2686686f-b3e6-4538-a38e-eeb529cc97a1",
+  "dueDate": "2027-01-10",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service matFOu",
+      "quantity": 7,
+      "unitPrice": 100
+    },
+    {
+      "description": "QA support OtnPNj",
+      "quantity": 2,
+      "unitPrice": 307
+    }
+  ],
+  "invoiceNumber": "SQ393-714e3006-A"
+}

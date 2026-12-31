@@ -1,0 +1,41 @@
+{
+  "data": [
+    {
+      "id": "27ffe7bc-72ce-497a-92fb-386de2d4ed06",
+      "user_id": "10bada17-b432-42d7-b66f-e4f8a1e0e704",
+      "client_id": "e7daa1d4-1631-4a3f-9698-3d1fcccb6fee",
+      "invoice_number": "SQ393-714e3006-B",
+      "issue_date": "2026-12-31",
+      "due_date": "2027-01-21",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 3446,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 21,
+      "tax_amount": 723.66,
+      "total": 4169.66,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-31T04:31:32.557133+00:00",
+      "updated_at": "2026-12-31T04:31:32.61645+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "e7daa1d4-1631-4a3f-9698-3d1fcccb6fee",
+        "name": "QA Marlee Jones",
+        "email": "qa.client.crystal.abtboi@example.com",
+        "tax_id": null,
+        "company": "Gutmann, Crona-Little and Schamberger"
+      }
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "limit": 50,
+    "total": 1,
+    "totalPages": 1
+  }
+}

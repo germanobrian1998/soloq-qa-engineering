@@ -1,0 +1,12 @@
+{
+  "clientId": "a92dc0f3-a9ea-4e06-b9f5-9ae499a1ba83",
+  "dueDate": "2027-01-30",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service iAnWnx",
+      "quantity": 1,
+      "unitPrice": 46
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "2242ca3b-71e3-466e-8c6d-1de6f1112912",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Rosalie Purdy DDS",
+    "email": "qa.client.noel.ps9n1m@example.com",
+    "company": "Veum LLC",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-31T04:31:13.592983+00:00",
+    "updated_at": "2026-12-31T04:31:13.592983+00:00",
+    "deleted_at": null
+  }
+}

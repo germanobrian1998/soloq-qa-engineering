@@ -1,0 +1,18 @@
+{
+  "clientId": "7e59260c-3672-414d-80e3-f2af9cf42d13",
+  "dueDate": "2027-01-12",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service gieZbz",
+      "quantity": 1,
+      "unitPrice": 410
+    },
+    {
+      "description": "QA support Gw4pSI",
+      "quantity": 9,
+      "unitPrice": 438
+    }
+  ],
+  "invoiceNumber": "SQ393-5f5d1d7c-A"
+}

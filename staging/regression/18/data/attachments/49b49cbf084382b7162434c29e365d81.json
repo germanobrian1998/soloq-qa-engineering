@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "40e23ed8-9d04-4aff-bee8-0b6c29ca08ac",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Yolanda Streich",
+    "email": "qa.client.genoveva.atqbxu@example.com",
+    "company": "Torp, Fay and Grant",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-31T04:30:55.427251+00:00",
+    "updated_at": "2026-12-31T04:30:55.427251+00:00",
+    "deleted_at": null
+  }
+}

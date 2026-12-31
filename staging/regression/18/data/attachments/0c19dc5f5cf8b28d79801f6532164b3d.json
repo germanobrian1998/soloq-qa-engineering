@@ -1,0 +1,18 @@
+{
+  "clientId": "9e25081f-b27b-4ec1-8860-8676a46a3245",
+  "dueDate": "2027-01-22",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service SlsiQ8",
+      "quantity": 10,
+      "unitPrice": 46
+    },
+    {
+      "description": "QA support k0a051",
+      "quantity": 5,
+      "unitPrice": 393
+    }
+  ],
+  "invoiceNumber": "SQ393-8f0f74a9-B"
+}

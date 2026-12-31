@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "185764d1-a934-4cee-8af1-5d9f9a72a9e2",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "7e59260c-3672-414d-80e3-f2af9cf42d13",
+    "invoice_number": "SQ393-5f5d1d7c-A",
+    "issue_date": "2026-12-31",
+    "due_date": "2027-01-12",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 4352,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 913.92,
+    "total": 5265.92,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-31T04:31:28.800112+00:00",
+    "updated_at": "2026-12-31T04:31:28.800112+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "7e59260c-3672-414d-80e3-f2af9cf42d13",
+      "name": "QA Alene Lesch-Rosenbaum",
+      "email": "qa.client.derrick.bgn6pj@example.com",
+      "company": "Hahn, Mitchell and Ondricka",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "1d5e1f4c-542c-46e9-882b-1dd8e2cff7c3",
+        "description": "QA service gieZbz",
+        "quantity": 1,
+        "unit_price": 410,
+        "subtotal": 410
+      },
+      {
+        "id": "54557b03-dd01-403f-bbb8-85e383444b81",
+        "description": "QA support Gw4pSI",
+        "quantity": 9,
+        "unit_price": 438,
+        "subtotal": 3942
+      }
+    ]
+  }
+}

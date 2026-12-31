@@ -1,0 +1,17 @@
+{
+  "clientId": "f478c333-1638-4913-b321-d137ce242db4",
+  "dueDate": "2027-01-30",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service wutgg4",
+      "quantity": 5,
+      "unitPrice": 150
+    },
+    {
+      "description": "QA support UAEaVm",
+      "quantity": 7,
+      "unitPrice": 175
+    }
+  ]
+}

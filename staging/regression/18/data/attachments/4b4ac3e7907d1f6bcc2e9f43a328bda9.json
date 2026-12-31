@@ -1,0 +1,62 @@
+{
+  "data": {
+    "id": "1b3863e4-efbf-49cb-a8e8-569a57a50802",
+    "invoice_number": "INV-2026-0472",
+    "issue_date": "2026-12-31",
+    "due_date": "2027-01-30",
+    "status": "sent",
+    "notes": null,
+    "terms": null,
+    "subtotal": 46,
+    "discount_type": null,
+    "discount_value": 0,
+    "tax_rate": 21,
+    "tax_amount": 9.66,
+    "total": 55.66,
+    "currency": "USD",
+    "client": {
+      "id": "a92dc0f3-a9ea-4e06-b9f5-9ae499a1ba83",
+      "name": "QA Cordell Wuckert",
+      "email": "delivered+sq42-cec48739@resend.dev",
+      "phone": null,
+      "tax_id": null,
+      "address": null,
+      "company": "Pollich and Sons"
+    },
+    "items": [
+      {
+        "id": "65a10066-86e9-41a5-84eb-6897e040b076",
+        "description": "QA service iAnWnx",
+        "quantity": 1,
+        "unit_price": 46,
+        "subtotal": 46
+      }
+    ],
+    "business_profile": {
+      "business_name": "SoloQ QA Automation",
+      "contact_email": "***",
+      "contact_phone": null,
+      "address": null,
+      "tax_id": null,
+      "logo_url": null,
+      "default_terms": null
+    },
+    "payment_methods": [
+      {
+        "type": "bank_transfer",
+        "label": "Bank transfer",
+        "value": "{\"bank_name\":\"QA Bank\",\"account_number\":\"ES9121000418450200051332\",\"clabe\":\"\",\"cbu\":\"\"}"
+      },
+      {
+        "type": "paypal",
+        "label": "<script>x</script>",
+        "value": "{\"email\":\"brian@example.com\"}"
+      },
+      {
+        "type": "bank_transfer",
+        "label": "Third method",
+        "value": "{\"bank_name\":\"QA Bank 3\",\"account_number\":\"ABC123456\",\"clabe\":\"\",\"cbu\":\"\"}"
+      }
+    ]
+  }
+}

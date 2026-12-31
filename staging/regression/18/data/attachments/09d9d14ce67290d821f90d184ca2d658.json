@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "16158251-596b-4ee4-897d-aa3bdde5c703",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "ac400f92-4d20-413c-ab4e-bc9dfe14349f",
+    "invoice_number": "SQ351-090c1ef5",
+    "issue_date": "2026-12-31",
+    "due_date": "2027-01-21",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 3976,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 834.96,
+    "total": 4810.96,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-31T04:32:02.983405+00:00",
+    "updated_at": "2026-12-31T04:32:02.983405+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "ac400f92-4d20-413c-ab4e-bc9dfe14349f",
+      "name": "QA Esta Bergnaum",
+      "email": "qa.client.dane.qq3tgw@example.com",
+      "company": "Ernser, Monahan and Veum",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "94f06e05-91fa-4e66-8c7a-65112d40fc04",
+        "description": "QA service qO5yjE",
+        "quantity": 6,
+        "unit_price": 140,
+        "subtotal": 840
+      },
+      {
+        "id": "9805de97-f20c-43c8-a49a-b9e6c4cdd7c4",
+        "description": "QA support mlzI2P",
+        "quantity": 7,
+        "unit_price": 448,
+        "subtotal": 3136
+      }
+    ]
+  }
+}

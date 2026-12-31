@@ -1,0 +1,17 @@
+{
+  "clientId": "19aba842-dcb6-41bb-b135-dabcb48e2bb0",
+  "dueDate": "2027-01-30",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service NMganB",
+      "quantity": 7,
+      "unitPrice": 460
+    },
+    {
+      "description": "QA support jr6kPA",
+      "quantity": 9,
+      "unitPrice": 395
+    }
+  ]
+}

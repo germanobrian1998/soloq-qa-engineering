@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "a92dc0f3-a9ea-4e06-b9f5-9ae499a1ba83",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Cordell Wuckert",
+    "email": "delivered+sq42-cec48739@resend.dev",
+    "company": "Pollich and Sons",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-31T04:31:15.482121+00:00",
+    "updated_at": "2026-12-31T04:31:15.482121+00:00",
+    "deleted_at": null
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "02833658-ca3b-4d64-8b6e-7c763e50b1d2",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "19aba842-dcb6-41bb-b135-dabcb48e2bb0",
+    "invoice_number": "INV-2026-0472",
+    "issue_date": "2026-12-31",
+    "due_date": "2027-01-30",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 6775,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 1422.75,
+    "total": 8197.75,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-31T04:31:10.149646+00:00",
+    "updated_at": "2026-12-31T04:31:10.149646+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "19aba842-dcb6-41bb-b135-dabcb48e2bb0",
+      "name": "QA Casper Ankunding",
+      "email": "delivered+sq42-1df7d014@resend.dev",
+      "company": "Walsh and Sons",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "c6f2c051-c72e-4190-97cc-b1807a682a6d",
+        "description": "QA service NMganB",
+        "quantity": 7,
+        "unit_price": 460,
+        "subtotal": 3220
+      },
+      {
+        "id": "47b4aef6-f025-4b18-9278-fdbe585e9a25",
+        "description": "QA support jr6kPA",
+        "quantity": 9,
+        "unit_price": 395,
+        "subtotal": 3555
+      }
+    ]
+  }
+}

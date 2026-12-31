@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "f2ff98a7-929c-4969-87ff-2ec6832a1d1e",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Otilia Simonis PhD",
+    "email": "delivered+sq42-f825b767@resend.dev",
+    "company": "Jones, Schumm and Mraz",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-31T04:31:17.501335+00:00",
+    "updated_at": "2026-12-31T04:31:17.501335+00:00",
+    "deleted_at": null
+  }
+}

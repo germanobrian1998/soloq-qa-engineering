@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "12692abf-2080-49ae-b09d-a3cd4b8feca4",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Freeda Ziemann IV",
+    "email": "qa.client.rickie.sgm5m1@example.com",
+    "company": "Glover-Labadie, Hahn and Emard",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-31T04:31:57.706899+00:00",
+    "updated_at": "2026-12-31T04:31:57.706899+00:00",
+    "deleted_at": null
+  }
+}

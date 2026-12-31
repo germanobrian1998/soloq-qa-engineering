@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "810eca63-ae4b-46a6-a021-eec19d403084",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "ab88b124-844e-4ada-b979-17730ab99c20",
+    "invoice_number": "SQ393-bcf40213-A",
+    "issue_date": "2026-12-31",
+    "due_date": "2027-01-29",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1655,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 347.55,
+    "total": 2002.55,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-31T04:31:34.692732+00:00",
+    "updated_at": "2026-12-31T04:31:34.692732+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "ab88b124-844e-4ada-b979-17730ab99c20",
+      "name": "QA Dayana Jones V",
+      "email": "qa.client.destiny.m4rsgt@example.com",
+      "company": "Weissnat - Osinski",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "60d81a10-1d67-43b7-af54-5ca505200594",
+        "description": "QA service S2e9OP",
+        "quantity": 1,
+        "unit_price": 103,
+        "subtotal": 103
+      },
+      {
+        "id": "4d2bd23d-a4f7-49b2-a8b0-aa1928df5427",
+        "description": "QA support fZbNXx",
+        "quantity": 4,
+        "unit_price": 388,
+        "subtotal": 1552
+      }
+    ]
+  }
+}

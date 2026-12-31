@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "7ac4c75a-2f47-497a-9c8b-b8dfcd75a276",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Joanie Boyle",
+    "email": "delivered+sq42-99bb5209@resend.dev",
+    "company": "Harvey - Mertz",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-31T04:31:08.049565+00:00",
+    "updated_at": "2026-12-31T04:31:08.049565+00:00",
+    "deleted_at": null
+  }
+}

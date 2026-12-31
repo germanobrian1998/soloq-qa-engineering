@@ -1,0 +1,18 @@
+{
+  "clientId": "12692abf-2080-49ae-b09d-a3cd4b8feca4",
+  "dueDate": "2027-01-12",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service vMN6Co",
+      "quantity": 5,
+      "unitPrice": 485
+    },
+    {
+      "description": "QA support KaybCp",
+      "quantity": 7,
+      "unitPrice": 198
+    }
+  ],
+  "invoiceNumber": "SQ351-8b4d1581"
+}

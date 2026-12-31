@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "ab88b124-844e-4ada-b979-17730ab99c20",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Dayana Jones V",
+    "email": "qa.client.destiny.m4rsgt@example.com",
+    "company": "Weissnat - Osinski",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-31T04:31:34.437458+00:00",
+    "updated_at": "2026-12-31T04:31:34.437458+00:00",
+    "deleted_at": null
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "2d5b51a9-b6ce-4ed0-960b-50f83ee7bf7f",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "e9f120f8-1471-40a5-ae94-e2a6af4d1eaf",
+    "invoice_number": "SQ351-596c89d4",
+    "issue_date": "2026-12-31",
+    "due_date": "2027-01-11",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 2976,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 624.96,
+    "total": 3600.96,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-31T04:31:59.590382+00:00",
+    "updated_at": "2026-12-31T04:31:59.590382+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "e9f120f8-1471-40a5-ae94-e2a6af4d1eaf",
+      "name": "QA Akeem Ernser",
+      "email": "qa.client.jabari.aurbus@example.com",
+      "company": "O'Hara Group",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "2714a839-9636-4a94-82be-3e6390c25dfc",
+        "description": "QA service giq57D",
+        "quantity": 4,
+        "unit_price": 294,
+        "subtotal": 1176
+      },
+      {
+        "id": "94812a5e-d5f0-4d73-b594-01581dfa2349",
+        "description": "QA support s9nx4q",
+        "quantity": 6,
+        "unit_price": 300,
+        "subtotal": 1800
+      }
+    ]
+  }
+}

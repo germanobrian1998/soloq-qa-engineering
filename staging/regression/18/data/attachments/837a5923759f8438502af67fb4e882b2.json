@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "62b665c9-b8f3-4587-ad65-eed3247f6c6a",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Hilda Harber",
+    "email": "qa.client.holden.sbwkfn@example.com",
+    "company": "Heidenreich - Gulgowski",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-31T04:31:46.33899+00:00",
+    "updated_at": "2026-12-31T04:31:46.33899+00:00",
+    "deleted_at": null
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "86f48875-969b-442a-8ccb-b193a1902fea",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "af2ca51a-cb81-4df6-b114-a72fa810de8c",
+    "invoice_number": "INV-2026-0477",
+    "issue_date": "2026-12-31",
+    "due_date": "2027-01-30",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1973,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 414.33,
+    "total": 2387.33,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-31T04:31:26.974017+00:00",
+    "updated_at": "2026-12-31T04:31:26.974017+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "af2ca51a-cb81-4df6-b114-a72fa810de8c",
+      "name": "QA Elbert Ullrich",
+      "email": "delivered+sq42-80537d38@resend.dev",
+      "company": "Kovacek LLC",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "49df0044-4c7d-4202-bf73-79241907a44d",
+        "description": "QA service KCvjJ5",
+        "quantity": 1,
+        "unit_price": 203,
+        "subtotal": 203
+      },
+      {
+        "id": "94a082ae-7f5e-4f50-b5bd-1c17f1ecfdbc",
+        "description": "QA support QyIhsj",
+        "quantity": 5,
+        "unit_price": 354,
+        "subtotal": 1770
+      }
+    ]
+  }
+}

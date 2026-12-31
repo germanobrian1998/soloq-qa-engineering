@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "33bba8ee-ea6c-4ac4-9f7e-e43598ee8d7a",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Robert Klocko",
+    "email": "qa.client.stefanie.zhwgxs@example.com",
+    "company": "Balistreri, Hilpert and Johnston",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-31T04:31:50.898056+00:00",
+    "updated_at": "2026-12-31T04:31:50.898056+00:00",
+    "deleted_at": null
+  }
+}

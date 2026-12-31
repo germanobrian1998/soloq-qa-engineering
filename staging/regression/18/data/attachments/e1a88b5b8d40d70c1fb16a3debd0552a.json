@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "feefcb61-7e4e-4c06-9f4a-bde2fcdbba02",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "e96ef159-0db0-4cc8-950e-5b4dd267f000",
+    "invoice_number": "INV-2026-0478",
+    "issue_date": "2026-12-31",
+    "due_date": "2027-01-30",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 3340,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 701.4,
+    "total": 4041.4,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-31T04:32:46.066482+00:00",
+    "updated_at": "2026-12-31T04:32:46.066482+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "e96ef159-0db0-4cc8-950e-5b4dd267f000",
+      "name": "QA Sherry Cronin",
+      "email": "qa.client.reese.p2bctw@example.com",
+      "company": "Prosacco - McGlynn",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "899dd587-1202-4ddf-a39e-664ea30ed1c2",
+        "description": "QA service FTxhUc",
+        "quantity": 10,
+        "unit_price": 334,
+        "subtotal": 3340
+      }
+    ]
+  }
+}

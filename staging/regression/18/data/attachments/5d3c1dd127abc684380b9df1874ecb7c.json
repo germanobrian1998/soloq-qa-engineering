@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "0063c0d5-6654-44fb-bcf5-ce676836ff94",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Alexandrine Heaney",
+    "email": "delivered+sq42-f562e6c6@resend.dev",
+    "company": "Renner, Kirlin and Labadie",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-31T04:33:06.464607+00:00",
+    "updated_at": "2026-12-31T04:33:06.464607+00:00",
+    "deleted_at": null
+  }
+}

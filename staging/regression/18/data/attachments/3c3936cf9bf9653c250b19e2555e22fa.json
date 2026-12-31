@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "4bb50fc0-e882-4269-8f81-e47a7e80b99e",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "62b665c9-b8f3-4587-ad65-eed3247f6c6a",
+    "invoice_number": "SQ371-c8a187fb-D",
+    "issue_date": "2026-12-31",
+    "due_date": "2027-01-20",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 50,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 0,
+    "tax_amount": 0,
+    "total": 50,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-31T04:31:47.651696+00:00",
+    "updated_at": "2026-12-31T04:31:47.651696+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "62b665c9-b8f3-4587-ad65-eed3247f6c6a",
+      "name": "QA Hilda Harber",
+      "email": "qa.client.holden.sbwkfn@example.com",
+      "company": "Heidenreich - Gulgowski",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "034b6637-96f3-4b38-a0ff-369f243456f5",
+        "description": "QA draft D",
+        "quantity": 1,
+        "unit_price": 50,
+        "subtotal": 50
+      }
+    ]
+  }
+}

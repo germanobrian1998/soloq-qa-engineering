@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "3f888861-555d-4482-a65c-f5ecea04322b",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "2686686f-b3e6-4538-a38e-eeb529cc97a1",
+    "invoice_number": "SQ393-714e3006-A",
+    "issue_date": "2026-12-31",
+    "due_date": "2027-01-10",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1314,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 275.94,
+    "total": 1589.94,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-31T04:31:31.806809+00:00",
+    "updated_at": "2026-12-31T04:31:31.806809+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "2686686f-b3e6-4538-a38e-eeb529cc97a1",
+      "name": "QA Tommy Bailey",
+      "email": "qa.client.rhett.t25pg3@example.com",
+      "company": "Botsford Inc",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "e2469c38-881b-495b-b4de-1ccc0cbbaeaf",
+        "description": "QA service matFOu",
+        "quantity": 7,
+        "unit_price": 100,
+        "subtotal": 700
+      },
+      {
+        "id": "2dee4ad8-4f1d-4cd4-b83f-1d9854e91bf9",
+        "description": "QA support OtnPNj",
+        "quantity": 2,
+        "unit_price": 307,
+        "subtotal": 614
+      }
+    ]
+  }
+}

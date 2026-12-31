@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "0ed2c614-968b-431a-bef9-ed66b20ea13f",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "2962aeb7-1017-4fa5-aaab-0e6ac52ecef4",
+    "invoice_number": "SQ351-11170913",
+    "issue_date": "2026-12-31",
+    "due_date": "2027-01-18",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 2888,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 606.48,
+    "total": 3494.48,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-31T04:31:56.372983+00:00",
+    "updated_at": "2026-12-31T04:31:56.372983+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "2962aeb7-1017-4fa5-aaab-0e6ac52ecef4",
+      "name": "QA Sierra Koss",
+      "email": "qa.client.alana.bds4fc@example.com",
+      "company": "Halvorson - Schuster",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "401f1cfe-42b9-49c1-a6ed-3b770d000a09",
+        "description": "QA service OP9KOr",
+        "quantity": 1,
+        "unit_price": 184,
+        "subtotal": 184
+      },
+      {
+        "id": "879ec261-9ffe-4fff-9f8b-359bad050ac6",
+        "description": "QA support 10IYJk",
+        "quantity": 8,
+        "unit_price": 338,
+        "subtotal": 2704
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "af2ca51a-cb81-4df6-b114-a72fa810de8c",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Elbert Ullrich",
+    "email": "delivered+sq42-80537d38@resend.dev",
+    "company": "Kovacek LLC",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-31T04:31:26.584921+00:00",
+    "updated_at": "2026-12-31T04:31:26.584921+00:00",
+    "deleted_at": null
+  }
+}

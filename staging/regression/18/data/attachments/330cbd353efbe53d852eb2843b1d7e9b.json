@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "0366f034-670f-4bc6-bf11-9d755a99c149",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "91000d39-11fc-49ae-a20e-5adbd1fc74b6",
+    "invoice_number": "INV-2026-0478",
+    "issue_date": "2026-12-31",
+    "due_date": "2027-01-23",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 3123,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 655.83,
+    "total": 3778.83,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-31T04:32:04.525347+00:00",
+    "updated_at": "2026-12-31T04:32:04.525347+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "91000d39-11fc-49ae-a20e-5adbd1fc74b6",
+      "name": "QA Clementine Rutherford",
+      "email": "qa.client.willie.4um6fr@example.com",
+      "company": "Ledner - Williamson",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "ae9eba2f-1a7d-4b0c-ba91-56e55624099c",
+        "description": "QA service GQhb2X",
+        "quantity": 4,
+        "unit_price": 202,
+        "subtotal": 808
+      },
+      {
+        "id": "f3ae0a89-9c2f-462a-b09f-8398ba44eec7",
+        "description": "QA support Bffx3k",
+        "quantity": 5,
+        "unit_price": 463,
+        "subtotal": 2315
+      }
+    ]
+  }
+}

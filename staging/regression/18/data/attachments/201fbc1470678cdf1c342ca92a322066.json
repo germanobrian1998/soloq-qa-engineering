@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "7d977004-9b95-4658-9780-d0fe2d03d444",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "9f57f6f5-9ece-46c7-9fa1-3f9a71cb52c2",
+    "invoice_number": "INV-2026-0472",
+    "issue_date": "2026-12-31",
+    "due_date": "2027-01-30",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 759,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 159.39,
+    "total": 918.39,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-31T04:31:12.261927+00:00",
+    "updated_at": "2026-12-31T04:31:12.261927+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "9f57f6f5-9ece-46c7-9fa1-3f9a71cb52c2",
+      "name": "QA Jacey Schulist",
+      "email": "delivered+sq42-3c561b49@resend.dev",
+      "company": "Mann - Lindgren",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "2af0dcc3-9f24-4090-b8a9-75d195b4a2e9",
+        "description": "QA service Z6H0Um",
+        "quantity": 3,
+        "unit_price": 253,
+        "subtotal": 759
+      }
+    ]
+  }
+}

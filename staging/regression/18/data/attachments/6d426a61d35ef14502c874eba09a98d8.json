@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "f9c50020-4087-460b-88c4-2cb6e133430d",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "8f608ce8-03eb-42b7-b5ba-aa619b05743a",
+    "invoice_number": "SQ447-bf067e24-A",
+    "issue_date": "2026-12-31",
+    "due_date": "2027-01-04",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 454,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 95.34,
+    "total": 549.34,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-31T04:31:01.434561+00:00",
+    "updated_at": "2026-12-31T04:31:01.434561+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "8f608ce8-03eb-42b7-b5ba-aa619b05743a",
+      "name": "QA Mr. Julius McGlynn V",
+      "email": "qa.client.edd.ductrv@example.com",
+      "company": "Bauch LLC",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "50a79111-a90f-4b79-9d7e-8495aa1dfc49",
+        "description": "QA service 90rQH1",
+        "quantity": 5,
+        "unit_price": 25,
+        "subtotal": 125
+      },
+      {
+        "id": "f3b80ebe-f9ec-4b57-92b4-495087884617",
+        "description": "QA support 8qGpSM",
+        "quantity": 7,
+        "unit_price": 47,
+        "subtotal": 329
+      }
+    ]
+  }
+}

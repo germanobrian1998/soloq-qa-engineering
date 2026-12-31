@@ -1,0 +1,18 @@
+{
+  "clientId": "b7ca346d-1776-47f7-9fc2-27e98f72ddc1",
+  "dueDate": "2027-01-05",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service ttqDIP",
+      "quantity": 8,
+      "unitPrice": 166
+    },
+    {
+      "description": "QA support 6gngBC",
+      "quantity": 2,
+      "unitPrice": 223
+    }
+  ],
+  "invoiceNumber": "SQ393-5f5d1d7c-B"
+}

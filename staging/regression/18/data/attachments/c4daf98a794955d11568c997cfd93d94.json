@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "74501239-0a49-4491-b8cf-385487395f24",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "33bba8ee-ea6c-4ac4-9f7e-e43598ee8d7a",
+    "invoice_number": "SQ371-0baf0264-A",
+    "issue_date": "2026-12-31",
+    "due_date": "2027-01-10",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1000,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 0,
+    "tax_amount": 0,
+    "total": 1000,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-31T04:31:51.209402+00:00",
+    "updated_at": "2026-12-31T04:31:51.209402+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "33bba8ee-ea6c-4ac4-9f7e-e43598ee8d7a",
+      "name": "QA Robert Klocko",
+      "email": "qa.client.stefanie.zhwgxs@example.com",
+      "company": "Balistreri, Hilpert and Johnston",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "edab11e8-56a5-4551-93f0-5fdb3eadda13",
+        "description": "QA draft A",
+        "quantity": 1,
+        "unit_price": 1000,
+        "subtotal": 1000
+      }
+    ]
+  }
+}

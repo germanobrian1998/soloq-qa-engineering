@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "ac400f92-4d20-413c-ab4e-bc9dfe14349f",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Esta Bergnaum",
+    "email": "qa.client.dane.qq3tgw@example.com",
+    "company": "Ernser, Monahan and Veum",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-31T04:32:02.709445+00:00",
+    "updated_at": "2026-12-31T04:32:02.709445+00:00",
+    "deleted_at": null
+  }
+}

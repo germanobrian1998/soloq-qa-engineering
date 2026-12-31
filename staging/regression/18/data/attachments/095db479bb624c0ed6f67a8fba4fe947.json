@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "a4ad9161-c98e-4355-b776-cde9e8a99bad",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "c81517a0-55fc-4846-9954-692b902bbd53",
+    "invoice_number": "INV-2026-0476",
+    "issue_date": "2026-12-31",
+    "due_date": "2027-01-30",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 6984,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 1466.64,
+    "total": 8450.64,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-31T04:31:24.21487+00:00",
+    "updated_at": "2026-12-31T04:31:24.21487+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "c81517a0-55fc-4846-9954-692b902bbd53",
+      "name": "QA Miss Aleen Satterfield Sr.",
+      "email": "delivered+sq42-01236817@resend.dev",
+      "company": "Wisoky - Schroeder",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "d784ff51-0aa3-49fb-9e5e-45664d98eb5f",
+        "description": "QA service ZdUuQY",
+        "quantity": 9,
+        "unit_price": 360,
+        "subtotal": 3240
+      },
+      {
+        "id": "41597bca-6d8e-41a6-8aba-bcf7a9489569",
+        "description": "QA support Y9pu5o",
+        "quantity": 8,
+        "unit_price": 468,
+        "subtotal": 3744
+      }
+    ]
+  }
+}

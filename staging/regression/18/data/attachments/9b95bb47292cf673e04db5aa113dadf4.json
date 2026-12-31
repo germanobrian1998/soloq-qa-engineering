@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "13944334-d16a-4a3a-a1fd-ef89809a74b9",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "9a8be483-c5f7-480d-9d86-9de3badf65c6",
+    "invoice_number": "INV-2026-0475",
+    "issue_date": "2026-12-31",
+    "due_date": "2027-01-30",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1052,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 220.92,
+    "total": 1272.92,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-31T04:31:22.329404+00:00",
+    "updated_at": "2026-12-31T04:31:22.329404+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "9a8be483-c5f7-480d-9d86-9de3badf65c6",
+      "name": "QA Patty Feil",
+      "email": "delivered+sq42-db22ec38@resend.dev",
+      "company": "Boyer and Sons",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "14972c31-fd20-4ca6-86de-b5de8aec09aa",
+        "description": "QA service aaxqgE",
+        "quantity": 3,
+        "unit_price": 112,
+        "subtotal": 336
+      },
+      {
+        "id": "c4acd7ce-7162-4d37-bf80-65167099a513",
+        "description": "QA support At6rmi",
+        "quantity": 2,
+        "unit_price": 358,
+        "subtotal": 716
+      }
+    ]
+  }
+}

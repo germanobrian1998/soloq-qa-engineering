@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "2686686f-b3e6-4538-a38e-eeb529cc97a1",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Tommy Bailey",
+    "email": "qa.client.rhett.t25pg3@example.com",
+    "company": "Botsford Inc",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-31T04:31:31.527142+00:00",
+    "updated_at": "2026-12-31T04:31:31.527142+00:00",
+    "deleted_at": null
+  }
+}

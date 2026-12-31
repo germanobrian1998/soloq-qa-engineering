@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "41b18287-4bf0-467c-aac3-cd98a9bb1b87",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Greta Bashirian I",
+    "email": "qa.client.cordell.ivhptc@example.com",
+    "company": "Strosin, Fadel and Krajcik",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-31T04:32:00.908006+00:00",
+    "updated_at": "2026-12-31T04:32:00.908006+00:00",
+    "deleted_at": null
+  }
+}

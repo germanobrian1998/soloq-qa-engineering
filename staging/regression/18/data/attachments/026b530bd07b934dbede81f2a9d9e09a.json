@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "56c8b660-fa6f-42f4-9c3c-f6ae110db040",
+    "user_id": "10bada17-b432-42d7-b66f-e4f8a1e0e704",
+    "name": "QA Madilyn Skiles",
+    "email": "qa.client.mellie.cvwszb@example.com",
+    "company": "Simonis - Connelly",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-31T04:30:57.594099+00:00",
+    "updated_at": "2026-12-31T04:30:57.594099+00:00",
+    "deleted_at": null
+  }
+}

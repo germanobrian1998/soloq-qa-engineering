@@ -1,0 +1,69 @@
+{
+  "data": {
+    "id": "0366f034-670f-4bc6-bf11-9d755a99c149",
+    "invoice_number": "INV-2026-0478",
+    "issue_date": "2026-12-31",
+    "due_date": "2027-01-23",
+    "status": "draft",
+    "notes": null,
+    "terms": null,
+    "subtotal": 3123,
+    "discount_type": null,
+    "discount_value": 0,
+    "tax_rate": 21,
+    "tax_amount": 655.83,
+    "total": 3778.83,
+    "currency": "USD",
+    "client": {
+      "id": "91000d39-11fc-49ae-a20e-5adbd1fc74b6",
+      "name": "QA Clementine Rutherford",
+      "email": "qa.client.willie.4um6fr@example.com",
+      "phone": null,
+      "tax_id": null,
+      "address": null,
+      "company": "Ledner - Williamson"
+    },
+    "items": [
+      {
+        "id": "ae9eba2f-1a7d-4b0c-ba91-56e55624099c",
+        "description": "QA service GQhb2X",
+        "quantity": 4,
+        "unit_price": 202,
+        "subtotal": 808
+      },
+      {
+        "id": "f3ae0a89-9c2f-462a-b09f-8398ba44eec7",
+        "description": "QA support Bffx3k",
+        "quantity": 5,
+        "unit_price": 463,
+        "subtotal": 2315
+      }
+    ],
+    "business_profile": {
+      "business_name": "SoloQ QA Automation",
+      "contact_email": "***",
+      "contact_phone": null,
+      "address": null,
+      "tax_id": null,
+      "logo_url": null,
+      "default_terms": null
+    },
+    "payment_methods": [
+      {
+        "type": "bank_transfer",
+        "label": "Bank transfer",
+        "value": "{\"bank_name\":\"QA Bank\",\"account_number\":\"ES9121000418450200051332\",\"clabe\":\"\",\"cbu\":\"\"}"
+      },
+      {
+        "type": "paypal",
+        "label": "<script>x</script>",
+        "value": "{\"email\":\"brian@example.com\"}"
+      },
+      {
+        "type": "bank_transfer",
+        "label": "Third method",
+        "value": "{\"bank_name\":\"QA Bank 3\",\"account_number\":\"ABC123456\",\"clabe\":\"\",\"cbu\":\"\"}"
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "ceef0a2d-95a7-4573-9b89-e87d566f3e5d",
+    "user_id": "10bada17-b432-42d7-b66f-e4f8a1e0e704",
+    "client_id": "e7daa1d4-1631-4a3f-9698-3d1fcccb6fee",
+    "invoice_number": "SQ393-7c08c32c-B",
+    "issue_date": "2026-12-31",
+    "due_date": "2027-01-07",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1775,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 372.75,
+    "total": 2147.75,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-31T04:31:32.884595+00:00",
+    "updated_at": "2026-12-31T04:31:32.884595+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "e7daa1d4-1631-4a3f-9698-3d1fcccb6fee",
+      "name": "QA Marlee Jones",
+      "email": "qa.client.crystal.abtboi@example.com",
+      "company": "Gutmann, Crona-Little and Schamberger",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "02cfd52a-e6a4-4c62-857c-430be07f6487",
+        "description": "QA service jSvRs6",
+        "quantity": 2,
+        "unit_price": 325,
+        "subtotal": 650
+      },
+      {
+        "id": "f3ffa39f-462c-4ba2-b675-8812f51e60ff",
+        "description": "QA support IQD2Ej",
+        "quantity": 3,
+        "unit_price": 375,
+        "subtotal": 1125
+      }
+    ]
+  }
+}

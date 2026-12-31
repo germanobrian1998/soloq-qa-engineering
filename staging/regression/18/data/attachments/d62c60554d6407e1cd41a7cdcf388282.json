@@ -1,0 +1,18 @@
+{
+  "clientId": "4f250101-6b9f-48fe-b9f0-43050f423e45",
+  "dueDate": "2027-01-11",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service chBYs4",
+      "quantity": 9,
+      "unitPrice": 225
+    },
+    {
+      "description": "QA support PXEPAK",
+      "quantity": 1,
+      "unitPrice": 328
+    }
+  ],
+  "invoiceNumber": "SQ447-5798a208-B"
+}

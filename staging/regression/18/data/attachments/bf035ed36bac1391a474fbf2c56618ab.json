@@ -1,0 +1,18 @@
+{
+  "clientId": "0c17f7c4-1f94-455e-9ec2-6e3594a1ab6b",
+  "dueDate": "2027-01-04",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service bZguRK",
+      "quantity": 9,
+      "unitPrice": 399
+    },
+    {
+      "description": "QA support N52RI1",
+      "quantity": 8,
+      "unitPrice": 119
+    }
+  ],
+  "invoiceNumber": "SQ447-57042cf9-A"
+}

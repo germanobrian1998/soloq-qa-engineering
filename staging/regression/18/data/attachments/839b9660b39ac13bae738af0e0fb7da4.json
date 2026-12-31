@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "f478c333-1638-4913-b321-d137ce242db4",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Ms. Pam McKenzie",
+    "email": "delivered+sq42-615b0acb@resend.dev",
+    "company": "Osinski - Gleason",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-31T04:32:53.029588+00:00",
+    "updated_at": "2026-12-31T04:32:53.029588+00:00",
+    "deleted_at": null
+  }
+}

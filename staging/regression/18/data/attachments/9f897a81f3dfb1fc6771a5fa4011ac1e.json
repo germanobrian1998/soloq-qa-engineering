@@ -1,0 +1,12 @@
+{
+  "clientId": "027f61e2-6e3d-4f22-a567-e6f7907e975c",
+  "dueDate": "2027-01-30",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service MLIrjN",
+      "quantity": 5,
+      "unitPrice": 228
+    }
+  ]
+}

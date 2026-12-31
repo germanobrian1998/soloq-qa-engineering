@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "e81ff4b9-2cde-4dbd-983f-6604f9359afa",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "f2ff98a7-929c-4969-87ff-2ec6832a1d1e",
+    "invoice_number": "INV-2026-0473",
+    "issue_date": "2026-12-31",
+    "due_date": "2027-01-30",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 5674,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 1191.54,
+    "total": 6865.54,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-31T04:31:17.793735+00:00",
+    "updated_at": "2026-12-31T04:31:17.793735+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "f2ff98a7-929c-4969-87ff-2ec6832a1d1e",
+      "name": "QA Otilia Simonis PhD",
+      "email": "delivered+sq42-f825b767@resend.dev",
+      "company": "Jones, Schumm and Mraz",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "8e387541-2080-4e68-8013-c274d432e19b",
+        "description": "QA service 4hS3Gx",
+        "quantity": 6,
+        "unit_price": 451,
+        "subtotal": 2706
+      },
+      {
+        "id": "2a5aed09-7256-48cf-a9f7-fd53f5912382",
+        "description": "QA support 1ocOkt",
+        "quantity": 7,
+        "unit_price": 424,
+        "subtotal": 2968
+      }
+    ]
+  }
+}

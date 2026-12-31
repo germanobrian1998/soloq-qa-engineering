@@ -1,0 +1,12 @@
+{
+  "clientId": "0063c0d5-6654-44fb-bcf5-ce676836ff94",
+  "dueDate": "2027-01-30",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service LRkrRQ",
+      "quantity": 3,
+      "unitPrice": 32
+    }
+  ]
+}

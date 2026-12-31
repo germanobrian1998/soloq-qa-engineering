@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "5dedf55e-170d-49b1-a431-e1461b5e3c9a",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "4b3ae279-36e2-444a-80c7-30298d3c9f04",
+    "invoice_number": "SQ371-269e6da5-E",
+    "issue_date": "2026-12-31",
+    "due_date": "2027-01-05",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 9,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 0,
+    "tax_amount": 0,
+    "total": 9,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-31T04:31:43.587983+00:00",
+    "updated_at": "2026-12-31T04:31:43.587983+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "4b3ae279-36e2-444a-80c7-30298d3c9f04",
+      "name": "QA Mr. Garth Kovacek-Senger",
+      "email": "qa.client.kameron.otozqs@example.com",
+      "company": "McKenzie and Sons",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "5bc8a299-1a4e-400c-b127-30c12a954276",
+        "description": "QA draft E",
+        "quantity": 1,
+        "unit_price": 9,
+        "subtotal": 9
+      }
+    ]
+  }
+}

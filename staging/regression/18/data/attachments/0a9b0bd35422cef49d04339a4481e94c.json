@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "a374d867-ed90-44fd-a8e6-d3600896d29e",
+    "user_id": "10bada17-b432-42d7-b66f-e4f8a1e0e704",
+    "client_id": "4f250101-6b9f-48fe-b9f0-43050f423e45",
+    "invoice_number": "SQ447-bf067e24-B",
+    "issue_date": "2026-12-31",
+    "due_date": "2027-01-07",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 3141,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 659.61,
+    "total": 3800.61,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-31T04:31:02.373543+00:00",
+    "updated_at": "2026-12-31T04:31:02.373543+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "4f250101-6b9f-48fe-b9f0-43050f423e45",
+      "name": "QA Gennaro Koelpin",
+      "email": "qa.client.maeve.yjdvkj@example.com",
+      "company": "Schroeder Group",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "b04654bc-1332-4f01-af7f-46c3555b9e3b",
+        "description": "QA service jxgYQA",
+        "quantity": 5,
+        "unit_price": 411,
+        "subtotal": 2055
+      },
+      {
+        "id": "4ed09bee-8db5-4a5d-ade9-733ac474052f",
+        "description": "QA support yLBHKK",
+        "quantity": 6,
+        "unit_price": 181,
+        "subtotal": 1086
+      }
+    ]
+  }
+}

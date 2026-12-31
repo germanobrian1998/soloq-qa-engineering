@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "19a5d72f-3570-4663-aa4b-329ed2af43b6",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "f478c333-1638-4913-b321-d137ce242db4",
+    "invoice_number": "INV-2026-0478",
+    "issue_date": "2026-12-31",
+    "due_date": "2027-01-30",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1975,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 414.75,
+    "total": 2389.75,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-31T04:32:53.461077+00:00",
+    "updated_at": "2026-12-31T04:32:53.461077+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "f478c333-1638-4913-b321-d137ce242db4",
+      "name": "QA Ms. Pam McKenzie",
+      "email": "delivered+sq42-615b0acb@resend.dev",
+      "company": "Osinski - Gleason",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "b6bf6974-de0b-41a8-a97c-97fca1abe1bd",
+        "description": "QA service wutgg4",
+        "quantity": 5,
+        "unit_price": 150,
+        "subtotal": 750
+      },
+      {
+        "id": "0c08c2e2-8277-47ce-b177-8ac7020cd6d5",
+        "description": "QA support UAEaVm",
+        "quantity": 7,
+        "unit_price": 175,
+        "subtotal": 1225
+      }
+    ]
+  }
+}

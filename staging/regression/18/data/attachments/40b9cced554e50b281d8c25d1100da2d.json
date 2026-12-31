@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "2962aeb7-1017-4fa5-aaab-0e6ac52ecef4",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Sierra Koss",
+    "email": "qa.client.alana.bds4fc@example.com",
+    "company": "Halvorson - Schuster",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-31T04:31:56.104823+00:00",
+    "updated_at": "2026-12-31T04:31:56.104823+00:00",
+    "deleted_at": null
+  }
+}

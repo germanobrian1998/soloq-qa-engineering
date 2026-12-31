@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "b6aeb9c9-1f67-4c32-8014-8a9b20577e2d",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "1c7bd2f3-421a-41f2-80e6-384de8970819",
+    "invoice_number": "INV-2026-0471",
+    "issue_date": "2026-12-31",
+    "due_date": "2027-01-30",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 5538,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 1162.98,
+    "total": 6700.98,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-31T04:31:05.374907+00:00",
+    "updated_at": "2026-12-31T04:31:05.374907+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "1c7bd2f3-421a-41f2-80e6-384de8970819",
+      "name": "QA Daron Borer",
+      "email": "delivered+sq42-b686c889@resend.dev",
+      "company": "VonRueden, Beer and Fahey",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "247649eb-866a-4f49-8433-b8bddc123f98",
+        "description": "QA service Tx1c1b",
+        "quantity": 9,
+        "unit_price": 468,
+        "subtotal": 4212
+      },
+      {
+        "id": "0e97b064-2a1e-41f6-b4b1-e95d4b964d60",
+        "description": "QA support CH69ey",
+        "quantity": 3,
+        "unit_price": 442,
+        "subtotal": 1326
+      }
+    ]
+  }
+}

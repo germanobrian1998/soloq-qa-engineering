@@ -1,0 +1,72 @@
+{
+  "data": [
+    {
+      "id": "8d40f55d-28c9-4b05-85d3-9d71dcb7baea",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "949dc138-3b70-4d8b-8984-d7de9694d906",
+      "invoice_number": "SQ371-e694e1a1-B",
+      "issue_date": "2026-12-31",
+      "due_date": "2027-01-30",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 50,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 50,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-31T04:31:37.923056+00:00",
+      "updated_at": "2026-12-31T04:31:37.967227+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "949dc138-3b70-4d8b-8984-d7de9694d906",
+        "name": "QA Charlie Beier",
+        "email": "qa.client.cullen.bizgdg@example.com",
+        "tax_id": null,
+        "company": "McKenzie, Maggio and Mann"
+      }
+    },
+    {
+      "id": "f289bebe-d2a6-4bcf-826c-c3cea3e0d8f2",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "949dc138-3b70-4d8b-8984-d7de9694d906",
+      "invoice_number": "SQ371-e694e1a1-E",
+      "issue_date": "2026-12-31",
+      "due_date": "2027-01-05",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 9,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 9,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-31T04:31:38.834307+00:00",
+      "updated_at": "2026-12-31T04:31:38.895296+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "949dc138-3b70-4d8b-8984-d7de9694d906",
+        "name": "QA Charlie Beier",
+        "email": "qa.client.cullen.bizgdg@example.com",
+        "tax_id": null,
+        "company": "McKenzie, Maggio and Mann"
+      }
+    }
+  ],
+  "pagination": {
+    "page": 3,
+    "limit": 2,
+    "total": 6,
+    "totalPages": 3
+  }
+}

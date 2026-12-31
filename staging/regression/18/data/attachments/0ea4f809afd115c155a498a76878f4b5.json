@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "f967689d-dfc6-46b0-bc2d-0548ce4a182e",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "0c17f7c4-1f94-455e-9ec2-6e3594a1ab6b",
+    "invoice_number": "SQ447-57042cf9-A",
+    "issue_date": "2026-12-31",
+    "due_date": "2027-01-04",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 4543,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 954.03,
+    "total": 5497.03,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-31T04:30:56.887508+00:00",
+    "updated_at": "2026-12-31T04:30:56.887508+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "0c17f7c4-1f94-455e-9ec2-6e3594a1ab6b",
+      "name": "QA Jarod Boyer PhD",
+      "email": "qa.client.davonte.t7ojvm@example.com",
+      "company": "Pollich - Quigley",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "d2f57fff-ecc7-422a-a270-9863d0ac258f",
+        "description": "QA service bZguRK",
+        "quantity": 9,
+        "unit_price": 399,
+        "subtotal": 3591
+      },
+      {
+        "id": "8f9e9a5b-5f4b-48cf-830a-1f4f99f53974",
+        "description": "QA support N52RI1",
+        "quantity": 8,
+        "unit_price": 119,
+        "subtotal": 952
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "e05f95fb-3e34-41ca-b356-2e494b2e0f73",
+    "user_id": "10bada17-b432-42d7-b66f-e4f8a1e0e704",
+    "client_id": "9e25081f-b27b-4ec1-8860-8676a46a3245",
+    "invoice_number": "SQ393-bcf40213-B",
+    "issue_date": "2026-12-31",
+    "due_date": "2027-01-07",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 410,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 86.1,
+    "total": 496.1,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-31T04:31:35.534741+00:00",
+    "updated_at": "2026-12-31T04:31:35.534741+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "9e25081f-b27b-4ec1-8860-8676a46a3245",
+      "name": "QA Miss Lizeth Nader",
+      "email": "qa.client.aniya.wpoco4@example.com",
+      "company": "Gutmann, Waters and Altenwerth",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "1f635384-9353-4558-9874-5a67c269bf4f",
+        "description": "QA service 3TmqIm",
+        "quantity": 1,
+        "unit_price": 300,
+        "subtotal": 300
+      },
+      {
+        "id": "4a38d308-8866-4633-b4f1-ee39920d77d6",
+        "description": "QA support 5O7KSo",
+        "quantity": 10,
+        "unit_price": 11,
+        "subtotal": 110
+      }
+    ]
+  }
+}

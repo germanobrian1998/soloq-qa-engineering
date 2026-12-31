@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "49c43de8-6753-4bff-ac71-4c2de64fb4f3",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "12692abf-2080-49ae-b09d-a3cd4b8feca4",
+    "invoice_number": "SQ351-8b4d1581",
+    "issue_date": "2026-12-31",
+    "due_date": "2027-01-12",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 3811,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 800.31,
+    "total": 4611.31,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-31T04:31:57.956733+00:00",
+    "updated_at": "2026-12-31T04:31:57.956733+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "12692abf-2080-49ae-b09d-a3cd4b8feca4",
+      "name": "QA Freeda Ziemann IV",
+      "email": "qa.client.rickie.sgm5m1@example.com",
+      "company": "Glover-Labadie, Hahn and Emard",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "3789b6fe-f454-4304-b2f3-2979ab29476a",
+        "description": "QA service vMN6Co",
+        "quantity": 5,
+        "unit_price": 485,
+        "subtotal": 2425
+      },
+      {
+        "id": "f0e1563b-275e-4991-bbc1-b343c19e927d",
+        "description": "QA support KaybCp",
+        "quantity": 7,
+        "unit_price": 198,
+        "subtotal": 1386
+      }
+    ]
+  }
+}

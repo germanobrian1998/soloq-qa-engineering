@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "91000d39-11fc-49ae-a20e-5adbd1fc74b6",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Clementine Rutherford",
+    "email": "qa.client.willie.4um6fr@example.com",
+    "company": "Ledner - Williamson",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-31T04:32:04.203333+00:00",
+    "updated_at": "2026-12-31T04:32:04.203333+00:00",
+    "deleted_at": null
+  }
+}

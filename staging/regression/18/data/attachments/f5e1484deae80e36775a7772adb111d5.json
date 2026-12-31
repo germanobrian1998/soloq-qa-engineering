@@ -1,0 +1,18 @@
+{
+  "clientId": "ac400f92-4d20-413c-ab4e-bc9dfe14349f",
+  "dueDate": "2027-01-21",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service qO5yjE",
+      "quantity": 6,
+      "unitPrice": 140
+    },
+    {
+      "description": "QA support mlzI2P",
+      "quantity": 7,
+      "unitPrice": 448
+    }
+  ],
+  "invoiceNumber": "SQ351-090c1ef5"
+}

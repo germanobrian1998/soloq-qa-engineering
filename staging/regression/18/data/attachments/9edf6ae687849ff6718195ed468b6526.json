@@ -1,0 +1,18 @@
+{
+  "clientId": "e7daa1d4-1631-4a3f-9698-3d1fcccb6fee",
+  "dueDate": "2027-01-07",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service jSvRs6",
+      "quantity": 2,
+      "unitPrice": 325
+    },
+    {
+      "description": "QA support IQD2Ej",
+      "quantity": 3,
+      "unitPrice": 375
+    }
+  ],
+  "invoiceNumber": "SQ393-7c08c32c-B"
+}

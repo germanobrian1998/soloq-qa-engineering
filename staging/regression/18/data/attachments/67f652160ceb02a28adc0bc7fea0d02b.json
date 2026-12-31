@@ -1,0 +1,12 @@
+{
+  "clientId": "e96ef159-0db0-4cc8-950e-5b4dd267f000",
+  "dueDate": "2027-01-30",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service FTxhUc",
+      "quantity": 10,
+      "unitPrice": 334
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "22675d2a-fb9d-467a-957a-f801a17c5adc",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Stan Vandervort",
+    "email": "qa.client.loma.i5neiu@example.com",
+    "company": "Renner LLC",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-31T04:30:52.341275+00:00",
+    "updated_at": "2026-12-31T04:30:52.341275+00:00",
+    "deleted_at": null
+  }
+}

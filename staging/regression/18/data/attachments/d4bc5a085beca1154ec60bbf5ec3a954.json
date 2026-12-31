@@ -1,0 +1,69 @@
+{
+  "data": {
+    "id": "a4ad9161-c98e-4355-b776-cde9e8a99bad",
+    "invoice_number": "INV-2026-0476",
+    "issue_date": "2026-12-31",
+    "due_date": "2027-01-30",
+    "status": "sent",
+    "notes": null,
+    "terms": null,
+    "subtotal": 6984,
+    "discount_type": null,
+    "discount_value": 0,
+    "tax_rate": 21,
+    "tax_amount": 1466.64,
+    "total": 8450.64,
+    "currency": "USD",
+    "client": {
+      "id": "c81517a0-55fc-4846-9954-692b902bbd53",
+      "name": "QA Miss Aleen Satterfield Sr.",
+      "email": "delivered+sq42-01236817@resend.dev",
+      "phone": null,
+      "tax_id": null,
+      "address": null,
+      "company": "Wisoky - Schroeder"
+    },
+    "items": [
+      {
+        "id": "d784ff51-0aa3-49fb-9e5e-45664d98eb5f",
+        "description": "QA service ZdUuQY",
+        "quantity": 9,
+        "unit_price": 360,
+        "subtotal": 3240
+      },
+      {
+        "id": "41597bca-6d8e-41a6-8aba-bcf7a9489569",
+        "description": "QA support Y9pu5o",
+        "quantity": 8,
+        "unit_price": 468,
+        "subtotal": 3744
+      }
+    ],
+    "business_profile": {
+      "business_name": "SoloQ QA Automation",
+      "contact_email": "***",
+      "contact_phone": null,
+      "address": null,
+      "tax_id": null,
+      "logo_url": null,
+      "default_terms": null
+    },
+    "payment_methods": [
+      {
+        "type": "bank_transfer",
+        "label": "Bank transfer",
+        "value": "{\"bank_name\":\"QA Bank\",\"account_number\":\"ES9121000418450200051332\",\"clabe\":\"\",\"cbu\":\"\"}"
+      },
+      {
+        "type": "paypal",
+        "label": "<script>x</script>",
+        "value": "{\"email\":\"brian@example.com\"}"
+      },
+      {
+        "type": "bank_transfer",
+        "label": "Third method",
+        "value": "{\"bank_name\":\"QA Bank 3\",\"account_number\":\"ABC123456\",\"clabe\":\"\",\"cbu\":\"\"}"
+      }
+    ]
+  }
+}

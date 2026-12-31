@@ -1,0 +1,41 @@
+{
+  "data": [
+    {
+      "id": "166418d2-7300-48a9-b71c-64ad61da961a",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "41b18287-4bf0-467c-aac3-cd98a9bb1b87",
+      "invoice_number": "SQ351-a0b9f4ad",
+      "issue_date": "2026-12-31",
+      "due_date": "2027-01-02",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 2550,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 21,
+      "tax_amount": 535.5,
+      "total": 3085.5,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-31T04:32:01.210659+00:00",
+      "updated_at": "2026-12-31T04:32:01.270934+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "41b18287-4bf0-467c-aac3-cd98a9bb1b87",
+        "name": "QA Greta Bashirian I",
+        "email": "qa.client.cordell.ivhptc@example.com",
+        "tax_id": null,
+        "company": "Strosin, Fadel and Krajcik"
+      }
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "limit": 20,
+    "total": 1,
+    "totalPages": 1
+  }
+}

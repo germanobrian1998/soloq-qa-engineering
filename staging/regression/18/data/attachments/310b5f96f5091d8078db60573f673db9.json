@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "1c7bd2f3-421a-41f2-80e6-384de8970819",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Daron Borer",
+    "email": "delivered+sq42-b686c889@resend.dev",
+    "company": "VonRueden, Beer and Fahey",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-31T04:31:05.057822+00:00",
+    "updated_at": "2026-12-31T04:31:05.057822+00:00",
+    "deleted_at": null
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "data": {
+    "id": "e81ff4b9-2cde-4dbd-983f-6604f9359afa",
+    "invoice_number": "INV-2026-0473",
+    "issue_date": "2026-12-31",
+    "due_date": "2027-01-30",
+    "status": "sent",
+    "notes": null,
+    "terms": null,
+    "subtotal": 5674,
+    "discount_type": null,
+    "discount_value": 0,
+    "tax_rate": 21,
+    "tax_amount": 1191.54,
+    "total": 6865.54,
+    "currency": "USD",
+    "client": {
+      "id": "f2ff98a7-929c-4969-87ff-2ec6832a1d1e",
+      "name": "QA Otilia Simonis PhD",
+      "email": "delivered+sq42-f825b767@resend.dev",
+      "phone": null,
+      "tax_id": null,
+      "address": null,
+      "company": "Jones, Schumm and Mraz"
+    },
+    "items": [
+      {
+        "id": "8e387541-2080-4e68-8013-c274d432e19b",
+        "description": "QA service 4hS3Gx",
+        "quantity": 6,
+        "unit_price": 451,
+        "subtotal": 2706
+      },
+      {
+        "id": "2a5aed09-7256-48cf-a9f7-fd53f5912382",
+        "description": "QA support 1ocOkt",
+        "quantity": 7,
+        "unit_price": 424,
+        "subtotal": 2968
+      }
+    ],
+    "business_profile": {
+      "business_name": "SoloQ QA Automation",
+      "contact_email": "***",
+      "contact_phone": null,
+      "address": null,
+      "tax_id": null,
+      "logo_url": null,
+      "default_terms": null
+    },
+    "payment_methods": [
+      {
+        "type": "bank_transfer",
+        "label": "Bank transfer",
+        "value": "{\"bank_name\":\"QA Bank\",\"account_number\":\"ES9121000418450200051332\",\"clabe\":\"\",\"cbu\":\"\"}"
+      },
+      {
+        "type": "paypal",
+        "label": "<script>x</script>",
+        "value": "{\"email\":\"brian@example.com\"}"
+      },
+      {
+        "type": "bank_transfer",
+        "label": "Third method",
+        "value": "{\"bank_name\":\"QA Bank 3\",\"account_number\":\"ABC123456\",\"clabe\":\"\",\"cbu\":\"\"}"
+      }
+    ]
+  }
+}

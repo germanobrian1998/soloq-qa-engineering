@@ -1,0 +1,72 @@
+{
+  "data": [
+    {
+      "id": "d34b55de-61dd-49b9-8ab8-c774a542bfeb",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "33bba8ee-ea6c-4ac4-9f7e-e43598ee8d7a",
+      "invoice_number": "SQ371-0baf0264-B",
+      "issue_date": "2026-12-31",
+      "due_date": "2027-01-30",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 50,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 50,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-31T04:31:51.526695+00:00",
+      "updated_at": "2026-12-31T04:31:51.5847+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "33bba8ee-ea6c-4ac4-9f7e-e43598ee8d7a",
+        "name": "QA Robert Klocko",
+        "email": "qa.client.stefanie.zhwgxs@example.com",
+        "tax_id": null,
+        "company": "Balistreri, Hilpert and Johnston"
+      }
+    },
+    {
+      "id": "a461c834-e6b6-4467-8772-ce9a2d24b84b",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "33bba8ee-ea6c-4ac4-9f7e-e43598ee8d7a",
+      "invoice_number": "SQ371-0baf0264-C",
+      "issue_date": "2026-12-31",
+      "due_date": "2027-01-20",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 99.99,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 99.99,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-31T04:31:51.849013+00:00",
+      "updated_at": "2026-12-31T04:31:51.882061+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "33bba8ee-ea6c-4ac4-9f7e-e43598ee8d7a",
+        "name": "QA Robert Klocko",
+        "email": "qa.client.stefanie.zhwgxs@example.com",
+        "tax_id": null,
+        "company": "Balistreri, Hilpert and Johnston"
+      }
+    }
+  ],
+  "pagination": {
+    "page": 2,
+    "limit": 2,
+    "total": 6,
+    "totalPages": 3
+  }
+}

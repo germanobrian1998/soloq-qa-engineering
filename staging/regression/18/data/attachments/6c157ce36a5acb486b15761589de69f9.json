@@ -1,0 +1,12 @@
+{
+  "clientId": "2242ca3b-71e3-466e-8c6d-1de6f1112912",
+  "dueDate": "2027-01-30",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service AKABGe",
+      "quantity": 7,
+      "unitPrice": 285
+    }
+  ]
+}

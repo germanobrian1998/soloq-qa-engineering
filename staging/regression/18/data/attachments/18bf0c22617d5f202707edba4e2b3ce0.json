@@ -1,0 +1,17 @@
+{
+  "clientId": "91000d39-11fc-49ae-a20e-5adbd1fc74b6",
+  "dueDate": "2027-01-23",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service GQhb2X",
+      "quantity": 4,
+      "unitPrice": 202
+    },
+    {
+      "description": "QA support Bffx3k",
+      "quantity": 5,
+      "unitPrice": 463
+    }
+  ]
+}

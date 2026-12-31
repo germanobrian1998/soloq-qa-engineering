@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "eab64dcf-4659-4b1e-bd7e-558e1631e459",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "027f61e2-6e3d-4f22-a567-e6f7907e975c",
+    "invoice_number": "INV-2026-0479",
+    "issue_date": "2026-12-31",
+    "due_date": "2027-01-30",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1140,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 239.4,
+    "total": 1379.4,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-31T04:33:01.888455+00:00",
+    "updated_at": "2026-12-31T04:33:01.888455+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "027f61e2-6e3d-4f22-a567-e6f7907e975c",
+      "name": "QA Miss Earline Grady",
+      "email": "qa.client.jackie.gdqq7s@example.com",
+      "company": "Lind - Brown",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "54222715-c579-4f92-ba40-407c5ecd21e4",
+        "description": "QA service MLIrjN",
+        "quantity": 5,
+        "unit_price": 228,
+        "subtotal": 1140
+      }
+    ]
+  }
+}

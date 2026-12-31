@@ -66,6 +66,7 @@
 
 import type { BoardBucket, BoardLang } from './lib/board-setup.ts';
 import type { Capability } from './lib/capability-selection.ts';
+import type { GitExec } from './lib/git-state.ts';
 import type { Harness } from './lib/harness-selection.ts';
 import type { IssueTracker } from './lib/issue-tracker.ts';
 import type { HintTool } from './lib/os-hints.ts';
@@ -95,7 +96,7 @@ import {
   toSiteSlug,
   writeAtlassianUrlToYaml,
 } from './lib/atlassian-instance.ts';
-import { applyChoices, BOARD_COLUMNS, boardStatusPlan, boardSummaryLine, columnsListing, defaultBoardJql, fillBoardIfValid, loadSyncedCatalogs, splitSuggestions } from './lib/board-setup.ts';
+import { applyChoices, BOARD_COLUMNS, boardStatusPlan, boardSummaryLine, columnsListing, fillBoardIfValid, loadSyncedCatalogs, splitSuggestions } from './lib/board-setup.ts';
 import {
   CAPABILITIES,
   CAPABILITIES_KEY,
@@ -106,6 +107,7 @@ import {
 } from './lib/capability-selection.ts';
 import { removeRetiredEnvLines, retiredEnvKeysIn } from './lib/env-schema.ts';
 import { gitFailureMessage, publishBranch, remoteBranchState } from './lib/git-errors.ts';
+import { commitPaths, createInitialCommit, currentBranch, hasCommits, IDENTITY_COMMANDS, pendingConfigPaths, readOrigin, releaseTemplateOrigin, visibilitiesFor } from './lib/git-state.ts';
 import { CLI_LOGINS, HARNESS_LEVEL_MCPS } from './lib/harness-level-mcps.ts';
 import {
   declaredHarnesses,
@@ -137,6 +139,8 @@ import { pickLang } from './lib/ui/strings.ts';
 import { devLinkedDestinations } from './lib/user-skills-update.ts';
 import { runVariablesFlow } from './lib/variables-flow.ts';
 import { criticalVars, nonCriticalVars, valueSourceOf, VAR_MANIFEST, varsFor, whyWeAsk } from './lib/variables-manifest.ts';
+import { agentOpeners, pendingMcps } from './lib/wrap-up.ts';
+import { parseXrayPaste } from './lib/xray-paste.ts';
 import { runSetupPreflight } from './preflight.ts';
 
 // ============================================================================
@@ -144,6 +148,19 @@ import { runSetupPreflight } from './preflight.ts';
 // ============================================================================
 
 export type AgentId = 'claude-code' | 'opencode' | 'codex' | 'pi' | 'antigravity' | 'copilot';
+
+export const SKILLS_CLI_AGENTS: Record<AgentId, readonly string[]> = {
+  'claude-code': ['claude-code'],
+  'opencode': ['opencode'],
+  'codex': ['codex'],
+  'pi': ['pi'],
+  'antigravity': ['antigravity', 'antigravity-cli'],
+  'copilot': ['github-copilot'],
+};
+
+function skillsCliAgentIds(agents: AgentId[]): string[] {
+  return [...new Set(agents.flatMap(agent => SKILLS_CLI_AGENTS[agent]))];
+}
 
 type InstallStatus = 'installed' | 'skipped' | 'failed' | 'declined';
 
@@ -444,7 +461,7 @@ export function buildCommunitySkillArgs(
   if (item.skill && item.skill !== '*') { args.push('--skill', item.skill); }
   if (level === 'global') {
     args.push('--global');
-    for (const agent of agents) { args.push('--agent', agent); }
+    for (const id of skillsCliAgentIds(agents)) { args.push('--agent', id); }
   }
   else {
     args.push('--agent', 'universal');
@@ -463,6 +480,8 @@ export async function addCommunitySkill(
   base: string,
   env: Record<string, string | undefined> = process.env,
 ): Promise<{ devLinks: string[], result: StreamResult | null }> {
+  // With no `--agent`, `skills add --global --yes` installs for every agent it knows.
+  if (level === 'global' && skillsCliAgentIds(agents).length === 0) { return { devLinks: [], result: null }; }
   const devLinks = devLinkedDestinations(item.skill, level, base, env, item.package);
   if (devLinks.length > 0) { return { devLinks, result: null }; }
   return { devLinks, result: await run(buildCommunitySkillArgs(item, level, agents)) };
@@ -903,7 +922,7 @@ export async function runStreamed(
  */
 export function failureReason(output: string): string {
   const lines = output.replace(ANSI, '').split(/\r?\n|\r/).map(l => l.replace(/^[\s│└┌◇◒◐◓◑]+/, '').trim()).filter(Boolean);
-  const named = lines.filter(l => /error|fail|not found|no valid|no skills|denied|timed? ?out|could not|cannot/i.test(l));
+  const named = lines.filter(l => /error|fail|invalid|not found|no valid|no skills|denied|timed? ?out|could not|cannot/i.test(l));
   return (named.at(-1) ?? lines.at(-1) ?? 'unknown error').slice(0, 160);
 }
 
@@ -1398,12 +1417,15 @@ export function partitionDeclinedSkills(
 }
 
 /**
- * User-level skills with no entry at all in `state.skills` (never installed,
- * declined, failed or skipped): the ones added to the list after the stamped
- * first run. They are offered again even when the step is already stamped.
+ * User-level skills with no entry in `state.skills` (added to the list after the
+ * stamped first run) or recorded as `failed`. They are offered again even when
+ * the step is already stamped.
  */
 export function pendingUserSkills(list: ReadonlyArray<CommunitySkill>, skills: Record<string, string>): CommunitySkill[] {
-  return list.filter(item => skills[`community:global:${describeSkill(item)}`] === undefined);
+  return list.filter((item) => {
+    const status = skills[`community:global:${describeSkill(item)}`];
+    return status === undefined || status === 'failed';
+  });
 }
 
 /**
@@ -1501,6 +1523,10 @@ async function runCommunityStep(
     return;
   }
   if (list.length === 0) { step.end('skipped', tr('ninguna configurada', 'none configured')); return; }
+  if (level === 'global' && skillsCliAgentIds(agents).length === 0) {
+    step.end('skipped', tr('ningún agente elegido: no se instala para todos a ciegas', 'no agent chosen: not installing for every agent blindly'));
+    return;
+  }
   const newUserSkills = level === 'global' && (picked?.length ?? 0) > 0;
   if (!shouldRunStep(state, key, forceKeys) && !FORCE_COMMUNITY && !newUserSkills) {
     step.end('skipped', tr('ya instaladas en una corrida anterior', 'already installed in an earlier run'));
@@ -2267,18 +2293,78 @@ function writeTemplateMarker(): void {
 
 const unverifiedNote = (url: string): string => tr(`${url} (subida hecha; no se pudo releer el remoto)`, `${url} (pushed; the remote could not be read back)`);
 
+const repoGit: GitExec = args => tryRun('git', ['-C', REPO_ROOT, ...args]);
+const escapeMarkup = (text: string): string => text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+
+async function ensureInitialCommit(): Promise<boolean> {
+  if (hasCommits(repoGit)) { return true; }
+  const title = tr('Primer commit', 'First commit');
+  const end = (status: 'ok' | 'skipped' | 'failed', note?: string): void => { UI!.step({ phase: 'github', title }).end(status, note); };
+  const later = tr('Haz el commit y vuelve a correr el instalador.', 'Commit and run the installer again.');
+  const go = !NON_INTERACTIVE && await ask<boolean>({
+    id: 'gh-initial-commit',
+    kind: 'confirm',
+    kicker: 'Git',
+    title: tr('El proyecto no tiene ningún commit. Lo creamos ahora?', 'The project has no commit yet. Create it now?'),
+    why: tr('Sin un commit no hay nada que subir. Incluye todo lo que <code>.gitignore</code> no excluye.', 'Without a commit there is nothing to push. It includes everything <code>.gitignore</code> does not exclude.'),
+    spec: { yes: tr('Sí, crearlo', 'Yes, create it'), no: tr('No', 'No') },
+    default: true,
+  });
+  if (!go) { end('skipped', tr(`Sin commits no se sube nada. ${later}`, `Nothing is pushed without a commit. ${later}`)); return false; }
+  const res = createInitialCommit(repoGit, () => existsSync(join(REPO_ROOT, '.gitignore')));
+  if (res.ok) { end('ok'); return true; }
+  const why = res.reason === 'identity'
+    ? tr(`git no sabe quién eres. Corre ${res.missing.map(k => `<code>${IDENTITY_COMMANDS[k]}</code>`).join(' y ')}.`, `git does not know who you are. Run ${res.missing.map(k => `<code>${IDENTITY_COMMANDS[k]}</code>`).join(' and ')}.`)
+    : res.reason === 'gitignore'
+      ? tr('Falta un <code>.gitignore</code> que excluya <code>.env</code>; no se agrega nada para no subir secretos.', 'No <code>.gitignore</code> excludes <code>.env</code>; nothing is staged so no secret gets pushed.')
+      : res.reason === 'env-tracked'
+        ? tr('<code>.env</code> está en el índice de git. Sácalo con <code>git rm --cached .env</code>.', '<code>.env</code> is in the git index. Remove it with <code>git rm --cached .env</code>.')
+        : escapeMarkup(res.detail);
+  end('failed', `${why} ${later}`);
+  return false;
+}
+
+async function syncInstallerConfig(state: InstallState): Promise<void> {
+  if (NON_INTERACTIVE || !state.github?.pushed || !hasCommits(repoGit)) { return; }
+  const paths = pendingConfigPaths(repoGit);
+  if (paths.length === 0) { return; }
+  const branch = currentBranch(repoGit);
+  const title = tr('Subir la configuración del instalador', 'Push the installer configuration');
+  const manual = tr(`Después: <code>git add .agents</code>, <code>git commit</code> y <code>git push -u origin ${branch}</code>.`, `Later: <code>git add .agents</code>, <code>git commit</code> and <code>git push -u origin ${branch}</code>.`);
+  const list = paths.map(p => `<code>${escapeMarkup(p)}</code>`).join(', ');
+  const go = await ask<boolean>({
+    id: 'gh-config-commit',
+    kind: 'confirm',
+    kicker: 'Git',
+    title: tr('Hacemos commit de la configuración y la subimos?', 'Commit the configuration and push it?'),
+    why: tr(`El remoto todavía no la tiene: ${list}.`, `The remote does not have it yet: ${list}.`),
+    spec: { yes: tr('Sí, subirla', 'Yes, push it'), no: tr('Después', 'Later') },
+    default: true,
+  });
+  const step = UI!.step({ phase: 'github', title });
+  if (!go) { step.end('skipped', manual); return; }
+  const commit = commitPaths(repoGit, paths);
+  if (!commit.ok) { step.end('failed', `${escapeMarkup(commit.detail.slice(-300))} ${manual}`); return; }
+  const push = await publishBranch(gitRunner(step), branch, schannelOptions());
+  if (push.pushed) { step.end('ok', state.github.url); return; }
+  step.end('failed', tr(`El commit quedó local y la subida falló. ${gitFailureMessage(push.failure, 'es', push.stderr)} Después: <code>git push -u origin ${branch}</code>.`, `The commit stayed local and the push failed. ${gitFailureMessage(push.failure, 'en', push.stderr)} Later: <code>git push -u origin ${branch}</code>.`));
+}
+
 async function setupGithubRemote(state: InstallState, forceKeys: Set<string>): Promise<void> {
   const key = '13-github-repo';
   const title = tr('Repositorio en GitHub', 'GitHub repository');
   const skip = (note: string): void => { UI!.step({ phase: 'github', why: 'gh', title }).end('skipped', note); };
 
-  const branchRes = spawnSync('git', ['rev-parse', '--abbrev-ref', 'HEAD'], { cwd: REPO_ROOT, encoding: 'utf8' });
-  const currentBranch = branchRes.status === 0 ? branchRes.stdout.trim() : 'main';
+  let origin = readOrigin(repoGit, TEMPLATE_MARKER);
+  if (origin.kind === 'template' && state.github && `${state.github.account}/${state.github.repo}`.toLowerCase() === TEMPLATE_MARKER) { delete state.github; }
+  let branch = currentBranch(repoGit);
 
   // A recorded repo whose push never landed: retry the push only (analysis §8 #7).
   if (state.github && state.github.pushed === false) {
-    const step = UI!.step({ phase: 'github', title: tr(`Subir la rama ${currentBranch}`, `Push the ${currentBranch} branch`) });
-    const push = await publishBranch(gitRunner(step), currentBranch, schannelOptions());
+    if (!await ensureInitialCommit()) { return; }
+    branch = currentBranch(repoGit);
+    const step = UI!.step({ phase: 'github', title: tr(`Subir la rama ${branch}`, `Push the ${branch} branch`) });
+    const push = await publishBranch(gitRunner(step), branch, schannelOptions());
     if (push.pushed) {
       state.github.pushed = true;
       markStepDone(state, key);
@@ -2287,7 +2373,7 @@ async function setupGithubRemote(state: InstallState, forceKeys: Set<string>): P
     }
     else {
       saveState(state);
-      step.end('failed', tr(`El repositorio existe pero la subida falló. ${gitFailureMessage(push.failure, 'es', push.stderr)} Después corre <code>git push -u origin ${currentBranch}</code>.`, `The repository exists but the push failed. ${gitFailureMessage(push.failure, 'en', push.stderr)} Then run <code>git push -u origin ${currentBranch}</code>.`));
+      step.end('failed', tr(`El repositorio existe pero la subida falló. ${gitFailureMessage(push.failure, 'es', push.stderr)} Después corre <code>git push -u origin ${branch}</code>.`, `The repository exists but the push failed. ${gitFailureMessage(push.failure, 'en', push.stderr)} Then run <code>git push -u origin ${branch}</code>.`));
     }
     return;
   }
@@ -2304,20 +2390,16 @@ async function setupGithubRemote(state: InstallState, forceKeys: Set<string>): P
   }
 
   // An `origin` this installer did not create (a manual `gh repo create`, a clone): record it, create nothing.
-  if (!state.github) {
-    const originUrl = tryRun('git', ['remote', 'get-url', 'origin']);
-    if (originUrl.ok) {
-      const url = originUrl.stdout.trim();
-      // SSH (git@github.com:owner/repo.git) and HTTPS (https://github.com/owner/repo[.git]).
-      const match = url.match(/github\.com[:/]([^/]+)\/([^/.]+)(?:\.git)?$/);
-      if (match) {
-        const [, account, repo] = match;
-        state.github = { account, repo, visibility: 'unknown', url: `https://github.com/${account}/${repo}`, createdAt: 'pre-existing', pushed: await remoteBranchState(gitRunner(), currentBranch, schannelOptions()) === 'present' };
-        markStepDone(state, key);
-        skip(tr(`ya tiene remoto: ${state.github.url}`, `already has a remote: ${state.github.url}`));
-        return;
-      }
-    }
+  if (!state.github && origin.kind === 'own') {
+    const { account, repo } = origin;
+    state.github = { account, repo, visibility: 'unknown', url: `https://github.com/${account}/${repo}`, createdAt: 'pre-existing', pushed: hasCommits(repoGit) && await remoteBranchState(gitRunner(), branch, schannelOptions()) === 'present' };
+    markStepDone(state, key);
+    skip(tr(`ya tiene remoto: ${state.github.url}`, `already has a remote: ${state.github.url}`));
+    return;
+  }
+  if (origin.kind === 'foreign') {
+    skip(tr(`<code>origin</code> ya apunta a <code>${escapeMarkup(origin.url)}</code>, fuera de GitHub: no se crea otro repositorio.`, `<code>origin</code> already points at <code>${escapeMarkup(origin.url)}</code>, outside GitHub: no other repository is created.`));
+    return;
   }
 
   const gh = detectGh();
@@ -2334,6 +2416,8 @@ async function setupGithubRemote(state: InstallState, forceKeys: Set<string>): P
     default: true,
   });
   if (!want) { skip(tr('solo local. Después: <code>gh repo create --source=. --remote=origin --push</code>', 'local only. Later: <code>gh repo create --source=. --remote=origin --push</code>')); return; }
+  if (!await ensureInitialCommit()) { return; }
+  branch = currentBranch(repoGit);
 
   let defaultRepoName = 'my-project';
   try {
@@ -2369,10 +2453,10 @@ async function setupGithubRemote(state: InstallState, forceKeys: Set<string>): P
     title: tr('Quién puede verlo?', 'Who can see it?'),
     spec: {
       options: [
-        { value: 'private', label: tr('Privado', 'Private'), desc: tr('Solo quien invites. En GitHub Free los minutos de Actions son limitados.', 'Only the people you invite. On GitHub Free, Actions minutes are limited.') },
-        { value: 'public', label: tr('Público', 'Public'), desc: tr('Cualquiera en internet. Actions gratis e ilimitado; recomendado para QA en GitHub Free, sin secretos en el código.', 'Anyone on the internet. Free, unlimited Actions; recommended for QA on GitHub Free, with no secrets in the code.'), rec: true },
-        { value: 'internal', label: tr('Interno', 'Internal'), desc: tr('Toda la organización (solo organizaciones).', 'The whole organization (organizations only).') },
-      ],
+        { value: 'private' as const, label: tr('Privado', 'Private'), desc: tr('Solo quien invites. Ojo: en GitHub Free un repo privado no admite Branch Rulesets ni auto-merge, y los minutos de Actions son limitados.', 'Only the people you invite. Note: on GitHub Free a private repository supports neither Branch Rulesets nor auto-merge, and Actions minutes are limited.') },
+        { value: 'public' as const, label: tr('Público', 'Public'), desc: tr('Cualquiera en internet. Actions gratis e ilimitado; recomendado para QA en GitHub Free, sin secretos en el código.', 'Anyone on the internet. Free, unlimited Actions; recommended for QA on GitHub Free, with no secrets in the code.'), rec: true },
+        { value: 'internal' as const, label: tr('Interno', 'Internal'), desc: tr('Toda la organización (solo organizaciones).', 'The whole organization (organizations only).') },
+      ].filter(o => visibilitiesFor(account, userLogin).includes(o.value)),
     },
     default: 'private',
   });
@@ -2391,6 +2475,11 @@ async function setupGithubRemote(state: InstallState, forceKeys: Set<string>): P
   if (!repoName) { skip(tr('nombre de repositorio inválido', 'invalid repository name')); return; }
 
   const create = UI!.step({ phase: 'github', title: tr(`Crear <code>${account}/${repoName}</code> (${visibility})`, `Create <code>${account}/${repoName}</code> (${visibility})`) });
+  if (origin.kind === 'template' && !releaseTemplateOrigin(repoGit)) {
+    create.end('failed', tr('<code>origin</code> apunta a la plantilla y no se pudo liberar. Corre <code>git remote remove origin</code>.', '<code>origin</code> points at the template and could not be freed. Run <code>git remote remove origin</code>.'));
+    return;
+  }
+  origin = { kind: 'none' };
   const createRes = await runStreamed('gh', ['repo', 'create', `${account}/${repoName}`, `--${visibility}`, '--source=.', '--remote=origin'], { step: create, timeoutMs: 120_000 });
   if (createRes.code !== 0) {
     create.end('failed', tr('No se creó el remoto; los archivos locales quedan intactos. Puedes reintentar después.', 'The remote was NOT created; local files are intact. You can retry later.'));
@@ -2402,8 +2491,8 @@ async function setupGithubRemote(state: InstallState, forceKeys: Set<string>): P
   saveState(state);
   create.end('ok', url);
 
-  const push = UI!.step({ phase: 'github', title: tr(`Subir la rama ${currentBranch}`, `Push the ${currentBranch} branch`), detail: tr('los hooks pre-push corren sus comprobaciones', 'the pre-push hooks run their checks') });
-  const pushRes = await publishBranch(gitRunner(push), currentBranch, schannelOptions());
+  const push = UI!.step({ phase: 'github', title: tr(`Subir la rama ${branch}`, `Push the ${branch} branch`), detail: tr('los hooks pre-push corren sus comprobaciones', 'the pre-push hooks run their checks') });
+  const pushRes = await publishBranch(gitRunner(push), branch, schannelOptions());
   if (pushRes.pushed) {
     state.github.pushed = true;
     markStepDone(state, key);
@@ -2412,7 +2501,7 @@ async function setupGithubRemote(state: InstallState, forceKeys: Set<string>): P
   }
   else {
     saveState(state);
-    push.end('failed', tr(`El repositorio se creó pero la subida falló. ${gitFailureMessage(pushRes.failure, 'es', pushRes.stderr)} Después corre <code>git push -u origin ${currentBranch}</code>, o vuelve a correr el instalador.`, `The repository was created but the push failed. ${gitFailureMessage(pushRes.failure, 'en', pushRes.stderr)} Then run <code>git push -u origin ${currentBranch}</code>, or run the installer again.`));
+    push.end('failed', tr(`El repositorio se creó pero la subida falló. ${gitFailureMessage(pushRes.failure, 'es', pushRes.stderr)} Después corre <code>git push -u origin ${branch}</code>, o vuelve a correr el instalador.`, `The repository was created but the push failed. ${gitFailureMessage(pushRes.failure, 'en', pushRes.stderr)} Then run <code>git push -u origin ${branch}</code>, or run the installer again.`));
   }
 }
 
@@ -3337,7 +3426,6 @@ async function jiraCatalogsStep(state: InstallState): Promise<void> {
   let key = '';
   try { key = readProjectValues().key; }
   catch { key = ''; }
-  // Without the site or the pair there is no own catalog to read: the reference one is the useful default.
   reloadDotEnv();
   let siteKnown = true;
   try { resolveAtlassianInstance(); }
@@ -3349,16 +3437,16 @@ async function jiraCatalogsStep(state: InstallState): Promise<void> {
     kicker: tr('Catálogos', 'Catalogs'),
     title: tr('De dónde traemos los campos y flujos de Jira?', 'Where do we get the Jira fields and workflows from?'),
     g: 'jira',
-    why: tr('Las skills mueven tickets entre estados y llenan campos. Necesitan saber cómo se llaman en tu Jira.', 'The skills move tickets between statuses and fill fields. They need to know what they are called in your Jira.'),
+    why: tr('Las skills mueven tickets entre estados y llenan campos. Necesitan saber cómo se llaman en tu Jira.<br><b>Si tu proyecto es de UPEX, elegí el catálogo UPEX.</b>', 'The skills move tickets between statuses and fill fields. They need to know what they are called in your Jira.<br><b>If your project is a UPEX project, choose the UPEX catalog.</b>'),
     spec: {
       options: [
-        { value: 'own', label: key ? tr(`De mi proyecto ${key}`, `From my ${key} project`) : tr('De mi propio Jira', 'From my own Jira'), desc: credsReady ? tr('Lee tu Jira real. Necesita permiso de administrador del proyecto.', 'Reads your real Jira. Needs project administrator permission.') : tr('Lee tu Jira real. Faltan el sitio, el correo o el token de Atlassian.', 'Reads your real Jira. The Atlassian site, email or token is missing.'), rec: credsReady },
-        { value: 'upex', label: tr('El catálogo de referencia de UPEX', 'The UPEX reference catalog'), desc: tr('Se descarga de GitHub. Sin permiso de administrador.', 'Downloads from GitHub. No administrator permission.'), rec: !credsReady },
-        { value: 'skip', label: tr('Saltar', 'Skip'), desc: tr('Lo corres después con <code>bun run jira:sync-fields</code>.', 'Run it later with <code>bun run jira:sync-fields</code>.') },
+        { value: 'own', label: key ? tr(`De mi proyecto ${key}`, `From my ${key} project`) : tr('De mi propio Jira', 'From my own Jira'), desc: credsReady ? tr('Lee tu Jira real. Necesita permiso de administrador del proyecto.', 'Reads your real Jira. Needs project administrator permission.') : tr('Lee tu Jira real. Faltan el sitio, el correo o el token de Atlassian.', 'Reads your real Jira. The Atlassian site, email or token is missing.') },
+        { value: 'upex', label: tr('El catálogo de referencia de UPEX', 'The UPEX reference catalog'), desc: tr('Se descarga de GitHub. Sin permiso de administrador.', 'Downloads from GitHub. No administrator permission.') },
+        { value: 'skip', label: tr('Saltar', 'Skip'), desc: tr('Lo corres después con <code>bun run jira:sync-fields</code>.', 'Run it later with <code>bun run jira:sync-fields</code>.'), rec: true },
       ],
       cta: tr('Traer catálogos', 'Get catalogs'),
     },
-    default: credsReady ? 'own' : 'upex',
+    default: 'skip',
   });
   if (mode === 'own') {
     // own — live-fetch from the person's site: credentials first.
@@ -3455,11 +3543,27 @@ async function tmsModalityStep(): Promise<void> {
   if (modality === 'jira-xray') {
     const envValues = parseEnvFile(await readFile(ENV_PATH, 'utf8'));
     const keys: Record<string, string> = {};
-    for (const name of ['XRAY_CLIENT_ID', 'XRAY_CLIENT_SECRET']) {
+    const names = ['XRAY_CLIENT_ID', 'XRAY_CLIENT_SECRET'] as const;
+    for (const name of names) {
       const existing = (envValues[name] ?? process.env[name] ?? '').trim();
-      if (existing) { keys[name] = existing; continue; }
-      const v = await askVar(name, { title: name === 'XRAY_CLIENT_ID' ? tr('Pega el Client ID de tu clave de API de Xray', 'Paste the Client ID of your Xray API key') : tr('Pega el Client Secret de tu clave de API de Xray', 'Paste the Client Secret of your Xray API key'), why: [whyLine(name), tr('Lo creas en Xray Cloud → Global Settings → API Keys.', 'Create it in Xray Cloud → Global Settings → API Keys.')].filter(Boolean).join(' ') });
-      if (v) { keys[name] = v; process.env[name] = v; }
+      if (existing) { keys[name] = existing; }
+    }
+    for (const name of names) {
+      if (keys[name]) { continue; }
+      const raw = await askVar(name, {
+        title: name === 'XRAY_CLIENT_ID' ? tr('Pega el Client ID de tu clave de API de Xray', 'Paste the Client ID of your Xray API key') : tr('Pega el Client Secret de tu clave de API de Xray', 'Paste the Client Secret of your Xray API key'),
+        why: [
+          whyLine(name),
+          tr('Lo creas en Xray Cloud → Global Settings → API Keys.', 'Create it in Xray Cloud → Global Settings → API Keys.'),
+          tr('Puedes pegar un solo valor o las dos líneas juntas (<code>XRAY_CLIENT_ID=…</code> y <code>XRAY_CLIENT_SECRET=…</code>).', 'Paste a single value, or both lines at once (<code>XRAY_CLIENT_ID=…</code> and <code>XRAY_CLIENT_SECRET=…</code>).'),
+          tr('<b>Si estás en UPEX, Aurora te envía estas credenciales por Slack.</b>', '<b>If you are at UPEX, Aurora sends you these credentials on Slack.</b>'),
+        ].filter(Boolean).join(' '),
+      });
+      for (const [found, value] of Object.entries(parseXrayPaste(raw, name))) {
+        UI!.journal.redactor.add(value);
+        keys[found] = value;
+        process.env[found] = value;
+      }
     }
     xrayKeys = Boolean(keys.XRAY_CLIENT_ID) && Boolean(keys.XRAY_CLIENT_SECRET);
     const fresh = Object.fromEntries(Object.entries(keys).filter(([k, v]) => (envValues[k] ?? '').trim() !== v));
@@ -3485,7 +3589,7 @@ async function tmsModalityStep(): Promise<void> {
  * synced: before that no workflow is known, and the Project phase (which runs
  * earlier) could never suggest one. Statuses the heuristic recognises are sorted
  * without a question and reported in one line; the person is asked only for
- * `board.jql` when it is missing and for each status only they can place.
+ * each status only they can place.
  * Written only when `board:check` accepts the result (`fillBoardIfValid`), so a
  * missing key or host leaves the yaml alone.
  */
@@ -3529,34 +3633,15 @@ async function boardStatusesStep(): Promise<void> {
     suggestions = applyChoices(suggestions, choices);
   }
 
-  let jql: string | null = null;
-  if (plan.needsJql) {
-    let key = '';
-    try { key = readProjectValues().key; }
-    catch { key = ''; }
-    const fallback = defaultBoardJql(key) ?? '';
-    const values = await ask<string[]>({
-      id: 'board-jql',
-      kind: 'text',
-      kicker: tr('Sprint Board', 'Sprint Board'),
-      title: tr('Qué tickets muestra el Sprint Board?', 'Which tickets does the Sprint Board show?'),
-      g: 'jira',
-      why: tr('Una consulta JQL: por defecto, las historias del sprint abierto de tu proyecto.', 'A JQL query: by default, the stories of your project\'s open sprint.'),
-      spec: { fields: [{ id: 'jql', label: tr('Consulta JQL', 'JQL query'), short: 'JQL', placeholder: 'project = PROJ AND sprint in openSprints() AND issuetype = Story', value: fallback }], cta: tr('Guardar', 'Save') },
-      default: [fallback],
-    });
-    jql = (values[0] ?? '').trim() || null;
-  }
-
   const step = UI!.step({ phase: 'jira', title });
-  const result = fillBoardIfValid(text, { suggestions, jql }, catalogs);
+  const result = fillBoardIfValid(text, { suggestions }, catalogs);
   if (!result.ok) {
     step.end('warn', `${tr('Sin escribir: <code>bun run board:check</code> lo rechazaría', 'Not written: <code>bun run board:check</code> would refuse it')} (${result.errors[0]}). ${tr('Completa eso y corre <code>bun run agents:setup</code>.', 'Fill that in, then run <code>bun run agents:setup</code>.')}`);
     return;
   }
   writeFileSync(PROJECT_YAML_FILE, result.text, 'utf8');
   const left = ambiguous.length - Math.min(ambiguous.length, MAX_STATUS_QUESTIONS);
-  step.end('ok', `${boardSummaryLine(suggestions, lang)}${left > 0 ? tr(` · ${left} más quedaron como sugerimos`, ` · ${left} more kept as suggested`) : ''}${jql ? tr(' · consulta de tickets guardada', ' · ticket query saved') : ''}`);
+  step.end('ok', `${boardSummaryLine(suggestions, lang)}${left > 0 ? tr(` · ${left} más quedaron como sugerimos`, ` · ${left} more kept as suggested`) : ''}`);
 }
 
 async function jiraCheckStep(state: InstallState): Promise<void> {
@@ -3721,8 +3806,21 @@ function buildReport(state: InstallState, ui: InstallerUi): { title: string, ton
   else if (!SKIP_JIRA && state.postInstall.jiraCheck !== 'completed') {
     next.push({ title: tr('Valida el manifiesto de Jira', 'Validate the Jira manifest'), cmd: 'bun run jira:check' });
   }
-  const opener = state.agents.includes('claude-code') ? 'claude' : state.agents.includes('codex') ? 'codex' : state.agents.includes('opencode') ? 'opencode' : state.agents.includes('pi') ? 'pi' : state.agents.includes('antigravity') ? 'agy' : 'copilot';
-  next.push({ title: tr('Abre tu agente en esta carpeta', 'Open your agent in this folder'), text: tr('Ábrelo directo, sin envolverlo en otro comando: cada servidor MCP lee <code>.env</code> por su cuenta, así ningún valor llega al shell del agente.', 'Open it directly, without wrapping it in another command: every MCP server reads <code>.env</code> itself, so no value reaches the agent\'s shell.'), cmd: opener });
+  const openers = agentOpeners(state.agents);
+  const openText = tr('Ábrelo directo, sin envolverlo en otro comando: cada servidor MCP lee <code>.env</code> por su cuenta, así ningún valor llega al shell del agente.', 'Open it directly, without wrapping it in another command: every MCP server reads <code>.env</code> itself, so no value reaches the agent\'s shell.');
+  next.push(openers.length === 1
+    ? { title: tr('Abre tu agente en esta carpeta', 'Open your agent in this folder'), text: openText, cmd: openers[0].cmd }
+    : { title: tr('Abre en esta carpeta el agente que prefieras', 'Open whichever agent you prefer in this folder'), text: `${openText}${openers.length ? `<br>${openers.map(o => `${o.label}: <code>${o.cmd}</code>`).join(' · ')}` : ''}` });
+  const envNow = existsSync(ENV_PATH) ? parseEnvFile(readFileSync(ENV_PATH, 'utf8')) : {};
+  const waiting = pendingMcps(CANONICAL_MCPS, state.mcps, MCP_SERVER_SECRETS, name => (envNow[name] ?? '').trim().length > 0);
+  if (waiting.length > 0) {
+    const ready = CANONICAL_MCPS.length - waiting.length;
+    const list = waiting.map(w => `<b>${w.id}</b>${w.purpose ? ` (${tr(w.purpose.es, w.purpose.en)})` : ''}${w.missing.length ? `: ${w.missing.join(', ')}` : ''}`).join('<br>');
+    next.push({
+      title: tr(`Servidores MCP: ${ready} de ${CANONICAL_MCPS.length} listos`, `MCP servers: ${ready} of ${CANONICAL_MCPS.length} ready`),
+      text: tr(`Un servidor MCP le da a tu agente una herramienta extra. La instalación no falló: a estos les faltan datos de tu proyecto.<br>${list}<br>Si los quieres, escribe esas variables en <code>.env</code> y reinicia la sesión del agente. Si no, puedes dejarlos así.`, `An MCP server gives your agent an extra tool. The install did not fail: these still lack data from your project.<br>${list}<br>If you want them, write those variables in <code>.env</code> and restart the agent session. Otherwise you can leave them as they are.`),
+    });
+  }
   if (state.agents.includes('pi')) {
     next.push({ title: tr('Confía esta carpeta en Pi', 'Trust this folder in Pi'), text: tr('Sin esa confianza, Pi carga <code>AGENTS.md</code> y nada más: ni skills, ni MCP, ni el adaptador. Dentro de Pi: <code>/trust</code>.', 'Without it, Pi loads <code>AGENTS.md</code> and nothing else: no skills, no MCP, no adapter. Inside Pi: <code>/trust</code>.') });
   }
@@ -4128,6 +4226,7 @@ async function main(): Promise<void> {
   }
   await setupGithubRemote(state, forceKeys);
   await gitPolicyStep(state, forceKeys);
+  await syncInstallerConfig(state);
   ui.phaseEnd('github');
 
   // ── verify ─────────────────────────────────────────────────────────────
@@ -4138,8 +4237,8 @@ async function main(): Promise<void> {
     const configured = CANONICAL_MCPS.filter(id => state.mcps[id] === 'configured-with-key' || state.mcps[id] === 'configured-no-key');
     const placeholder = CANONICAL_MCPS.filter(id => state.mcps[id] === 'placeholder');
     step.end(configured.length === CANONICAL_MCPS.length ? 'ok' : 'warn', tr(
-      `${configured.length} de ${CANONICAL_MCPS.length} listos${placeholder.length ? ` · esperan sus variables: ${placeholder.join(', ')}` : ''}`,
-      `${configured.length} of ${CANONICAL_MCPS.length} ready${placeholder.length ? ` · waiting for their variables: ${placeholder.join(', ')}` : ''}`,
+      `${configured.length} de ${CANONICAL_MCPS.length} listos${placeholder.length ? ` · esperan sus variables en .env: ${placeholder.join(', ')} (el resumen final explica cómo completarlos)` : ''}`,
+      `${configured.length} of ${CANONICAL_MCPS.length} ready${placeholder.length ? ` · waiting for their variables in .env: ${placeholder.join(', ')} (the final summary says how to complete them)` : ''}`,
     ));
   }
   {

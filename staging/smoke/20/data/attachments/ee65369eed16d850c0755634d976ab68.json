@@ -1,0 +1,72 @@
+{
+  "data": [
+    {
+      "id": "e30cc63a-3b4a-4dd8-a6ce-19a5ead19d66",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "80c591aa-d869-4dae-bfdd-2bbdba46637b",
+      "invoice_number": "SQ371-704c1c82-A",
+      "issue_date": "2026-12-31",
+      "due_date": "2027-01-10",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 1000,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 1000,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-31T09:04:18.924294+00:00",
+      "updated_at": "2026-12-31T09:04:18.983065+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "80c591aa-d869-4dae-bfdd-2bbdba46637b",
+        "name": "QA Stephon Feest PhD",
+        "email": "qa.client.amya.sq4dr4@example.com",
+        "tax_id": null,
+        "company": "Connelly Inc"
+      }
+    },
+    {
+      "id": "b7569154-9027-45de-aef9-c57619f244ad",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "80c591aa-d869-4dae-bfdd-2bbdba46637b",
+      "invoice_number": "SQ371-704c1c82-E",
+      "issue_date": "2026-12-31",
+      "due_date": "2027-01-05",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 9,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 9,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-31T09:04:20.369087+00:00",
+      "updated_at": "2026-12-31T09:04:20.404145+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "80c591aa-d869-4dae-bfdd-2bbdba46637b",
+        "name": "QA Stephon Feest PhD",
+        "email": "qa.client.amya.sq4dr4@example.com",
+        "tax_id": null,
+        "company": "Connelly Inc"
+      }
+    }
+  ],
+  "pagination": {
+    "page": 3,
+    "limit": 2,
+    "total": 6,
+    "totalPages": 3
+  }
+}

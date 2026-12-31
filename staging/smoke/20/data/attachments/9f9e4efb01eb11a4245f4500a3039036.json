@@ -1,0 +1,17 @@
+{
+  "clientId": "47be3f30-f19e-4eae-9548-383eef5c40a9",
+  "dueDate": "2027-01-30",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service QG9T61",
+      "quantity": 4,
+      "unitPrice": 367
+    },
+    {
+      "description": "QA support mQbc5s",
+      "quantity": 9,
+      "unitPrice": 366
+    }
+  ]
+}

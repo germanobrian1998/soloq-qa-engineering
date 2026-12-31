@@ -1,0 +1,12 @@
+{
+  "clientId": "bacaca93-3b5a-4a5e-9663-49e6535f440e",
+  "dueDate": "2027-01-30",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service CaT5Xg",
+      "quantity": 5,
+      "unitPrice": 358
+    }
+  ]
+}

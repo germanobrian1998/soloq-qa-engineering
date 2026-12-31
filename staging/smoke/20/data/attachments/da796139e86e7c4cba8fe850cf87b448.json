@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "1e4b9fce-9d60-49da-bafa-80f33c51a36f",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "af3bc5cb-c191-4f30-96ae-3d290c3dfe07",
+    "invoice_number": "SQ371-121a6144-F",
+    "issue_date": "2026-12-31",
+    "due_date": "2027-01-20",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 100,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 0,
+    "tax_amount": 0,
+    "total": 100,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-31T09:04:03.842548+00:00",
+    "updated_at": "2026-12-31T09:04:03.842548+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "af3bc5cb-c191-4f30-96ae-3d290c3dfe07",
+      "name": "QA Ward Aufderhar",
+      "email": "qa.client.berneice.q3l2rs@example.com",
+      "company": "Hand Inc",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "8d9c1803-44ca-4579-889a-571ba69cbd26",
+        "description": "QA draft F",
+        "quantity": 1,
+        "unit_price": 100,
+        "subtotal": 100
+      }
+    ]
+  }
+}

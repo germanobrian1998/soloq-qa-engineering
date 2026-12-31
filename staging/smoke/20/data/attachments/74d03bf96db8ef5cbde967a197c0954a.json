@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "a1b4b1d6-649a-44e5-9c81-fc530cc21358",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "19f3431f-614a-43cb-9f82-2a1c903256dc",
+    "invoice_number": "SQ371-b94e3689-C",
+    "issue_date": "2026-12-31",
+    "due_date": "2027-01-20",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 99.99,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 0,
+    "tax_amount": 0,
+    "total": 99.99,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-31T09:04:14.163436+00:00",
+    "updated_at": "2026-12-31T09:04:14.163436+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "19f3431f-614a-43cb-9f82-2a1c903256dc",
+      "name": "QA Earl Botsford",
+      "email": "qa.client.annabel.n3w3ad@example.com",
+      "company": "Mills - Wisozk",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "a6fa7a7a-bc08-4008-a3c8-1ee5a46a1874",
+        "description": "QA draft C",
+        "quantity": 1,
+        "unit_price": 99.99,
+        "subtotal": 99.99
+      }
+    ]
+  }
+}

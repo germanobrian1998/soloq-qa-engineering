@@ -1,0 +1,62 @@
+{
+  "data": {
+    "id": "1d3bf775-f8e0-4431-b734-052da33aa8ec",
+    "invoice_number": "INV-2026-0480",
+    "issue_date": "2026-12-31",
+    "due_date": "2027-01-30",
+    "status": "sent",
+    "notes": null,
+    "terms": null,
+    "subtotal": 1790,
+    "discount_type": null,
+    "discount_value": 0,
+    "tax_rate": 21,
+    "tax_amount": 375.9,
+    "total": 2165.9,
+    "currency": "USD",
+    "client": {
+      "id": "bacaca93-3b5a-4a5e-9663-49e6535f440e",
+      "name": "QA Maddison Bode",
+      "email": "delivered+sq42-8bca50ca@resend.dev",
+      "phone": null,
+      "tax_id": null,
+      "address": null,
+      "company": "Schiller - Nolan"
+    },
+    "items": [
+      {
+        "id": "72ef30b6-b7a5-405b-8b39-4b4e97ad9a67",
+        "description": "QA service CaT5Xg",
+        "quantity": 5,
+        "unit_price": 358,
+        "subtotal": 1790
+      }
+    ],
+    "business_profile": {
+      "business_name": "SoloQ QA Automation",
+      "contact_email": "***",
+      "contact_phone": null,
+      "address": null,
+      "tax_id": null,
+      "logo_url": null,
+      "default_terms": null
+    },
+    "payment_methods": [
+      {
+        "type": "bank_transfer",
+        "label": "Bank transfer",
+        "value": "{\"bank_name\":\"QA Bank\",\"account_number\":\"ES9121000418450200051332\",\"clabe\":\"\",\"cbu\":\"\"}"
+      },
+      {
+        "type": "paypal",
+        "label": "<script>x</script>",
+        "value": "{\"email\":\"brian@example.com\"}"
+      },
+      {
+        "type": "bank_transfer",
+        "label": "Third method",
+        "value": "{\"bank_name\":\"QA Bank 3\",\"account_number\":\"ABC123456\",\"clabe\":\"\",\"cbu\":\"\"}"
+      }
+    ]
+  }
+}

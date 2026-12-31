@@ -1,0 +1,69 @@
+{
+  "data": {
+    "id": "543fb379-ebab-4907-8194-bce81801a975",
+    "invoice_number": "INV-2026-0482",
+    "issue_date": "2026-12-31",
+    "due_date": "2027-01-05",
+    "status": "draft",
+    "notes": null,
+    "terms": null,
+    "subtotal": 1030,
+    "discount_type": null,
+    "discount_value": 0,
+    "tax_rate": 21,
+    "tax_amount": 216.3,
+    "total": 1246.3,
+    "currency": "USD",
+    "client": {
+      "id": "e8324cb8-0227-4624-a074-1b600593e0d1",
+      "name": "QA Stephania Hammes I",
+      "email": "qa.client.damaris.1kn1z5@example.com",
+      "phone": null,
+      "tax_id": null,
+      "address": null,
+      "company": "Pollich - Thompson"
+    },
+    "items": [
+      {
+        "id": "6073c1d9-9695-4567-b63e-c56807cdba47",
+        "description": "QA service 3baOfx",
+        "quantity": 6,
+        "unit_price": 25,
+        "subtotal": 150
+      },
+      {
+        "id": "57630b8f-b392-4a51-ac75-c8a19cd8fabf",
+        "description": "QA support 541gZX",
+        "quantity": 2,
+        "unit_price": 440,
+        "subtotal": 880
+      }
+    ],
+    "business_profile": {
+      "business_name": "SoloQ QA Automation",
+      "contact_email": "***",
+      "contact_phone": null,
+      "address": null,
+      "tax_id": null,
+      "logo_url": null,
+      "default_terms": null
+    },
+    "payment_methods": [
+      {
+        "type": "bank_transfer",
+        "label": "Bank transfer",
+        "value": "{\"bank_name\":\"QA Bank\",\"account_number\":\"ES9121000418450200051332\",\"clabe\":\"\",\"cbu\":\"\"}"
+      },
+      {
+        "type": "paypal",
+        "label": "<script>x</script>",
+        "value": "{\"email\":\"brian@example.com\"}"
+      },
+      {
+        "type": "bank_transfer",
+        "label": "Third method",
+        "value": "{\"bank_name\":\"QA Bank 3\",\"account_number\":\"ABC123456\",\"clabe\":\"\",\"cbu\":\"\"}"
+      }
+    ]
+  }
+}

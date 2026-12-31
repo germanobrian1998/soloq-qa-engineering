@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "19f3431f-614a-43cb-9f82-2a1c903256dc",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Earl Botsford",
+    "email": "qa.client.annabel.n3w3ad@example.com",
+    "company": "Mills - Wisozk",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-31T09:04:13.011416+00:00",
+    "updated_at": "2026-12-31T09:04:13.011416+00:00",
+    "deleted_at": null
+  }
+}

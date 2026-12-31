@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "1d3bf775-f8e0-4431-b734-052da33aa8ec",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "bacaca93-3b5a-4a5e-9663-49e6535f440e",
+    "invoice_number": "INV-2026-0480",
+    "issue_date": "2026-12-31",
+    "due_date": "2027-01-30",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1790,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 375.9,
+    "total": 2165.9,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-31T09:03:56.472714+00:00",
+    "updated_at": "2026-12-31T09:03:56.472714+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "bacaca93-3b5a-4a5e-9663-49e6535f440e",
+      "name": "QA Maddison Bode",
+      "email": "delivered+sq42-8bca50ca@resend.dev",
+      "company": "Schiller - Nolan",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "72ef30b6-b7a5-405b-8b39-4b4e97ad9a67",
+        "description": "QA service CaT5Xg",
+        "quantity": 5,
+        "unit_price": 358,
+        "subtotal": 1790
+      }
+    ]
+  }
+}

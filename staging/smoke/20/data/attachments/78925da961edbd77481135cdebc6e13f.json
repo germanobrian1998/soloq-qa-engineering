@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "6473d4eb-d46d-45f7-9491-a7ed133f63d2",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "47be3f30-f19e-4eae-9548-383eef5c40a9",
+    "invoice_number": "INV-2026-0481",
+    "issue_date": "2026-12-31",
+    "due_date": "2027-01-30",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 4762,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 1000.02,
+    "total": 5762.02,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-31T09:03:59.129898+00:00",
+    "updated_at": "2026-12-31T09:03:59.129898+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "47be3f30-f19e-4eae-9548-383eef5c40a9",
+      "name": "QA Kenyon Watsica",
+      "email": "delivered+sq42-e5ba13d9@resend.dev",
+      "company": "Boyer Group",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "c930edd8-8639-4145-baea-1ddd0bc8220b",
+        "description": "QA service QG9T61",
+        "quantity": 4,
+        "unit_price": 367,
+        "subtotal": 1468
+      },
+      {
+        "id": "660cad14-c6c3-4ce9-a8b8-c21d136ca9b7",
+        "description": "QA support mQbc5s",
+        "quantity": 9,
+        "unit_price": 366,
+        "subtotal": 3294
+      }
+    ]
+  }
+}

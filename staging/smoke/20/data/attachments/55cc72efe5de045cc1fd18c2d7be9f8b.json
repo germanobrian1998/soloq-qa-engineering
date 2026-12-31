@@ -1,0 +1,17 @@
+{
+  "clientId": "e8324cb8-0227-4624-a074-1b600593e0d1",
+  "dueDate": "2027-01-05",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service 3baOfx",
+      "quantity": 6,
+      "unitPrice": 25
+    },
+    {
+      "description": "QA support 541gZX",
+      "quantity": 2,
+      "unitPrice": 440
+    }
+  ]
+}

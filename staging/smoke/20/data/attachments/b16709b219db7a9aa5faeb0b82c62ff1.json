@@ -1,0 +1,72 @@
+{
+  "data": [
+    {
+      "id": "a81f0cb2-6f9a-46f3-8ad9-c6a6f7fdad67",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "19f3431f-614a-43cb-9f82-2a1c903256dc",
+      "invoice_number": "SQ371-b94e3689-D",
+      "issue_date": "2026-12-31",
+      "due_date": "2027-01-20",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 50,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 50,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-31T09:04:14.621544+00:00",
+      "updated_at": "2026-12-31T09:04:14.65995+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "19f3431f-614a-43cb-9f82-2a1c903256dc",
+        "name": "QA Earl Botsford",
+        "email": "qa.client.annabel.n3w3ad@example.com",
+        "tax_id": null,
+        "company": "Mills - Wisozk"
+      }
+    },
+    {
+      "id": "a1b4b1d6-649a-44e5-9c81-fc530cc21358",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "19f3431f-614a-43cb-9f82-2a1c903256dc",
+      "invoice_number": "SQ371-b94e3689-C",
+      "issue_date": "2026-12-31",
+      "due_date": "2027-01-20",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 99.99,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 99.99,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-31T09:04:14.163436+00:00",
+      "updated_at": "2026-12-31T09:04:14.245713+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "19f3431f-614a-43cb-9f82-2a1c903256dc",
+        "name": "QA Earl Botsford",
+        "email": "qa.client.annabel.n3w3ad@example.com",
+        "tax_id": null,
+        "company": "Mills - Wisozk"
+      }
+    }
+  ],
+  "pagination": {
+    "page": 2,
+    "limit": 2,
+    "total": 6,
+    "totalPages": 3
+  }
+}

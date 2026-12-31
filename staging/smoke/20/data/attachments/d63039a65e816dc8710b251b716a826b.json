@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "e36c3a7f-1390-4d35-b951-8d92f0d4757d",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "80c591aa-d869-4dae-bfdd-2bbdba46637b",
+    "invoice_number": "SQ371-704c1c82-F",
+    "issue_date": "2026-12-31",
+    "due_date": "2027-01-20",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 100,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 0,
+    "tax_amount": 0,
+    "total": 100,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-31T09:04:20.643393+00:00",
+    "updated_at": "2026-12-31T09:04:20.643393+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "80c591aa-d869-4dae-bfdd-2bbdba46637b",
+      "name": "QA Stephon Feest PhD",
+      "email": "qa.client.amya.sq4dr4@example.com",
+      "company": "Connelly Inc",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "390c39dd-73d5-41f7-890b-4ad63c3821a3",
+        "description": "QA draft F",
+        "quantity": 1,
+        "unit_price": 100,
+        "subtotal": 100
+      }
+    ]
+  }
+}

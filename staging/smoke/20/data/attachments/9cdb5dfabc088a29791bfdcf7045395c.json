@@ -1,0 +1,72 @@
+{
+  "data": [
+    {
+      "id": "ea4db478-3d93-44f3-be41-5aec04fadc6e",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "80c591aa-d869-4dae-bfdd-2bbdba46637b",
+      "invoice_number": "SQ371-704c1c82-B",
+      "issue_date": "2026-12-31",
+      "due_date": "2027-01-30",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 50,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 50,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-31T09:04:19.306527+00:00",
+      "updated_at": "2026-12-31T09:04:19.345991+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "80c591aa-d869-4dae-bfdd-2bbdba46637b",
+        "name": "QA Stephon Feest PhD",
+        "email": "qa.client.amya.sq4dr4@example.com",
+        "tax_id": null,
+        "company": "Connelly Inc"
+      }
+    },
+    {
+      "id": "fc390744-5c7f-46c3-9a0b-9a14369a64fd",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "80c591aa-d869-4dae-bfdd-2bbdba46637b",
+      "invoice_number": "SQ371-704c1c82-C",
+      "issue_date": "2026-12-31",
+      "due_date": "2027-01-20",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 99.99,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 99.99,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2026-12-31T09:04:19.632883+00:00",
+      "updated_at": "2026-12-31T09:04:19.675162+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "80c591aa-d869-4dae-bfdd-2bbdba46637b",
+        "name": "QA Stephon Feest PhD",
+        "email": "qa.client.amya.sq4dr4@example.com",
+        "tax_id": null,
+        "company": "Connelly Inc"
+      }
+    }
+  ],
+  "pagination": {
+    "page": 2,
+    "limit": 2,
+    "total": 6,
+    "totalPages": 3
+  }
+}

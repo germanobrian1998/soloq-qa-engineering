@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "4c6128b6-4150-496a-b77e-d023d12b9fcd",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Geovany Bins",
+    "email": "delivered+sq42-ca3a571d@resend.dev",
+    "company": "Nader-Weissnat and Sons",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-31T09:03:53.503118+00:00",
+    "updated_at": "2026-12-31T09:03:53.503118+00:00",
+    "deleted_at": null
+  }
+}

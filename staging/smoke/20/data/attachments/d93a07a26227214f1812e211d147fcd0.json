@@ -1,0 +1,69 @@
+{
+  "data": {
+    "id": "6473d4eb-d46d-45f7-9491-a7ed133f63d2",
+    "invoice_number": "INV-2026-0481",
+    "issue_date": "2026-12-31",
+    "due_date": "2027-01-30",
+    "status": "sent",
+    "notes": null,
+    "terms": null,
+    "subtotal": 4762,
+    "discount_type": null,
+    "discount_value": 0,
+    "tax_rate": 21,
+    "tax_amount": 1000.02,
+    "total": 5762.02,
+    "currency": "USD",
+    "client": {
+      "id": "47be3f30-f19e-4eae-9548-383eef5c40a9",
+      "name": "QA Kenyon Watsica",
+      "email": "delivered+sq42-e5ba13d9@resend.dev",
+      "phone": null,
+      "tax_id": null,
+      "address": null,
+      "company": "Boyer Group"
+    },
+    "items": [
+      {
+        "id": "c930edd8-8639-4145-baea-1ddd0bc8220b",
+        "description": "QA service QG9T61",
+        "quantity": 4,
+        "unit_price": 367,
+        "subtotal": 1468
+      },
+      {
+        "id": "660cad14-c6c3-4ce9-a8b8-c21d136ca9b7",
+        "description": "QA support mQbc5s",
+        "quantity": 9,
+        "unit_price": 366,
+        "subtotal": 3294
+      }
+    ],
+    "business_profile": {
+      "business_name": "SoloQ QA Automation",
+      "contact_email": "***",
+      "contact_phone": null,
+      "address": null,
+      "tax_id": null,
+      "logo_url": null,
+      "default_terms": null
+    },
+    "payment_methods": [
+      {
+        "type": "bank_transfer",
+        "label": "Bank transfer",
+        "value": "{\"bank_name\":\"QA Bank\",\"account_number\":\"ES9121000418450200051332\",\"clabe\":\"\",\"cbu\":\"\"}"
+      },
+      {
+        "type": "paypal",
+        "label": "<script>x</script>",
+        "value": "{\"email\":\"brian@example.com\"}"
+      },
+      {
+        "type": "bank_transfer",
+        "label": "Third method",
+        "value": "{\"bank_name\":\"QA Bank 3\",\"account_number\":\"ABC123456\",\"clabe\":\"\",\"cbu\":\"\"}"
+      }
+    ]
+  }
+}

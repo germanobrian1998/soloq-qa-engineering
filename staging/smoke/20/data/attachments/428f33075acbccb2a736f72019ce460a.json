@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "a01e5d5a-1907-4fbb-9f85-32111f78e369",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "a40eebc8-5f79-418a-8db3-3830cef64f1f",
+    "invoice_number": "SQ371-80a11de6-A",
+    "issue_date": "2026-12-31",
+    "due_date": "2027-01-10",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1000,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 0,
+    "tax_amount": 0,
+    "total": 1000,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-31T09:04:07.448488+00:00",
+    "updated_at": "2026-12-31T09:04:07.448488+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "a40eebc8-5f79-418a-8db3-3830cef64f1f",
+      "name": "QA Raoul Wisoky",
+      "email": "qa.client.russell.j1sfs5@example.com",
+      "company": "Runte Inc",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "69af22e6-f669-4c91-a7fb-7f85ddbad156",
+        "description": "QA draft A",
+        "quantity": 1,
+        "unit_price": 1000,
+        "subtotal": 1000
+      }
+    ]
+  }
+}

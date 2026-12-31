@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "e8324cb8-0227-4624-a074-1b600593e0d1",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Stephania Hammes I",
+    "email": "qa.client.damaris.1kn1z5@example.com",
+    "company": "Pollich - Thompson",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2026-12-31T09:04:24.732613+00:00",
+    "updated_at": "2026-12-31T09:04:24.732613+00:00",
+    "deleted_at": null
+  }
+}

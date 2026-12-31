@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "5f975094-1424-4a43-a2df-5d793c46af86",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "19f3431f-614a-43cb-9f82-2a1c903256dc",
+    "invoice_number": "SQ371-b94e3689-F",
+    "issue_date": "2026-12-31",
+    "due_date": "2027-01-20",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 100,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 0,
+    "tax_amount": 0,
+    "total": 100,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2026-12-31T09:04:15.317215+00:00",
+    "updated_at": "2026-12-31T09:04:15.317215+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "19f3431f-614a-43cb-9f82-2a1c903256dc",
+      "name": "QA Earl Botsford",
+      "email": "qa.client.annabel.n3w3ad@example.com",
+      "company": "Mills - Wisozk",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "66eb09fa-5e78-4005-8b4a-49bb9ce473e2",
+        "description": "QA draft F",
+        "quantity": 1,
+        "unit_price": 100,
+        "subtotal": 100
+      }
+    ]
+  }
+}

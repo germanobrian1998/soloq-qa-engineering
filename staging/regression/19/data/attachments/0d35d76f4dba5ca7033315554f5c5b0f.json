@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "845cbcd1-b12d-4757-ab09-1058685802c5",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Caleigh Cruickshank",
+    "email": "qa.client.lindsay.svoc9x@example.com",
+    "company": "Emard - Zemlak",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2027-01-01T04:47:58.545993+00:00",
+    "updated_at": "2027-01-01T04:47:58.545993+00:00",
+    "deleted_at": null
+  }
+}

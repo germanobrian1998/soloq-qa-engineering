@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "af0c0755-850e-42a7-aec3-e5744f6828ce",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "e17f650c-fd2e-458c-a2ac-c66a7b0bf947",
+    "invoice_number": "INV-2027-0002",
+    "issue_date": "2027-01-01",
+    "due_date": "2027-01-31",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 258,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 54.18,
+    "total": 312.18,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2027-01-01T04:47:17.790859+00:00",
+    "updated_at": "2027-01-01T04:47:17.790859+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "e17f650c-fd2e-458c-a2ac-c66a7b0bf947",
+      "name": "QA Ms. Myra Gleason",
+      "email": "qa.client.shelia.eijhtt@example.com",
+      "company": "Boehm Inc",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "cd99ebce-e4e5-4d03-9d2e-d9acf0849b54",
+        "description": "QA service ch25tb",
+        "quantity": 1,
+        "unit_price": 258,
+        "subtotal": 258
+      }
+    ]
+  }
+}

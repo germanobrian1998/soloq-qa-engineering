@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "e17f650c-fd2e-458c-a2ac-c66a7b0bf947",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Ms. Myra Gleason",
+    "email": "qa.client.shelia.eijhtt@example.com",
+    "company": "Boehm Inc",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2027-01-01T04:47:17.556806+00:00",
+    "updated_at": "2027-01-01T04:47:17.556806+00:00",
+    "deleted_at": null
+  }
+}

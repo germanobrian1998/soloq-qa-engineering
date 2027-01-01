@@ -1,0 +1,72 @@
+{
+  "data": [
+    {
+      "id": "a66c4700-f5fc-47c9-8f5c-448468d93c06",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "00486d29-96e6-4f56-8dd3-67e84c55fa96",
+      "invoice_number": "SQ371-6633843f-A",
+      "issue_date": "2027-01-01",
+      "due_date": "2027-01-11",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 1000,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 1000,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2027-01-01T04:47:39.750981+00:00",
+      "updated_at": "2027-01-01T04:47:39.790327+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "00486d29-96e6-4f56-8dd3-67e84c55fa96",
+        "name": "QA Neal Stroman",
+        "email": "qa.client.maurine.khrsyx@example.com",
+        "tax_id": null,
+        "company": "Ebert, Borer and Hirthe"
+      }
+    },
+    {
+      "id": "38d60c3d-ca79-436b-a52a-083c30414902",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "00486d29-96e6-4f56-8dd3-67e84c55fa96",
+      "invoice_number": "SQ371-6633843f-F",
+      "issue_date": "2027-01-01",
+      "due_date": "2027-01-21",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 100,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 100,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2027-01-01T04:47:41.106175+00:00",
+      "updated_at": "2027-01-01T04:47:41.147215+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "00486d29-96e6-4f56-8dd3-67e84c55fa96",
+        "name": "QA Neal Stroman",
+        "email": "qa.client.maurine.khrsyx@example.com",
+        "tax_id": null,
+        "company": "Ebert, Borer and Hirthe"
+      }
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "limit": 2,
+    "total": 6,
+    "totalPages": 3
+  }
+}

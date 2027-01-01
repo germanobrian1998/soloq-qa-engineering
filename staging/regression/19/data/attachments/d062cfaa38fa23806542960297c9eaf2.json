@@ -1,0 +1,18 @@
+{
+  "clientId": "0a45716a-e4b7-4125-82f0-34fa9fbf6f61",
+  "dueDate": "2027-01-30",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service IpED8B",
+      "quantity": 10,
+      "unitPrice": 188
+    },
+    {
+      "description": "QA support cZiSXt",
+      "quantity": 3,
+      "unitPrice": 481
+    }
+  ],
+  "invoiceNumber": "SQ351-06b45671"
+}

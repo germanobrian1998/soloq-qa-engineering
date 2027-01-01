@@ -1,0 +1,18 @@
+{
+  "clientId": "f049d09e-eeea-465b-9902-7dac5114bf00",
+  "dueDate": "2027-01-25",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service vMIcWZ",
+      "quantity": 5,
+      "unitPrice": 194
+    },
+    {
+      "description": "QA support vUCVxk",
+      "quantity": 9,
+      "unitPrice": 47
+    }
+  ],
+  "invoiceNumber": "SQ393-22a28abc-B"
+}

@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "10fe68bc-df5d-4904-b786-681b1ab9a364",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "ab4825fe-345e-4b3d-bb0c-d0ef2f9bb63f",
+    "invoice_number": "SQ371-f7cb5a3a-D",
+    "issue_date": "2027-01-01",
+    "due_date": "2027-01-21",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 50,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 0,
+    "tax_amount": 0,
+    "total": 50,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2027-01-01T04:47:48.39883+00:00",
+    "updated_at": "2027-01-01T04:47:48.39883+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "ab4825fe-345e-4b3d-bb0c-d0ef2f9bb63f",
+      "name": "QA Herta Jaskolski",
+      "email": "qa.client.loma.dcycos@example.com",
+      "company": "Torp Inc",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "9d1b4000-07db-46de-81a7-eaca2950dccc",
+        "description": "QA draft D",
+        "quantity": 1,
+        "unit_price": 50,
+        "subtotal": 50
+      }
+    ]
+  }
+}

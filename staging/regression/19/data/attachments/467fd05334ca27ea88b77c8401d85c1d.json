@@ -1,0 +1,18 @@
+{
+  "clientId": "f41f5750-e2d9-4375-9cb3-76e3757ee93e",
+  "dueDate": "2027-01-13",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service jNb0p1",
+      "quantity": 2,
+      "unitPrice": 145
+    },
+    {
+      "description": "QA support rgmpw0",
+      "quantity": 2,
+      "unitPrice": 479
+    }
+  ],
+  "invoiceNumber": "SQ447-e8d73378-B"
+}

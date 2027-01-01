@@ -1,0 +1,2 @@
+---- API NOK: 403 - https://czuusjchqpgvanvbdrnz.supabase.co/rest/v1/reminder_settings
+✅ [SQ-538] rejectDirectWriteWithoutPro - PASS (79ms)

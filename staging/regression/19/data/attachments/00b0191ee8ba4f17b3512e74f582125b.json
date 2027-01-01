@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "16181aaf-ccec-4e7c-86ac-0eafdcbe173b",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "1edebfc4-f587-408b-957b-a68ab90f8ccd",
+    "invoice_number": "SQ393-4bb2e9d7-A",
+    "issue_date": "2027-01-01",
+    "due_date": "2027-01-13",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 853,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 179.13,
+    "total": 1032.13,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2027-01-01T04:47:37.21178+00:00",
+    "updated_at": "2027-01-01T04:47:37.21178+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "1edebfc4-f587-408b-957b-a68ab90f8ccd",
+      "name": "QA Dr. Jermain Gulgowski",
+      "email": "qa.client.rosalie.6scr5z@example.com",
+      "company": "Denesik, Okuneva and Terry",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "2e813ab2-2ca8-46c7-99c1-593cc5bf7213",
+        "description": "QA service Mc4s3z",
+        "quantity": 1,
+        "unit_price": 340,
+        "subtotal": 340
+      },
+      {
+        "id": "40fbe119-5498-4bac-a8fb-1be9e73674ed",
+        "description": "QA support iKpwE8",
+        "quantity": 9,
+        "unit_price": 57,
+        "subtotal": 513
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "clientId": "1edebfc4-f587-408b-957b-a68ab90f8ccd",
+  "dueDate": "2027-01-13",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service Mc4s3z",
+      "quantity": 1,
+      "unitPrice": 340
+    },
+    {
+      "description": "QA support iKpwE8",
+      "quantity": 9,
+      "unitPrice": 57
+    }
+  ],
+  "invoiceNumber": "SQ393-4bb2e9d7-A"
+}

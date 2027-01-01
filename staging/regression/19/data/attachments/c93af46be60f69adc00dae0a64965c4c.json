@@ -1,0 +1,17 @@
+{
+  "clientId": "af0b0421-079a-47b6-a3bc-a849c5a43fa5",
+  "dueDate": "2027-01-31",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service OQe4M5",
+      "quantity": 9,
+      "unitPrice": 86
+    },
+    {
+      "description": "QA support ckyb6u",
+      "quantity": 9,
+      "unitPrice": 452
+    }
+  ]
+}

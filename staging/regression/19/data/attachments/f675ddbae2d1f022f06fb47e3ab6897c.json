@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "575b0b83-fb3e-462c-9580-4954e378b615",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "1388fdad-c574-4e52-9b5e-390b43f2991b",
+    "invoice_number": "INV-2027-0003",
+    "issue_date": "2027-01-01",
+    "due_date": "2027-01-31",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1259,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 264.39,
+    "total": 1523.39,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2027-01-01T04:47:20.949354+00:00",
+    "updated_at": "2027-01-01T04:47:20.949354+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "1388fdad-c574-4e52-9b5e-390b43f2991b",
+      "name": "QA Mr. Lennie Witting",
+      "email": "delivered+sq42-708e154a@resend.dev",
+      "company": "Bernier, Douglas and Morissette",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "61148e46-807f-491d-a9f5-c90e723bf8ba",
+        "description": "QA service al3CYt",
+        "quantity": 7,
+        "unit_price": 69,
+        "subtotal": 483
+      },
+      {
+        "id": "183c1a1e-00e7-469d-b577-82ec4135706c",
+        "description": "QA support LGv9Dc",
+        "quantity": 8,
+        "unit_price": 97,
+        "subtotal": 776
+      }
+    ]
+  }
+}

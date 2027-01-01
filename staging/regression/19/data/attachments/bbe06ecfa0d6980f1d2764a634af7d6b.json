@@ -1,0 +1,17 @@
+{
+  "clientId": "ebd708ae-dfb2-4469-9a37-ab59059a86c0",
+  "dueDate": "2027-01-15",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service t3KinP",
+      "quantity": 1,
+      "unitPrice": 314
+    },
+    {
+      "description": "QA support TXFhb8",
+      "quantity": 3,
+      "unitPrice": 140
+    }
+  ]
+}

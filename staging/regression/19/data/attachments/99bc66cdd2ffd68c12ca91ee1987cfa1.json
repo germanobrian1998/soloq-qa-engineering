@@ -1,0 +1,69 @@
+{
+  "data": {
+    "id": "e9aad7fa-41c1-4a0c-81e0-5465984d7ff4",
+    "invoice_number": "INV-2027-0008",
+    "issue_date": "2027-01-01",
+    "due_date": "2027-01-15",
+    "status": "draft",
+    "notes": null,
+    "terms": null,
+    "subtotal": 734,
+    "discount_type": null,
+    "discount_value": 0,
+    "tax_rate": 21,
+    "tax_amount": 154.14,
+    "total": 888.14,
+    "currency": "USD",
+    "client": {
+      "id": "ebd708ae-dfb2-4469-9a37-ab59059a86c0",
+      "name": "QA Providenci Ferry Sr.",
+      "email": "qa.client.vernie.hcknyq@example.com",
+      "phone": null,
+      "tax_id": null,
+      "address": null,
+      "company": "Reinger - Cormier"
+    },
+    "items": [
+      {
+        "id": "b2fbb0c5-4956-461c-aca6-0a81140554a8",
+        "description": "QA service t3KinP",
+        "quantity": 1,
+        "unit_price": 314,
+        "subtotal": 314
+      },
+      {
+        "id": "61f98d28-788a-47d1-ba6e-b506b4d4ba2c",
+        "description": "QA support TXFhb8",
+        "quantity": 3,
+        "unit_price": 140,
+        "subtotal": 420
+      }
+    ],
+    "business_profile": {
+      "business_name": "SoloQ QA Automation",
+      "contact_email": "***",
+      "contact_phone": null,
+      "address": null,
+      "tax_id": null,
+      "logo_url": null,
+      "default_terms": null
+    },
+    "payment_methods": [
+      {
+        "type": "bank_transfer",
+        "label": "Bank transfer",
+        "value": "{\"bank_name\":\"QA Bank\",\"account_number\":\"ES9121000418450200051332\",\"clabe\":\"\",\"cbu\":\"\"}"
+      },
+      {
+        "type": "paypal",
+        "label": "<script>x</script>",
+        "value": "{\"email\":\"brian@example.com\"}"
+      },
+      {
+        "type": "bank_transfer",
+        "label": "Third method",
+        "value": "{\"bank_name\":\"QA Bank 3\",\"account_number\":\"ABC123456\",\"clabe\":\"\",\"cbu\":\"\"}"
+      }
+    ]
+  }
+}

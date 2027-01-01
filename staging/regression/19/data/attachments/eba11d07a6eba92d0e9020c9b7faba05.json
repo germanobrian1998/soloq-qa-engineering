@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "0a45716a-e4b7-4125-82f0-34fa9fbf6f61",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Giovanna Balistreri",
+    "email": "qa.client.jalen.ktw6hn@example.com",
+    "company": "Kiehn, Brekke and Smitham",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2027-01-01T04:47:57.17819+00:00",
+    "updated_at": "2027-01-01T04:47:57.17819+00:00",
+    "deleted_at": null
+  }
+}

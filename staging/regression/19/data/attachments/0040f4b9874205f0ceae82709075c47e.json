@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "39b27309-2b44-497c-86f6-513bb72ab03d",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "0a45716a-e4b7-4125-82f0-34fa9fbf6f61",
+    "invoice_number": "SQ351-06b45671",
+    "issue_date": "2027-01-01",
+    "due_date": "2027-01-30",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 3323,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 697.83,
+    "total": 4020.83,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2027-01-01T04:47:57.394559+00:00",
+    "updated_at": "2027-01-01T04:47:57.394559+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "0a45716a-e4b7-4125-82f0-34fa9fbf6f61",
+      "name": "QA Giovanna Balistreri",
+      "email": "qa.client.jalen.ktw6hn@example.com",
+      "company": "Kiehn, Brekke and Smitham",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "728c8114-93f3-4035-950d-a500ae221202",
+        "description": "QA service IpED8B",
+        "quantity": 10,
+        "unit_price": 188,
+        "subtotal": 1880
+      },
+      {
+        "id": "507a767f-b2ca-4120-a123-d1b3ab2c3aff",
+        "description": "QA support cZiSXt",
+        "quantity": 3,
+        "unit_price": 481,
+        "subtotal": 1443
+      }
+    ]
+  }
+}

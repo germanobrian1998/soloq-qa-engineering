@@ -1,0 +1,69 @@
+{
+  "data": {
+    "id": "2863efd4-784d-4067-8107-0c34e72ac601",
+    "invoice_number": "INV-2027-0006",
+    "issue_date": "2027-01-01",
+    "due_date": "2027-01-31",
+    "status": "sent",
+    "notes": null,
+    "terms": null,
+    "subtotal": 1624,
+    "discount_type": null,
+    "discount_value": 0,
+    "tax_rate": 21,
+    "tax_amount": 341.04,
+    "total": 1965.04,
+    "currency": "USD",
+    "client": {
+      "id": "36ec22c3-05fb-4706-8d9d-1abba3a8b763",
+      "name": "QA Virgie Thompson",
+      "email": "delivered+sq42-8462a300@resend.dev",
+      "phone": null,
+      "tax_id": null,
+      "address": null,
+      "company": "Kassulke Group"
+    },
+    "items": [
+      {
+        "id": "2aa607fd-5a42-4881-96aa-c0a803e3f079",
+        "description": "QA service qvadYO",
+        "quantity": 8,
+        "unit_price": 84,
+        "subtotal": 672
+      },
+      {
+        "id": "4af42ab2-ef0a-45bb-b7fc-40e559e2e31c",
+        "description": "QA support eMuFoU",
+        "quantity": 2,
+        "unit_price": 476,
+        "subtotal": 952
+      }
+    ],
+    "business_profile": {
+      "business_name": "SoloQ QA Automation",
+      "contact_email": "***",
+      "contact_phone": null,
+      "address": null,
+      "tax_id": null,
+      "logo_url": null,
+      "default_terms": null
+    },
+    "payment_methods": [
+      {
+        "type": "bank_transfer",
+        "label": "Bank transfer",
+        "value": "{\"bank_name\":\"QA Bank\",\"account_number\":\"ES9121000418450200051332\",\"clabe\":\"\",\"cbu\":\"\"}"
+      },
+      {
+        "type": "paypal",
+        "label": "<script>x</script>",
+        "value": "{\"email\":\"brian@example.com\"}"
+      },
+      {
+        "type": "bank_transfer",
+        "label": "Third method",
+        "value": "{\"bank_name\":\"QA Bank 3\",\"account_number\":\"ABC123456\",\"clabe\":\"\",\"cbu\":\"\"}"
+      }
+    ]
+  }
+}

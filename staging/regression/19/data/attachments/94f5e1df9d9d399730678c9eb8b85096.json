@@ -1,0 +1,18 @@
+{
+  "clientId": "a99c87c1-4ec3-4ca7-8990-119df0417045",
+  "dueDate": "2027-01-03",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service H9Sumy",
+      "quantity": 7,
+      "unitPrice": 309
+    },
+    {
+      "description": "QA support H5LgVu",
+      "quantity": 9,
+      "unitPrice": 349
+    }
+  ],
+  "invoiceNumber": "SQ351-64c7da5a"
+}

@@ -1,0 +1,72 @@
+{
+  "data": [
+    {
+      "id": "d0f1afb9-6ab9-4362-82e2-33a6c2fd035f",
+      "user_id": "10bada17-b432-42d7-b66f-e4f8a1e0e704",
+      "client_id": "cae89c1f-789f-48b4-9e55-d0d8944c4058",
+      "invoice_number": "SQ393-964d3d50-B",
+      "issue_date": "2027-01-01",
+      "due_date": "2027-01-10",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 5421,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 21,
+      "tax_amount": 1138.41,
+      "total": 6559.41,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2027-01-01T04:47:38.244855+00:00",
+      "updated_at": "2027-01-01T04:47:38.291601+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "cae89c1f-789f-48b4-9e55-d0d8944c4058",
+        "name": "QA Rod Torp",
+        "email": "qa.client.jedediah.cwjczc@example.com",
+        "tax_id": null,
+        "company": "Bayer and Sons"
+      }
+    },
+    {
+      "id": "1d74137e-8167-4bc7-a40c-7fdc6b976964",
+      "user_id": "10bada17-b432-42d7-b66f-e4f8a1e0e704",
+      "client_id": "cae89c1f-789f-48b4-9e55-d0d8944c4058",
+      "invoice_number": "SQ393-4bb2e9d7-B",
+      "issue_date": "2027-01-01",
+      "due_date": "2027-01-28",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 2843,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 21,
+      "tax_amount": 597.03,
+      "total": 3440.03,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2027-01-01T04:47:37.951245+00:00",
+      "updated_at": "2027-01-01T04:47:38.048011+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "cae89c1f-789f-48b4-9e55-d0d8944c4058",
+        "name": "QA Rod Torp",
+        "email": "qa.client.jedediah.cwjczc@example.com",
+        "tax_id": null,
+        "company": "Bayer and Sons"
+      }
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "limit": 50,
+    "total": 2,
+    "totalPages": 1
+  }
+}

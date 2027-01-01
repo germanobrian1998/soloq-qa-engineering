@@ -1,0 +1,72 @@
+{
+  "data": [
+    {
+      "id": "0e36fd54-eb5d-48f4-bce5-8216a13ccac6",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "632c9b6c-1274-4505-87b8-99c03b40a45d",
+      "invoice_number": "SQ371-0ed79bb3-D",
+      "issue_date": "2027-01-01",
+      "due_date": "2027-01-21",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 50,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 50,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2027-01-01T04:47:52.105548+00:00",
+      "updated_at": "2027-01-01T04:47:52.141664+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "632c9b6c-1274-4505-87b8-99c03b40a45d",
+        "name": "QA Dannie Borer",
+        "email": "qa.client.connie.7ijsyp@example.com",
+        "tax_id": null,
+        "company": "Hayes LLC"
+      }
+    },
+    {
+      "id": "9107a454-e829-4c33-b5cc-a073fb258891",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "632c9b6c-1274-4505-87b8-99c03b40a45d",
+      "invoice_number": "SQ371-0ed79bb3-C",
+      "issue_date": "2027-01-01",
+      "due_date": "2027-01-21",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 99.99,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 99.99,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2027-01-01T04:47:51.844545+00:00",
+      "updated_at": "2027-01-01T04:47:51.876409+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "632c9b6c-1274-4505-87b8-99c03b40a45d",
+        "name": "QA Dannie Borer",
+        "email": "qa.client.connie.7ijsyp@example.com",
+        "tax_id": null,
+        "company": "Hayes LLC"
+      }
+    }
+  ],
+  "pagination": {
+    "page": 2,
+    "limit": 2,
+    "total": 6,
+    "totalPages": 3
+  }
+}

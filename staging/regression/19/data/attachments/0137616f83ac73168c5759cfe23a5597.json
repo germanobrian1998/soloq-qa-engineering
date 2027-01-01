@@ -1,0 +1,17 @@
+{
+  "clientId": "fc46c4b6-e963-46a5-bfb2-709b4d43554b",
+  "dueDate": "2027-01-31",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service ceMwe6",
+      "quantity": 6,
+      "unitPrice": 393
+    },
+    {
+      "description": "QA support eQMUgz",
+      "quantity": 1,
+      "unitPrice": 425
+    }
+  ]
+}

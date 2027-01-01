@@ -1,0 +1,2 @@
+---- API NOK: 403 - https://staging-upexsoloq.vercel.app/api/reminder-settings
+✅ [SQ-540] rejectSaveWithoutPro - PASS (208ms)

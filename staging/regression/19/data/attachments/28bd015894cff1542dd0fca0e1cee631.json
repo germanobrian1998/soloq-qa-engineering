@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "27044e95-77fa-4735-b4e6-11777accd5cb",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Jonatan King Sr.",
+    "email": "qa.client.lexie.8kitl8@example.com",
+    "company": "Walsh, Boyle-Nolan and Flatley",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2027-01-01T04:47:34.291913+00:00",
+    "updated_at": "2027-01-01T04:47:34.291913+00:00",
+    "deleted_at": null
+  }
+}

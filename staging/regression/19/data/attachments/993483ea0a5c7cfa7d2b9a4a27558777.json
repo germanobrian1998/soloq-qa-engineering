@@ -1,0 +1,72 @@
+{
+  "data": [
+    {
+      "id": "fbcd8416-b7cb-4231-a871-8c86ab20cf1e",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "2afc4763-1ad3-4a74-8301-8beee3860764",
+      "invoice_number": "SQ371-d7201629-B",
+      "issue_date": "2027-01-01",
+      "due_date": "2027-01-31",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 50,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 50,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2027-01-01T04:47:43.898874+00:00",
+      "updated_at": "2027-01-01T04:47:43.96187+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "2afc4763-1ad3-4a74-8301-8beee3860764",
+        "name": "QA Izaiah Keeling MD",
+        "email": "qa.client.werner.vyfd94@example.com",
+        "tax_id": null,
+        "company": "Rutherford, Fisher and Kautzer"
+      }
+    },
+    {
+      "id": "8aaabed2-ee35-48d0-b761-f4b66f2f20ca",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "2afc4763-1ad3-4a74-8301-8beee3860764",
+      "invoice_number": "SQ371-d7201629-F",
+      "issue_date": "2027-01-01",
+      "due_date": "2027-01-21",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 100,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 100,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2027-01-01T04:47:45.141715+00:00",
+      "updated_at": "2027-01-01T04:47:45.202824+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "2afc4763-1ad3-4a74-8301-8beee3860764",
+        "name": "QA Izaiah Keeling MD",
+        "email": "qa.client.werner.vyfd94@example.com",
+        "tax_id": null,
+        "company": "Rutherford, Fisher and Kautzer"
+      }
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "limit": 2,
+    "total": 6,
+    "totalPages": 3
+  }
+}

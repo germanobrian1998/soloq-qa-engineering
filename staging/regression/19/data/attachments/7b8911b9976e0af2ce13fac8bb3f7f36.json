@@ -1,0 +1,12 @@
+{
+  "clientId": "8ef091b8-3d4a-4bd6-9d60-8938655c992d",
+  "dueDate": "2027-01-31",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service GjSLsJ",
+      "quantity": 1,
+      "unitPrice": 308
+    }
+  ]
+}

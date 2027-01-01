@@ -1,0 +1,12 @@
+{
+  "clientId": "f7046bc8-d196-4f4f-bf62-82153ec47515",
+  "dueDate": "2027-01-31",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service 9RFObt",
+      "quantity": 7,
+      "unitPrice": 458
+    }
+  ]
+}

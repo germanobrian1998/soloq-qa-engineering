@@ -1,0 +1,12 @@
+{
+  "clientId": "e9c573f0-9e87-473c-8bc8-248415c846e0",
+  "dueDate": "2027-01-31",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service UTPydG",
+      "quantity": 10,
+      "unitPrice": 113
+    }
+  ]
+}

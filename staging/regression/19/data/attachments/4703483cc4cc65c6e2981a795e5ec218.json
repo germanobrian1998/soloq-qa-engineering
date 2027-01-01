@@ -1,0 +1,18 @@
+{
+  "clientId": "baef81bd-f626-410f-940f-270c44fdcd6a",
+  "dueDate": "2027-01-28",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service GpVfOI",
+      "quantity": 6,
+      "unitPrice": 18
+    },
+    {
+      "description": "QA support ZvuYEw",
+      "quantity": 2,
+      "unitPrice": 450
+    }
+  ],
+  "invoiceNumber": "SQ393-ffe4cf20-B"
+}

@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "1edebfc4-f587-408b-957b-a68ab90f8ccd",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Dr. Jermain Gulgowski",
+    "email": "qa.client.rosalie.6scr5z@example.com",
+    "company": "Denesik, Okuneva and Terry",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2027-01-01T04:47:37.002619+00:00",
+    "updated_at": "2027-01-01T04:47:37.002619+00:00",
+    "deleted_at": null
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "af0b0421-079a-47b6-a3bc-a849c5a43fa5",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Miss Lauriane Predovic",
+    "email": "delivered+sq42-5880ef92@resend.dev",
+    "company": "Reichel Inc",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2027-01-01T04:47:11.00312+00:00",
+    "updated_at": "2027-01-01T04:47:11.00312+00:00",
+    "deleted_at": null
+  }
+}

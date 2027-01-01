@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "39375a8d-c0ed-45b0-8513-1735e2227214",
+    "user_id": "10bada17-b432-42d7-b66f-e4f8a1e0e704",
+    "client_id": "f41f5750-e2d9-4375-9cb3-76e3757ee93e",
+    "invoice_number": "SQ447-e8d73378-B",
+    "issue_date": "2027-01-01",
+    "due_date": "2027-01-13",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1248,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 262.08,
+    "total": 1510.08,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2027-01-01T04:47:05.743006+00:00",
+    "updated_at": "2027-01-01T04:47:05.743006+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "f41f5750-e2d9-4375-9cb3-76e3757ee93e",
+      "name": "QA Judd Legros",
+      "email": "qa.client.tamia.b2ytqk@example.com",
+      "company": "Gottlieb - Shanahan",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "9d90e7a0-99bf-4bab-be4e-c41fac3f03d5",
+        "description": "QA service jNb0p1",
+        "quantity": 2,
+        "unit_price": 145,
+        "subtotal": 290
+      },
+      {
+        "id": "27c258f1-fdd1-4ab1-9238-8b2082d38571",
+        "description": "QA support rgmpw0",
+        "quantity": 2,
+        "unit_price": 479,
+        "subtotal": 958
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "bc4fd541-e493-4bb7-8675-0a23467b01a2",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "55ad13e1-a6f3-468b-a355-3d67b4c72b49",
+    "invoice_number": "INV-2027-0007",
+    "issue_date": "2027-01-01",
+    "due_date": "2027-01-31",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 920,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 193.2,
+    "total": 1113.2,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2027-01-01T04:47:28.247061+00:00",
+    "updated_at": "2027-01-01T04:47:28.247061+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "55ad13e1-a6f3-468b-a355-3d67b4c72b49",
+      "name": "QA Thora Bode",
+      "email": "delivered+sq42-dc182028@resend.dev",
+      "company": "Marks - Hyatt-Jast",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "560035ea-b524-48e1-b61f-fcda3c20a6a2",
+        "description": "QA service 7BPxdu",
+        "quantity": 2,
+        "unit_price": 174,
+        "subtotal": 348
+      },
+      {
+        "id": "f0651f21-7710-4e39-a0a1-6d5c432f96aa",
+        "description": "QA support yrAZ6n",
+        "quantity": 2,
+        "unit_price": 286,
+        "subtotal": 572
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "632c9b6c-1274-4505-87b8-99c03b40a45d",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Dannie Borer",
+    "email": "qa.client.connie.7ijsyp@example.com",
+    "company": "Hayes LLC",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2027-01-01T04:47:51.136009+00:00",
+    "updated_at": "2027-01-01T04:47:51.136009+00:00",
+    "deleted_at": null
+  }
+}

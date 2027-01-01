@@ -1,0 +1,12 @@
+{
+  "clientId": "189a5cc6-321c-4c31-a2a5-dcb6b6c2dc83",
+  "dueDate": "2027-01-31",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service PxdgZ8",
+      "quantity": 1,
+      "unitPrice": 377
+    }
+  ]
+}

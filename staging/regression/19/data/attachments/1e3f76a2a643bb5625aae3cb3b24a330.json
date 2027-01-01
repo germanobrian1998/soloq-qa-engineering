@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "25bbdad8-0263-4a91-8291-11cf4a04b83d",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "6c51d41e-693f-41c5-909f-0ae213c2df40",
+    "invoice_number": "INV-2027-0001",
+    "issue_date": "2027-01-01",
+    "due_date": "2027-01-31",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 3147,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 660.87,
+    "total": 3807.87,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2027-01-01T04:47:13.506203+00:00",
+    "updated_at": "2027-01-01T04:47:13.506203+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "6c51d41e-693f-41c5-909f-0ae213c2df40",
+      "name": "QA Theo Ebert",
+      "email": "delivered+sq42-6082c64a@resend.dev",
+      "company": "Orn and Sons",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "f85e13a3-c7dd-4de4-91d0-60a75b93784d",
+        "description": "QA service v4nV3h",
+        "quantity": 8,
+        "unit_price": 298,
+        "subtotal": 2384
+      },
+      {
+        "id": "76251663-7abc-4216-a6ca-32932afb0caf",
+        "description": "QA support T6nSNk",
+        "quantity": 7,
+        "unit_price": 109,
+        "subtotal": 763
+      }
+    ]
+  }
+}

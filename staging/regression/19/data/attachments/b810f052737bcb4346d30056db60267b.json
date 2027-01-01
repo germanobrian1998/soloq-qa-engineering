@@ -1,0 +1,12 @@
+{
+  "clientId": "9ea07624-1661-4c15-a787-de8b56de69fe",
+  "dueDate": "2027-01-31",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service DE2Fuu",
+      "quantity": 9,
+      "unitPrice": 191
+    }
+  ]
+}

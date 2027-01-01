@@ -1,0 +1,18 @@
+{
+  "clientId": "f41f5750-e2d9-4375-9cb3-76e3757ee93e",
+  "dueDate": "2027-01-19",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service kSsFGX",
+      "quantity": 10,
+      "unitPrice": 424
+    },
+    {
+      "description": "QA support 4DSHeu",
+      "quantity": 6,
+      "unitPrice": 476
+    }
+  ],
+  "invoiceNumber": "SQ447-0d551231-B"
+}

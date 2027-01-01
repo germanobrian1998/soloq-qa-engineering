@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "e858cc1e-db29-4f77-8c3d-ff5c504e1d76",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Afton Stehr",
+    "email": "qa.client.mafalda.0iwgms@example.com",
+    "company": "McClure, Koepp and Doyle",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2027-01-01T04:47:55.904347+00:00",
+    "updated_at": "2027-01-01T04:47:55.904347+00:00",
+    "deleted_at": null
+  }
+}

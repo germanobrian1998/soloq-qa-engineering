@@ -1,0 +1,18 @@
+{
+  "clientId": "cae89c1f-789f-48b4-9e55-d0d8944c4058",
+  "dueDate": "2027-01-10",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service uNiTRv",
+      "quantity": 6,
+      "unitPrice": 308
+    },
+    {
+      "description": "QA support DUzj7p",
+      "quantity": 9,
+      "unitPrice": 397
+    }
+  ],
+  "invoiceNumber": "SQ393-964d3d50-B"
+}

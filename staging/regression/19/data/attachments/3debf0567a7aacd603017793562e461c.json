@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "189a5cc6-321c-4c31-a2a5-dcb6b6c2dc83",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Darin Lakin",
+    "email": "delivered+sq42-f4b2b3a3@resend.dev",
+    "company": "Robel - Koelpin",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2027-01-01T04:47:16.383397+00:00",
+    "updated_at": "2027-01-01T04:47:16.383397+00:00",
+    "deleted_at": null
+  }
+}

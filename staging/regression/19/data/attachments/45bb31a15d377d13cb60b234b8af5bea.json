@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "97dc42f4-44cf-4a43-a874-2c55a32e7fbd",
+    "user_id": "10bada17-b432-42d7-b66f-e4f8a1e0e704",
+    "client_id": "baef81bd-f626-410f-940f-270c44fdcd6a",
+    "invoice_number": "SQ393-ffe4cf20-B",
+    "issue_date": "2027-01-01",
+    "due_date": "2027-01-28",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1008,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 211.68,
+    "total": 1219.68,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2027-01-01T04:47:35.554575+00:00",
+    "updated_at": "2027-01-01T04:47:35.554575+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "baef81bd-f626-410f-940f-270c44fdcd6a",
+      "name": "QA Antwan Tremblay",
+      "email": "qa.client.casandra.aelsbf@example.com",
+      "company": "Nitzsche, Hansen and O'Conner",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "2b4a0f84-6147-4c1a-ad78-72d11c2c3bd7",
+        "description": "QA service GpVfOI",
+        "quantity": 6,
+        "unit_price": 18,
+        "subtotal": 108
+      },
+      {
+        "id": "59b0ccb6-be61-4e2b-913f-5e4fb301e706",
+        "description": "QA support ZvuYEw",
+        "quantity": 2,
+        "unit_price": 450,
+        "subtotal": 900
+      }
+    ]
+  }
+}

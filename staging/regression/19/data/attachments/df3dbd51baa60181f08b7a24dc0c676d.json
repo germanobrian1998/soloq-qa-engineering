@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "e872173e-f3c1-4760-b87b-20d3716f5fb8",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "af0b0421-079a-47b6-a3bc-a849c5a43fa5",
+    "invoice_number": "INV-2027-0001",
+    "issue_date": "2027-01-01",
+    "due_date": "2027-01-31",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 4842,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 1016.82,
+    "total": 5858.82,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2027-01-01T04:47:11.264468+00:00",
+    "updated_at": "2027-01-01T04:47:11.264468+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "af0b0421-079a-47b6-a3bc-a849c5a43fa5",
+      "name": "QA Miss Lauriane Predovic",
+      "email": "delivered+sq42-5880ef92@resend.dev",
+      "company": "Reichel Inc",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "063f0b7a-6122-47f7-951e-3d11c9edbe39",
+        "description": "QA service OQe4M5",
+        "quantity": 9,
+        "unit_price": 86,
+        "subtotal": 774
+      },
+      {
+        "id": "4a05d13d-d538-4461-b0c8-4a63235ad6ae",
+        "description": "QA support ckyb6u",
+        "quantity": 9,
+        "unit_price": 452,
+        "subtotal": 4068
+      }
+    ]
+  }
+}

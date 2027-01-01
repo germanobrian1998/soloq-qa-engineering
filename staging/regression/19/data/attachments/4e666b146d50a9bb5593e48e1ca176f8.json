@@ -1,0 +1,41 @@
+{
+  "data": [
+    {
+      "id": "4b47fc5a-0d93-40da-bd1c-9cdbd5a36c5c",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "a99c87c1-4ec3-4ca7-8990-119df0417045",
+      "invoice_number": "SQ351-64c7da5a",
+      "issue_date": "2027-01-01",
+      "due_date": "2027-01-03",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 5304,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 21,
+      "tax_amount": 1113.84,
+      "total": 6417.84,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2027-01-01T04:48:00.110368+00:00",
+      "updated_at": "2027-01-01T04:48:00.16495+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "a99c87c1-4ec3-4ca7-8990-119df0417045",
+        "name": "QA Furman Thiel",
+        "email": "qa.client.torey.uwvpmc@example.com",
+        "tax_id": null,
+        "company": "Rohan - Shanahan"
+      }
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "limit": 20,
+    "total": 1,
+    "totalPages": 1
+  }
+}

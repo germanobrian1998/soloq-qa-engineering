@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "c6601575-77dd-4843-8919-aa0d746399d7",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "632c9b6c-1274-4505-87b8-99c03b40a45d",
+    "invoice_number": "SQ371-0ed79bb3-A",
+    "issue_date": "2027-01-01",
+    "due_date": "2027-01-11",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1000,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 0,
+    "tax_amount": 0,
+    "total": 1000,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2027-01-01T04:47:51.355719+00:00",
+    "updated_at": "2027-01-01T04:47:51.355719+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "632c9b6c-1274-4505-87b8-99c03b40a45d",
+      "name": "QA Dannie Borer",
+      "email": "qa.client.connie.7ijsyp@example.com",
+      "company": "Hayes LLC",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "fe8ea417-4e09-4372-a8ad-9aa5ce2729a0",
+        "description": "QA draft A",
+        "quantity": 1,
+        "unit_price": 1000,
+        "subtotal": 1000
+      }
+    ]
+  }
+}

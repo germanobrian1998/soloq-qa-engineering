@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "6c51d41e-693f-41c5-909f-0ae213c2df40",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Theo Ebert",
+    "email": "delivered+sq42-6082c64a@resend.dev",
+    "company": "Orn and Sons",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2027-01-01T04:47:13.277427+00:00",
+    "updated_at": "2027-01-01T04:47:13.277427+00:00",
+    "deleted_at": null
+  }
+}

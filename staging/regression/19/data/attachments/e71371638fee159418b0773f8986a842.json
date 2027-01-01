@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "269c7914-0ec2-4502-bc59-687f65146c30",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "e858cc1e-db29-4f77-8c3d-ff5c504e1d76",
+    "invoice_number": "SQ351-951afb2d",
+    "issue_date": "2027-01-01",
+    "due_date": "2027-01-30",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 2572,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 540.12,
+    "total": 3112.12,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2027-01-01T04:47:56.091407+00:00",
+    "updated_at": "2027-01-01T04:47:56.091407+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "e858cc1e-db29-4f77-8c3d-ff5c504e1d76",
+      "name": "QA Afton Stehr",
+      "email": "qa.client.mafalda.0iwgms@example.com",
+      "company": "McClure, Koepp and Doyle",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "52b420a3-9c7f-4a86-9d61-d4ccc77f92f7",
+        "description": "QA service 9RCKT7",
+        "quantity": 2,
+        "unit_price": 156,
+        "subtotal": 312
+      },
+      {
+        "id": "9acec9dd-c239-4fdc-ab08-4ff384c7a528",
+        "description": "QA support JY9rRW",
+        "quantity": 10,
+        "unit_price": 226,
+        "subtotal": 2260
+      }
+    ]
+  }
+}

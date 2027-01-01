@@ -1,0 +1,18 @@
+{
+  "clientId": "f0212cea-a63d-4471-8abf-815a8d6a7512",
+  "dueDate": "2027-01-01",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service BeiqbS",
+      "quantity": 5,
+      "unitPrice": 454
+    },
+    {
+      "description": "QA support kUXZR7",
+      "quantity": 1,
+      "unitPrice": 408
+    }
+  ],
+  "invoiceNumber": "SQ447-e8d73378-A"
+}

@@ -1,0 +1,69 @@
+{
+  "data": {
+    "id": "575b0b83-fb3e-462c-9580-4954e378b615",
+    "invoice_number": "INV-2027-0003",
+    "issue_date": "2027-01-01",
+    "due_date": "2027-01-31",
+    "status": "sent",
+    "notes": null,
+    "terms": null,
+    "subtotal": 1259,
+    "discount_type": null,
+    "discount_value": 0,
+    "tax_rate": 21,
+    "tax_amount": 264.39,
+    "total": 1523.39,
+    "currency": "USD",
+    "client": {
+      "id": "1388fdad-c574-4e52-9b5e-390b43f2991b",
+      "name": "QA Mr. Lennie Witting",
+      "email": "delivered+sq42-708e154a@resend.dev",
+      "phone": null,
+      "tax_id": null,
+      "address": null,
+      "company": "Bernier, Douglas and Morissette"
+    },
+    "items": [
+      {
+        "id": "61148e46-807f-491d-a9f5-c90e723bf8ba",
+        "description": "QA service al3CYt",
+        "quantity": 7,
+        "unit_price": 69,
+        "subtotal": 483
+      },
+      {
+        "id": "183c1a1e-00e7-469d-b577-82ec4135706c",
+        "description": "QA support LGv9Dc",
+        "quantity": 8,
+        "unit_price": 97,
+        "subtotal": 776
+      }
+    ],
+    "business_profile": {
+      "business_name": "SoloQ QA Automation",
+      "contact_email": "***",
+      "contact_phone": null,
+      "address": null,
+      "tax_id": null,
+      "logo_url": null,
+      "default_terms": null
+    },
+    "payment_methods": [
+      {
+        "type": "bank_transfer",
+        "label": "Bank transfer",
+        "value": "{\"bank_name\":\"QA Bank\",\"account_number\":\"ES9121000418450200051332\",\"clabe\":\"\",\"cbu\":\"\"}"
+      },
+      {
+        "type": "paypal",
+        "label": "<script>x</script>",
+        "value": "{\"email\":\"brian@example.com\"}"
+      },
+      {
+        "type": "bank_transfer",
+        "label": "Third method",
+        "value": "{\"bank_name\":\"QA Bank 3\",\"account_number\":\"ABC123456\",\"clabe\":\"\",\"cbu\":\"\"}"
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "clientId": "e17f650c-fd2e-458c-a2ac-c66a7b0bf947",
+  "dueDate": "2027-01-31",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service ch25tb",
+      "quantity": 1,
+      "unitPrice": 258
+    }
+  ]
+}

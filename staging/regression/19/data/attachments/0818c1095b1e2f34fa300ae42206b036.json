@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "8ef091b8-3d4a-4bd6-9d60-8938655c992d",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Silvia Cronin",
+    "email": "delivered+sq42-17519559@resend.dev",
+    "company": "Nolan - Bergnaum",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2027-01-01T04:49:00.676785+00:00",
+    "updated_at": "2027-01-01T04:49:00.676785+00:00",
+    "deleted_at": null
+  }
+}

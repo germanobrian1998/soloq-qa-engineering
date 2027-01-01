@@ -1,0 +1,18 @@
+{
+  "clientId": "cae89c1f-789f-48b4-9e55-d0d8944c4058",
+  "dueDate": "2027-01-28",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service E8gPyc",
+      "quantity": 1,
+      "unitPrice": 449
+    },
+    {
+      "description": "QA support AeSZC1",
+      "quantity": 6,
+      "unitPrice": 399
+    }
+  ],
+  "invoiceNumber": "SQ393-4bb2e9d7-B"
+}

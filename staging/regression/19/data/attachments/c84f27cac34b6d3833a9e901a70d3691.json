@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "eff2ed62-1160-46f0-8ee5-0a6eda22e164",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "e9c573f0-9e87-473c-8bc8-248415c846e0",
+    "invoice_number": "INV-2027-0004",
+    "issue_date": "2027-01-01",
+    "due_date": "2027-01-31",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1130,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 237.3,
+    "total": 1367.3,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2027-01-01T04:47:22.593278+00:00",
+    "updated_at": "2027-01-01T04:47:22.593278+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "e9c573f0-9e87-473c-8bc8-248415c846e0",
+      "name": "QA Mrs. Mandy Dicki-Rath",
+      "email": "qa.client.florine.fal0jp@example.com",
+      "company": "Schumm, Hauck and Willms",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "a6089b48-5ba5-4ac2-9cdf-3da05f75556e",
+        "description": "QA service UTPydG",
+        "quantity": 10,
+        "unit_price": 113,
+        "subtotal": 1130
+      }
+    ]
+  }
+}

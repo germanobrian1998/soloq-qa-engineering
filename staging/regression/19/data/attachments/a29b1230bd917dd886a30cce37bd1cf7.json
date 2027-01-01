@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "9080c828-0c17-448b-9c04-95e52ef5ed41",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "9ea07624-1661-4c15-a787-de8b56de69fe",
+    "invoice_number": "INV-2027-0008",
+    "issue_date": "2027-01-01",
+    "due_date": "2027-01-31",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1719,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 360.99,
+    "total": 2079.99,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2027-01-01T04:48:47.425064+00:00",
+    "updated_at": "2027-01-01T04:48:47.425064+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "9ea07624-1661-4c15-a787-de8b56de69fe",
+      "name": "QA Mathilde Witting",
+      "email": "qa.client.brent.zcv4na@example.com",
+      "company": "Keeling - Aufderhar",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "816c210d-8699-4083-bda6-b876447c649b",
+        "description": "QA service DE2Fuu",
+        "quantity": 9,
+        "unit_price": 191,
+        "subtotal": 1719
+      }
+    ]
+  }
+}

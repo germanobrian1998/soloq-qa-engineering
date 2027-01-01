@@ -1,0 +1,2 @@
+---- API NOK: 404 - https://staging-upexsoloq.vercel.app/api/invoices/8644e4a0-8508-4ca5-9d24-2509dc94ccb8/send
+✅ [SQ-277] rejectSendForUnavailableInvoice - PASS (404ms)

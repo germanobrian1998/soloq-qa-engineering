@@ -1,0 +1,17 @@
+{
+  "clientId": "3bdbae50-745a-4f1f-a7d9-8ee5ba8c59ef",
+  "dueDate": "2027-01-31",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service x0MMrx",
+      "quantity": 2,
+      "unitPrice": 98
+    },
+    {
+      "description": "QA support EVjrmp",
+      "quantity": 1,
+      "unitPrice": 293
+    }
+  ]
+}

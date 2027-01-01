@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "6ff294b3-7188-44ae-a2cb-8b28336b27e6",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "189a5cc6-321c-4c31-a2a5-dcb6b6c2dc83",
+    "invoice_number": "INV-2027-0002",
+    "issue_date": "2027-01-01",
+    "due_date": "2027-01-31",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 377,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 79.17,
+    "total": 456.17,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2027-01-01T04:47:16.626738+00:00",
+    "updated_at": "2027-01-01T04:47:16.626738+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "189a5cc6-321c-4c31-a2a5-dcb6b6c2dc83",
+      "name": "QA Darin Lakin",
+      "email": "delivered+sq42-f4b2b3a3@resend.dev",
+      "company": "Robel - Koelpin",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "b1cd0683-ca58-4db1-bce5-161096ec18a7",
+        "description": "QA service PxdgZ8",
+        "quantity": 1,
+        "unit_price": 377,
+        "subtotal": 377
+      }
+    ]
+  }
+}

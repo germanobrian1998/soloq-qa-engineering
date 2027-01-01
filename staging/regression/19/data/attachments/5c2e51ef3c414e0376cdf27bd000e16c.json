@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "697d1753-432f-4ace-be10-95decf9d7317",
+    "user_id": "10bada17-b432-42d7-b66f-e4f8a1e0e704",
+    "client_id": "f049d09e-eeea-465b-9902-7dac5114bf00",
+    "invoice_number": "SQ393-22a28abc-B",
+    "issue_date": "2027-01-01",
+    "due_date": "2027-01-25",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1393,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 292.53,
+    "total": 1685.53,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2027-01-01T04:47:32.546908+00:00",
+    "updated_at": "2027-01-01T04:47:32.546908+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "f049d09e-eeea-465b-9902-7dac5114bf00",
+      "name": "QA Amara Cole",
+      "email": "qa.client.dewayne.6sysra@example.com",
+      "company": "Collier LLC",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "9b9bc521-830b-4e6f-bf6b-c440fa9c8a53",
+        "description": "QA service vMIcWZ",
+        "quantity": 5,
+        "unit_price": 194,
+        "subtotal": 970
+      },
+      {
+        "id": "f7ce4915-d5c4-4f0a-a7c3-5c775ef3fb5e",
+        "description": "QA support vUCVxk",
+        "quantity": 9,
+        "unit_price": 47,
+        "subtotal": 423
+      }
+    ]
+  }
+}

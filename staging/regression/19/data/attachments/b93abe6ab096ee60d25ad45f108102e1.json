@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "36ec22c3-05fb-4706-8d9d-1abba3a8b763",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Virgie Thompson",
+    "email": "delivered+sq42-8462a300@resend.dev",
+    "company": "Kassulke Group",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2027-01-01T04:47:25.971234+00:00",
+    "updated_at": "2027-01-01T04:47:25.971234+00:00",
+    "deleted_at": null
+  }
+}

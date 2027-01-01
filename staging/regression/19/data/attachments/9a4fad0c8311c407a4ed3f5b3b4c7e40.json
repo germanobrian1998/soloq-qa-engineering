@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "2863efd4-784d-4067-8107-0c34e72ac601",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "36ec22c3-05fb-4706-8d9d-1abba3a8b763",
+    "invoice_number": "INV-2027-0006",
+    "issue_date": "2027-01-01",
+    "due_date": "2027-01-31",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1624,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 341.04,
+    "total": 1965.04,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2027-01-01T04:47:26.21036+00:00",
+    "updated_at": "2027-01-01T04:47:26.21036+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "36ec22c3-05fb-4706-8d9d-1abba3a8b763",
+      "name": "QA Virgie Thompson",
+      "email": "delivered+sq42-8462a300@resend.dev",
+      "company": "Kassulke Group",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "2aa607fd-5a42-4881-96aa-c0a803e3f079",
+        "description": "QA service qvadYO",
+        "quantity": 8,
+        "unit_price": 84,
+        "subtotal": 672
+      },
+      {
+        "id": "4af42ab2-ef0a-45bb-b7fc-40e559e2e31c",
+        "description": "QA support eMuFoU",
+        "quantity": 2,
+        "unit_price": 476,
+        "subtotal": 952
+      }
+    ]
+  }
+}

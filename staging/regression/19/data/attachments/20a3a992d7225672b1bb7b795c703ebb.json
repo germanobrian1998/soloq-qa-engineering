@@ -1,0 +1,41 @@
+{
+  "data": [
+    {
+      "id": "acc5594e-111c-4d03-8842-5d25668849bd",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "f0212cea-a63d-4471-8abf-815a8d6a7512",
+      "invoice_number": "SQ447-e8d73378-A",
+      "issue_date": "2027-01-01",
+      "due_date": "2027-01-01",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 2678,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 21,
+      "tax_amount": 562.38,
+      "total": 3240.38,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2027-01-01T04:47:05.12737+00:00",
+      "updated_at": "2027-01-01T04:47:05.164903+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "f0212cea-a63d-4471-8abf-815a8d6a7512",
+        "name": "QA Ms. Destiney Lindgren",
+        "email": "qa.client.mazie.kbfkec@example.com",
+        "tax_id": null,
+        "company": "Considine - Little"
+      }
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "limit": 20,
+    "total": 1,
+    "totalPages": 1
+  }
+}

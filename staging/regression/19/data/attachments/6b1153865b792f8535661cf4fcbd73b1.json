@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "2afc4763-1ad3-4a74-8301-8beee3860764",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Izaiah Keeling MD",
+    "email": "qa.client.werner.vyfd94@example.com",
+    "company": "Rutherford, Fisher and Kautzer",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2027-01-01T04:47:43.416193+00:00",
+    "updated_at": "2027-01-01T04:47:43.416193+00:00",
+    "deleted_at": null
+  }
+}

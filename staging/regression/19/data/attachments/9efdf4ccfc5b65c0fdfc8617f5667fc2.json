@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "4ca98bb9-61c3-4891-92fa-6760640d3126",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "99e4bb2b-9eac-454f-9cd6-4e5b55b8dbc3",
+    "invoice_number": "SQ447-a24a1006-A",
+    "issue_date": "2027-01-01",
+    "due_date": "2027-01-11",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 4708,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 988.68,
+    "total": 5696.68,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2027-01-01T04:47:08.046456+00:00",
+    "updated_at": "2027-01-01T04:47:08.046456+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "99e4bb2b-9eac-454f-9cd6-4e5b55b8dbc3",
+      "name": "QA Al Wisozk",
+      "email": "qa.client.leanna.uvwpos@example.com",
+      "company": "Ferry - Lakin",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "f5ba58ce-4fbf-4a81-874a-c6b397ae0ca8",
+        "description": "QA service tek11z",
+        "quantity": 10,
+        "unit_price": 235,
+        "subtotal": 2350
+      },
+      {
+        "id": "d44e1808-3026-44a3-ad30-80513da33434",
+        "description": "QA support 8WKgQj",
+        "quantity": 9,
+        "unit_price": 262,
+        "subtotal": 2358
+      }
+    ]
+  }
+}

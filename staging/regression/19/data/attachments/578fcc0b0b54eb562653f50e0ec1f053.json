@@ -1,0 +1,18 @@
+{
+  "clientId": "afe885af-5cbe-4074-b00d-56645fe68bce",
+  "dueDate": "2027-01-03",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service EpPzB5",
+      "quantity": 7,
+      "unitPrice": 388
+    },
+    {
+      "description": "QA support LJzcac",
+      "quantity": 10,
+      "unitPrice": 123
+    }
+  ],
+  "invoiceNumber": "SQ393-10bcfa86-A"
+}

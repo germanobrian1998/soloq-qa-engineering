@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "9488d4f7-0b27-4ae1-a824-ffd1f2a1004d",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Fabiola Windler",
+    "email": "delivered+sq42-2af41e17@resend.dev",
+    "company": "Crona-Jenkins, Torphy and Gutkowski",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2027-01-01T04:47:24.536023+00:00",
+    "updated_at": "2027-01-01T04:47:24.536023+00:00",
+    "deleted_at": null
+  }
+}

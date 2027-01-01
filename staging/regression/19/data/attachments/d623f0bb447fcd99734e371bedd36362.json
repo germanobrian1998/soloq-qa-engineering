@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "f0db3869-9759-4761-9c72-0f859246d64d",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "fc46c4b6-e963-46a5-bfb2-709b4d43554b",
+    "invoice_number": "INV-2027-0008",
+    "issue_date": "2027-01-01",
+    "due_date": "2027-01-31",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 2783,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 584.43,
+    "total": 3367.43,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2027-01-01T04:48:52.634333+00:00",
+    "updated_at": "2027-01-01T04:48:52.634333+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "fc46c4b6-e963-46a5-bfb2-709b4d43554b",
+      "name": "QA Destany Schmeler",
+      "email": "delivered+sq42-8f3ceec0@resend.dev",
+      "company": "Kuphal, O'Reilly and Rempel",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "d8f1ec15-ad7e-4b4c-a42a-299205835329",
+        "description": "QA service ceMwe6",
+        "quantity": 6,
+        "unit_price": 393,
+        "subtotal": 2358
+      },
+      {
+        "id": "0ad04ac3-b6ff-40ec-a21b-dea9707a25d6",
+        "description": "QA support eQMUgz",
+        "quantity": 1,
+        "unit_price": 425,
+        "subtotal": 425
+      }
+    ]
+  }
+}

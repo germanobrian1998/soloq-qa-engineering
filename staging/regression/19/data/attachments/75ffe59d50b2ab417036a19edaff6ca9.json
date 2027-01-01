@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "fc46c4b6-e963-46a5-bfb2-709b4d43554b",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Destany Schmeler",
+    "email": "delivered+sq42-8f3ceec0@resend.dev",
+    "company": "Kuphal, O'Reilly and Rempel",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2027-01-01T04:48:52.341422+00:00",
+    "updated_at": "2027-01-01T04:48:52.341422+00:00",
+    "deleted_at": null
+  }
+}

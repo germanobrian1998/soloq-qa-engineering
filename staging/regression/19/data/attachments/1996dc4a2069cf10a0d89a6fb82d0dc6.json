@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "3bdbae50-745a-4f1f-a7d9-8ee5ba8c59ef",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Raphaelle Hessel",
+    "email": "delivered+sq42-530bfdb1@resend.dev",
+    "company": "Jerde and Sons",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2027-01-01T04:47:14.36814+00:00",
+    "updated_at": "2027-01-01T04:47:14.36814+00:00",
+    "deleted_at": null
+  }
+}

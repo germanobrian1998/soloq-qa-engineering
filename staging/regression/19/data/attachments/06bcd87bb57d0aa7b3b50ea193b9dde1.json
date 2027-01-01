@@ -1,0 +1,17 @@
+{
+  "clientId": "1388fdad-c574-4e52-9b5e-390b43f2991b",
+  "dueDate": "2027-01-31",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service al3CYt",
+      "quantity": 7,
+      "unitPrice": 69
+    },
+    {
+      "description": "QA support LGv9Dc",
+      "quantity": 8,
+      "unitPrice": 97
+    }
+  ]
+}

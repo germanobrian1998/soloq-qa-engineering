@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "f049d09e-eeea-465b-9902-7dac5114bf00",
+    "user_id": "10bada17-b432-42d7-b66f-e4f8a1e0e704",
+    "name": "QA Amara Cole",
+    "email": "qa.client.dewayne.6sysra@example.com",
+    "company": "Collier LLC",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2027-01-01T04:47:31.673852+00:00",
+    "updated_at": "2027-01-01T04:47:31.673852+00:00",
+    "deleted_at": null
+  }
+}

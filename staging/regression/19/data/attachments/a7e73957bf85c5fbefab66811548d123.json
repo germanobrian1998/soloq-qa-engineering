@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "a66c4700-f5fc-47c9-8f5c-448468d93c06",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "00486d29-96e6-4f56-8dd3-67e84c55fa96",
+    "invoice_number": "SQ371-6633843f-A",
+    "issue_date": "2027-01-01",
+    "due_date": "2027-01-11",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1000,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 0,
+    "tax_amount": 0,
+    "total": 1000,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2027-01-01T04:47:39.750981+00:00",
+    "updated_at": "2027-01-01T04:47:39.750981+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "00486d29-96e6-4f56-8dd3-67e84c55fa96",
+      "name": "QA Neal Stroman",
+      "email": "qa.client.maurine.khrsyx@example.com",
+      "company": "Ebert, Borer and Hirthe",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "6d6a23c4-a515-4d76-bb82-99cdd9f4b569",
+        "description": "QA draft A",
+        "quantity": 1,
+        "unit_price": 1000,
+        "subtotal": 1000
+      }
+    ]
+  }
+}

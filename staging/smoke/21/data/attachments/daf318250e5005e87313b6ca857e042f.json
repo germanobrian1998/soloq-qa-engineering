@@ -1,0 +1,72 @@
+{
+  "data": [
+    {
+      "id": "4b7e7ca1-ef67-4029-b30f-6dbec1602dae",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "79f534aa-6eeb-47e3-87e0-d1d95d7c01f0",
+      "invoice_number": "SQ371-5827f975-F",
+      "issue_date": "2027-01-01",
+      "due_date": "2027-01-21",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 100,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 100,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2027-01-01T09:28:56.185214+00:00",
+      "updated_at": "2027-01-01T09:28:56.212319+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "79f534aa-6eeb-47e3-87e0-d1d95d7c01f0",
+        "name": "QA Andy Koch",
+        "email": "qa.client.alvera.myfa4p@example.com",
+        "tax_id": null,
+        "company": "Wiegand - Satterfield"
+      }
+    },
+    {
+      "id": "74fb3674-9dfa-418b-a7db-4f075ae3f11e",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "79f534aa-6eeb-47e3-87e0-d1d95d7c01f0",
+      "invoice_number": "SQ371-5827f975-E",
+      "issue_date": "2027-01-01",
+      "due_date": "2027-01-06",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 9,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 9,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2027-01-01T09:28:55.93816+00:00",
+      "updated_at": "2027-01-01T09:28:55.969118+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "79f534aa-6eeb-47e3-87e0-d1d95d7c01f0",
+        "name": "QA Andy Koch",
+        "email": "qa.client.alvera.myfa4p@example.com",
+        "tax_id": null,
+        "company": "Wiegand - Satterfield"
+      }
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "limit": 2,
+    "total": 6,
+    "totalPages": 3
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "136b7b22-b207-4cf9-952b-e28d8f91a7b3",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Humberto Kling",
+    "email": "qa.client.jules.ftkj6t@example.com",
+    "company": "Skiles Inc",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2027-01-01T09:28:50.740703+00:00",
+    "updated_at": "2027-01-01T09:28:50.740703+00:00",
+    "deleted_at": null
+  }
+}

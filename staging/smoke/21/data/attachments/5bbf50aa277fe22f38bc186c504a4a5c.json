@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "ec82e6af-db37-40be-8c53-7e6ef334bcdd",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "5a4d2be2-46e1-49b4-8f28-7831ef6c8465",
+    "invoice_number": "INV-2027-0011",
+    "issue_date": "2027-01-01",
+    "due_date": "2027-01-31",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 7990,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 1677.9,
+    "total": 9667.9,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2027-01-01T09:28:44.688174+00:00",
+    "updated_at": "2027-01-01T09:28:44.688174+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "5a4d2be2-46e1-49b4-8f28-7831ef6c8465",
+      "name": "QA Shany Block",
+      "email": "delivered+sq42-fdd37a98@resend.dev",
+      "company": "Dooley - Carter",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "0914925e-3b2c-4b5b-b0d1-2c7eb51e7731",
+        "description": "QA service KR8JCT",
+        "quantity": 9,
+        "unit_price": 340,
+        "subtotal": 3060
+      },
+      {
+        "id": "886e3166-bd81-4d76-aef7-9b0bd22c652b",
+        "description": "QA support qPTkWk",
+        "quantity": 10,
+        "unit_price": 493,
+        "subtotal": 4930
+      }
+    ]
+  }
+}

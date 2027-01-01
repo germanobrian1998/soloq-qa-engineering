@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "d8663d5b-3c0d-4e62-9710-1fcfc33bc5b4",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "79f534aa-6eeb-47e3-87e0-d1d95d7c01f0",
+    "invoice_number": "SQ371-5827f975-A",
+    "issue_date": "2027-01-01",
+    "due_date": "2027-01-11",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1000,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 0,
+    "tax_amount": 0,
+    "total": 1000,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2027-01-01T09:28:54.99862+00:00",
+    "updated_at": "2027-01-01T09:28:54.99862+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "79f534aa-6eeb-47e3-87e0-d1d95d7c01f0",
+      "name": "QA Andy Koch",
+      "email": "qa.client.alvera.myfa4p@example.com",
+      "company": "Wiegand - Satterfield",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "de5b9790-8f3e-4ab7-827a-326b124276d2",
+        "description": "QA draft A",
+        "quantity": 1,
+        "unit_price": 1000,
+        "subtotal": 1000
+      }
+    ]
+  }
+}

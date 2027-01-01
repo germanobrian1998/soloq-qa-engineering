@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "2083bdfd-937c-4013-a563-c951fafd01c0",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "136b7b22-b207-4cf9-952b-e28d8f91a7b3",
+    "invoice_number": "SQ371-bb61997b-E",
+    "issue_date": "2027-01-01",
+    "due_date": "2027-01-06",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 9,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 0,
+    "tax_amount": 0,
+    "total": 9,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2027-01-01T09:28:51.880683+00:00",
+    "updated_at": "2027-01-01T09:28:51.880683+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "136b7b22-b207-4cf9-952b-e28d8f91a7b3",
+      "name": "QA Humberto Kling",
+      "email": "qa.client.jules.ftkj6t@example.com",
+      "company": "Skiles Inc",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "9d4a9ec7-4d94-42a3-9006-9c1292786182",
+        "description": "QA draft E",
+        "quantity": 1,
+        "unit_price": 9,
+        "subtotal": 9
+      }
+    ]
+  }
+}

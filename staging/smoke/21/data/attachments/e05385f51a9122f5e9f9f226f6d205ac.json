@@ -1,0 +1,62 @@
+{
+  "data": {
+    "id": "746cc375-7a38-4f9c-a52d-a0019e96e988",
+    "invoice_number": "INV-2027-0010",
+    "issue_date": "2027-01-01",
+    "due_date": "2027-01-31",
+    "status": "sent",
+    "notes": null,
+    "terms": null,
+    "subtotal": 171,
+    "discount_type": null,
+    "discount_value": 0,
+    "tax_rate": 21,
+    "tax_amount": 35.91,
+    "total": 206.91,
+    "currency": "USD",
+    "client": {
+      "id": "951f17b2-4f71-4936-9a7f-784aa0111ea6",
+      "name": "QA Ressie Cormier",
+      "email": "delivered+sq42-e83e054c@resend.dev",
+      "phone": null,
+      "tax_id": null,
+      "address": null,
+      "company": "Little, Konopelski and Brakus"
+    },
+    "items": [
+      {
+        "id": "edebb329-869e-471b-bd6b-713bca048261",
+        "description": "QA service 9i38JK",
+        "quantity": 1,
+        "unit_price": 171,
+        "subtotal": 171
+      }
+    ],
+    "business_profile": {
+      "business_name": "SoloQ QA Automation",
+      "contact_email": "***",
+      "contact_phone": null,
+      "address": null,
+      "tax_id": null,
+      "logo_url": null,
+      "default_terms": null
+    },
+    "payment_methods": [
+      {
+        "type": "bank_transfer",
+        "label": "Bank transfer",
+        "value": "{\"bank_name\":\"QA Bank\",\"account_number\":\"ES9121000418450200051332\",\"clabe\":\"\",\"cbu\":\"\"}"
+      },
+      {
+        "type": "paypal",
+        "label": "<script>x</script>",
+        "value": "{\"email\":\"brian@example.com\"}"
+      },
+      {
+        "type": "bank_transfer",
+        "label": "Third method",
+        "value": "{\"bank_name\":\"QA Bank 3\",\"account_number\":\"ABC123456\",\"clabe\":\"\",\"cbu\":\"\"}"
+      }
+    ]
+  }
+}

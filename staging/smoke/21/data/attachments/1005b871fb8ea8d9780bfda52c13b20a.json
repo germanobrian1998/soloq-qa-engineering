@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "f4d4b6e8-923e-4a7e-9d3f-f0e7f621ac29",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "2bd4a6ed-dffd-4e6f-91a6-cd8c73f8195d",
+    "invoice_number": "INV-2027-0012",
+    "issue_date": "2027-01-01",
+    "due_date": "2027-01-31",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 2001,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 420.21,
+    "total": 2421.21,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2027-01-01T09:29:03.78682+00:00",
+    "updated_at": "2027-01-01T09:29:03.78682+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "2bd4a6ed-dffd-4e6f-91a6-cd8c73f8195d",
+      "name": "QA Merl Thompson",
+      "email": "qa.client.jessy.mdxu3z@example.com",
+      "company": "Dibbert, Predovic and Turcotte",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "55f2b39b-4252-44da-bd30-757789f3398a",
+        "description": "QA service 0T1Owd",
+        "quantity": 3,
+        "unit_price": 115,
+        "subtotal": 345
+      },
+      {
+        "id": "d26516b0-6d9d-4adb-8c4c-63ef678c4be6",
+        "description": "QA support TvL8TT",
+        "quantity": 6,
+        "unit_price": 276,
+        "subtotal": 1656
+      }
+    ]
+  }
+}

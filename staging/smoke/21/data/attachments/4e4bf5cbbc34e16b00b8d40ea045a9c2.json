@@ -1,0 +1,17 @@
+{
+  "clientId": "5a4d2be2-46e1-49b4-8f28-7831ef6c8465",
+  "dueDate": "2027-01-31",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service KR8JCT",
+      "quantity": 9,
+      "unitPrice": 340
+    },
+    {
+      "description": "QA support qPTkWk",
+      "quantity": 10,
+      "unitPrice": 493
+    }
+  ]
+}

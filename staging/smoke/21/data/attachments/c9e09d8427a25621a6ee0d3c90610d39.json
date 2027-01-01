@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "bc6b22a1-56cb-40ee-8940-b9735dc7cbcb",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "cba51326-b0c2-47b0-99db-4f55fd0bae62",
+    "invoice_number": "INV-2027-0010",
+    "issue_date": "2027-01-01",
+    "due_date": "2027-01-31",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 5968,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 1253.28,
+    "total": 7221.28,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2027-01-01T09:28:40.703693+00:00",
+    "updated_at": "2027-01-01T09:28:40.703693+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "cba51326-b0c2-47b0-99db-4f55fd0bae62",
+      "name": "QA Miss Elissa Howe",
+      "email": "delivered+sq42-105ff734@resend.dev",
+      "company": "Hyatt, Reichert and Lang-Dietrich",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "a498bb0e-c706-49c4-ab7c-79449315dc13",
+        "description": "QA service W7zB5l",
+        "quantity": 10,
+        "unit_price": 489,
+        "subtotal": 4890
+      },
+      {
+        "id": "9e4c9b0f-5485-4ea4-80d1-d91ac004d88a",
+        "description": "QA support ZS32t1",
+        "quantity": 7,
+        "unit_price": 154,
+        "subtotal": 1078
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "clientId": "2bd4a6ed-dffd-4e6f-91a6-cd8c73f8195d",
+  "dueDate": "2027-01-31",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service 0T1Owd",
+      "quantity": 3,
+      "unitPrice": 115
+    },
+    {
+      "description": "QA support TvL8TT",
+      "quantity": 6,
+      "unitPrice": 276
+    }
+  ]
+}

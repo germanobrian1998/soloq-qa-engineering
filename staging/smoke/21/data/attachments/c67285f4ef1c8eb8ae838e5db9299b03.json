@@ -1,0 +1,72 @@
+{
+  "data": [
+    {
+      "id": "c9630d4f-6220-46c3-9b3b-c60aa570fb8c",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "0e7acc5e-4eee-4f3b-9ec2-5f2c8f679f61",
+      "invoice_number": "SQ371-158c14b4-F",
+      "issue_date": "2027-01-01",
+      "due_date": "2027-01-21",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 100,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 100,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2027-01-01T09:29:00.099453+00:00",
+      "updated_at": "2027-01-01T09:29:00.14384+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "0e7acc5e-4eee-4f3b-9ec2-5f2c8f679f61",
+        "name": "QA Florida Weber",
+        "email": "qa.client.taya.au1ovr@example.com",
+        "tax_id": null,
+        "company": "Grimes - Lubowitz"
+      }
+    },
+    {
+      "id": "4e0c6592-ed50-49bb-a233-250daeed9e9c",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "0e7acc5e-4eee-4f3b-9ec2-5f2c8f679f61",
+      "invoice_number": "SQ371-158c14b4-A",
+      "issue_date": "2027-01-01",
+      "due_date": "2027-01-11",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 1000,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 1000,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2027-01-01T09:28:58.885488+00:00",
+      "updated_at": "2027-01-01T09:28:58.915778+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "0e7acc5e-4eee-4f3b-9ec2-5f2c8f679f61",
+        "name": "QA Florida Weber",
+        "email": "qa.client.taya.au1ovr@example.com",
+        "tax_id": null,
+        "company": "Grimes - Lubowitz"
+      }
+    }
+  ],
+  "pagination": {
+    "page": 3,
+    "limit": 2,
+    "total": 6,
+    "totalPages": 3
+  }
+}

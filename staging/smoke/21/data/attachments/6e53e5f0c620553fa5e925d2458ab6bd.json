@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "79f534aa-6eeb-47e3-87e0-d1d95d7c01f0",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Andy Koch",
+    "email": "qa.client.alvera.myfa4p@example.com",
+    "company": "Wiegand - Satterfield",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2027-01-01T09:28:54.765591+00:00",
+    "updated_at": "2027-01-01T09:28:54.765591+00:00",
+    "deleted_at": null
+  }
+}

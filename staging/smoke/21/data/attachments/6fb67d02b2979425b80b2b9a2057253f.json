@@ -1,0 +1,17 @@
+{
+  "clientId": "cba51326-b0c2-47b0-99db-4f55fd0bae62",
+  "dueDate": "2027-01-31",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service W7zB5l",
+      "quantity": 10,
+      "unitPrice": 489
+    },
+    {
+      "description": "QA support ZS32t1",
+      "quantity": 7,
+      "unitPrice": 154
+    }
+  ]
+}

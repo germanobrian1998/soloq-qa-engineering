@@ -1,0 +1,69 @@
+{
+  "data": {
+    "id": "f4d4b6e8-923e-4a7e-9d3f-f0e7f621ac29",
+    "invoice_number": "INV-2027-0012",
+    "issue_date": "2027-01-01",
+    "due_date": "2027-01-31",
+    "status": "draft",
+    "notes": null,
+    "terms": null,
+    "subtotal": 2001,
+    "discount_type": null,
+    "discount_value": 0,
+    "tax_rate": 21,
+    "tax_amount": 420.21,
+    "total": 2421.21,
+    "currency": "USD",
+    "client": {
+      "id": "2bd4a6ed-dffd-4e6f-91a6-cd8c73f8195d",
+      "name": "QA Merl Thompson",
+      "email": "qa.client.jessy.mdxu3z@example.com",
+      "phone": null,
+      "tax_id": null,
+      "address": null,
+      "company": "Dibbert, Predovic and Turcotte"
+    },
+    "items": [
+      {
+        "id": "55f2b39b-4252-44da-bd30-757789f3398a",
+        "description": "QA service 0T1Owd",
+        "quantity": 3,
+        "unit_price": 115,
+        "subtotal": 345
+      },
+      {
+        "id": "d26516b0-6d9d-4adb-8c4c-63ef678c4be6",
+        "description": "QA support TvL8TT",
+        "quantity": 6,
+        "unit_price": 276,
+        "subtotal": 1656
+      }
+    ],
+    "business_profile": {
+      "business_name": "SoloQ QA Automation",
+      "contact_email": "***",
+      "contact_phone": null,
+      "address": null,
+      "tax_id": null,
+      "logo_url": null,
+      "default_terms": null
+    },
+    "payment_methods": [
+      {
+        "type": "bank_transfer",
+        "label": "Bank transfer",
+        "value": "{\"bank_name\":\"QA Bank\",\"account_number\":\"ES9121000418450200051332\",\"clabe\":\"\",\"cbu\":\"\"}"
+      },
+      {
+        "type": "paypal",
+        "label": "<script>x</script>",
+        "value": "{\"email\":\"brian@example.com\"}"
+      },
+      {
+        "type": "bank_transfer",
+        "label": "Third method",
+        "value": "{\"bank_name\":\"QA Bank 3\",\"account_number\":\"ABC123456\",\"clabe\":\"\",\"cbu\":\"\"}"
+      }
+    ]
+  }
+}

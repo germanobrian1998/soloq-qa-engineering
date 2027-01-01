@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "2bd4a6ed-dffd-4e6f-91a6-cd8c73f8195d",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Merl Thompson",
+    "email": "qa.client.jessy.mdxu3z@example.com",
+    "company": "Dibbert, Predovic and Turcotte",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2027-01-01T09:29:03.460698+00:00",
+    "updated_at": "2027-01-01T09:29:03.460698+00:00",
+    "deleted_at": null
+  }
+}

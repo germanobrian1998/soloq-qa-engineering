@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "951f17b2-4f71-4936-9a7f-784aa0111ea6",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Ressie Cormier",
+    "email": "delivered+sq42-e83e054c@resend.dev",
+    "company": "Little, Konopelski and Brakus",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2027-01-01T09:28:42.271926+00:00",
+    "updated_at": "2027-01-01T09:28:42.271926+00:00",
+    "deleted_at": null
+  }
+}

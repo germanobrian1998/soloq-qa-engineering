@@ -1,0 +1,69 @@
+{
+  "data": {
+    "id": "ec82e6af-db37-40be-8c53-7e6ef334bcdd",
+    "invoice_number": "INV-2027-0011",
+    "issue_date": "2027-01-01",
+    "due_date": "2027-01-31",
+    "status": "sent",
+    "notes": null,
+    "terms": null,
+    "subtotal": 7990,
+    "discount_type": null,
+    "discount_value": 0,
+    "tax_rate": 21,
+    "tax_amount": 1677.9,
+    "total": 9667.9,
+    "currency": "USD",
+    "client": {
+      "id": "5a4d2be2-46e1-49b4-8f28-7831ef6c8465",
+      "name": "QA Shany Block",
+      "email": "delivered+sq42-fdd37a98@resend.dev",
+      "phone": null,
+      "tax_id": null,
+      "address": null,
+      "company": "Dooley - Carter"
+    },
+    "items": [
+      {
+        "id": "0914925e-3b2c-4b5b-b0d1-2c7eb51e7731",
+        "description": "QA service KR8JCT",
+        "quantity": 9,
+        "unit_price": 340,
+        "subtotal": 3060
+      },
+      {
+        "id": "886e3166-bd81-4d76-aef7-9b0bd22c652b",
+        "description": "QA support qPTkWk",
+        "quantity": 10,
+        "unit_price": 493,
+        "subtotal": 4930
+      }
+    ],
+    "business_profile": {
+      "business_name": "SoloQ QA Automation",
+      "contact_email": "***",
+      "contact_phone": null,
+      "address": null,
+      "tax_id": null,
+      "logo_url": null,
+      "default_terms": null
+    },
+    "payment_methods": [
+      {
+        "type": "bank_transfer",
+        "label": "Bank transfer",
+        "value": "{\"bank_name\":\"QA Bank\",\"account_number\":\"ES9121000418450200051332\",\"clabe\":\"\",\"cbu\":\"\"}"
+      },
+      {
+        "type": "paypal",
+        "label": "<script>x</script>",
+        "value": "{\"email\":\"brian@example.com\"}"
+      },
+      {
+        "type": "bank_transfer",
+        "label": "Third method",
+        "value": "{\"bank_name\":\"QA Bank 3\",\"account_number\":\"ABC123456\",\"clabe\":\"\",\"cbu\":\"\"}"
+      }
+    ]
+  }
+}

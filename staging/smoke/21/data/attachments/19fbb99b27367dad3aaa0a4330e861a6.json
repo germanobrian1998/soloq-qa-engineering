@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "5a4d2be2-46e1-49b4-8f28-7831ef6c8465",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Shany Block",
+    "email": "delivered+sq42-fdd37a98@resend.dev",
+    "company": "Dooley - Carter",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2027-01-01T09:28:44.440159+00:00",
+    "updated_at": "2027-01-01T09:28:44.440159+00:00",
+    "deleted_at": null
+  }
+}

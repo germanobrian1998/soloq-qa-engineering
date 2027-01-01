@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "cba51326-b0c2-47b0-99db-4f55fd0bae62",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Miss Elissa Howe",
+    "email": "delivered+sq42-105ff734@resend.dev",
+    "company": "Hyatt, Reichert and Lang-Dietrich",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2027-01-01T09:28:40.37467+00:00",
+    "updated_at": "2027-01-01T09:28:40.37467+00:00",
+    "deleted_at": null
+  }
+}

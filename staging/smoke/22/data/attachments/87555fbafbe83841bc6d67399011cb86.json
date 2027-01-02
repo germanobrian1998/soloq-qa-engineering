@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "5065ba2d-8336-47a3-abb7-b876726fc3fa",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "d27d0bf2-35c7-4087-a12b-58d2b5e2f90b",
+    "invoice_number": "INV-2027-0022",
+    "issue_date": "2027-01-02",
+    "due_date": "2027-02-01",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 2673,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 561.33,
+    "total": 3234.33,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2027-01-02T08:53:06.764441+00:00",
+    "updated_at": "2027-01-02T08:53:06.764441+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "d27d0bf2-35c7-4087-a12b-58d2b5e2f90b",
+      "name": "QA Mr. Bryant Hirthe",
+      "email": "delivered+sq42-a4d1e4b0@resend.dev",
+      "company": "Daniel - Hickle",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "e4afa73b-6d96-4f89-97b8-6443aa8bfd6e",
+        "description": "QA service yoGGEt",
+        "quantity": 4,
+        "unit_price": 477,
+        "subtotal": 1908
+      },
+      {
+        "id": "eb4b8503-3df4-4d0b-9828-67453c0f0d2e",
+        "description": "QA support v8KMaE",
+        "quantity": 3,
+        "unit_price": 255,
+        "subtotal": 765
+      }
+    ]
+  }
+}

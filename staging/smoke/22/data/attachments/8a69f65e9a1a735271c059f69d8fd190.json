@@ -1,0 +1,62 @@
+{
+  "data": {
+    "id": "23d235f4-1684-41a8-8c1d-d4d41c9daa24",
+    "invoice_number": "INV-2027-0021",
+    "issue_date": "2027-01-02",
+    "due_date": "2027-02-01",
+    "status": "sent",
+    "notes": null,
+    "terms": null,
+    "subtotal": 3600,
+    "discount_type": null,
+    "discount_value": 0,
+    "tax_rate": 21,
+    "tax_amount": 756,
+    "total": 4356,
+    "currency": "USD",
+    "client": {
+      "id": "4ab4778f-4c19-4f3f-b8dd-5c690d62f069",
+      "name": "QA Kaya Ratke",
+      "email": "delivered+sq42-164160f7@resend.dev",
+      "phone": null,
+      "tax_id": null,
+      "address": null,
+      "company": "Tromp, Jast and Ernser"
+    },
+    "items": [
+      {
+        "id": "c04a4e5d-58d1-4a84-9db3-964b76e63788",
+        "description": "QA service K8IJ2Z",
+        "quantity": 8,
+        "unit_price": 450,
+        "subtotal": 3600
+      }
+    ],
+    "business_profile": {
+      "business_name": "SoloQ QA Automation",
+      "contact_email": "***",
+      "contact_phone": null,
+      "address": null,
+      "tax_id": null,
+      "logo_url": null,
+      "default_terms": null
+    },
+    "payment_methods": [
+      {
+        "type": "bank_transfer",
+        "label": "Bank transfer",
+        "value": "{\"bank_name\":\"QA Bank\",\"account_number\":\"ES9121000418450200051332\",\"clabe\":\"\",\"cbu\":\"\"}"
+      },
+      {
+        "type": "paypal",
+        "label": "<script>x</script>",
+        "value": "{\"email\":\"brian@example.com\"}"
+      },
+      {
+        "type": "bank_transfer",
+        "label": "Third method",
+        "value": "{\"bank_name\":\"QA Bank 3\",\"account_number\":\"ABC123456\",\"clabe\":\"\",\"cbu\":\"\"}"
+      }
+    ]
+  }
+}

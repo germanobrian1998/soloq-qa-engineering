@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "676d42eb-5af3-4afe-8fef-002057ae4aeb",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "853b799c-dfe1-42fb-9dd7-d809d04a2450",
+    "invoice_number": "INV-2027-0021",
+    "issue_date": "2027-01-02",
+    "due_date": "2027-02-01",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 3763,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 790.23,
+    "total": 4553.23,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2027-01-02T08:53:03.01406+00:00",
+    "updated_at": "2027-01-02T08:53:03.01406+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "853b799c-dfe1-42fb-9dd7-d809d04a2450",
+      "name": "QA Johann Bernier",
+      "email": "delivered+sq42-a82223c5@resend.dev",
+      "company": "Daniel and Sons",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "f6756868-0c5f-4655-ad06-e3c1f348c0af",
+        "description": "QA service hdjdmp",
+        "quantity": 7,
+        "unit_price": 399,
+        "subtotal": 2793
+      },
+      {
+        "id": "e3b50059-cc16-4219-9b39-44db12f3e379",
+        "description": "QA support InV1oZ",
+        "quantity": 5,
+        "unit_price": 194,
+        "subtotal": 970
+      }
+    ]
+  }
+}

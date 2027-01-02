@@ -1,0 +1,5 @@
+{
+  "enabled": true,
+  "frequency_days": 5,
+  "max_reminders": 4
+}

@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "d38d0f6f-80f2-4948-8e8d-a6303c2b8836",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "aeae787b-95fa-40e7-80d2-ddc945944296",
+    "invoice_number": "INV-2027-0023",
+    "issue_date": "2027-01-02",
+    "due_date": "2027-01-29",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 2295,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 481.95,
+    "total": 2776.95,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2027-01-02T08:53:23.441403+00:00",
+    "updated_at": "2027-01-02T08:53:23.441403+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "aeae787b-95fa-40e7-80d2-ddc945944296",
+      "name": "QA Cornelius Effertz",
+      "email": "qa.client.rosalie.n95kee@example.com",
+      "company": "Schneider-Harris LLC",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "9651bece-aaba-479e-ac12-f6314c245fd4",
+        "description": "QA service 2GBKX6",
+        "quantity": 5,
+        "unit_price": 159,
+        "subtotal": 795
+      },
+      {
+        "id": "634e673d-9259-47dd-ad25-f88c8fc47036",
+        "description": "QA support aVB9Hy",
+        "quantity": 5,
+        "unit_price": 300,
+        "subtotal": 1500
+      }
+    ]
+  }
+}

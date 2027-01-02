@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "aeae787b-95fa-40e7-80d2-ddc945944296",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Cornelius Effertz",
+    "email": "qa.client.rosalie.n95kee@example.com",
+    "company": "Schneider-Harris LLC",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2027-01-02T08:53:23.15125+00:00",
+    "updated_at": "2027-01-02T08:53:23.15125+00:00",
+    "deleted_at": null
+  }
+}

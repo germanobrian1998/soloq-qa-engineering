@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "4ab4778f-4c19-4f3f-b8dd-5c690d62f069",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Kaya Ratke",
+    "email": "delivered+sq42-164160f7@resend.dev",
+    "company": "Tromp, Jast and Ernser",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2027-01-02T08:53:04.360946+00:00",
+    "updated_at": "2027-01-02T08:53:04.360946+00:00",
+    "deleted_at": null
+  }
+}

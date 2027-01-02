@@ -1,0 +1,72 @@
+{
+  "data": [
+    {
+      "id": "14117b3d-8ed3-4332-b463-7356c1526112",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "2097d089-5b5a-4091-aece-61d2a213b1f6",
+      "invoice_number": "SQ371-f31692b8-B",
+      "issue_date": "2027-01-02",
+      "due_date": "2027-02-01",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 50,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 50,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2027-01-02T08:53:19.509945+00:00",
+      "updated_at": "2027-01-02T08:53:19.538707+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "2097d089-5b5a-4091-aece-61d2a213b1f6",
+        "name": "QA Miss Kayla Fahey",
+        "email": "qa.client.teresa.89agas@example.com",
+        "tax_id": null,
+        "company": "Lynch Group"
+      }
+    },
+    {
+      "id": "89d0ecd5-622f-4c7b-958a-ed909f317734",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "2097d089-5b5a-4091-aece-61d2a213b1f6",
+      "invoice_number": "SQ371-f31692b8-F",
+      "issue_date": "2027-01-02",
+      "due_date": "2027-01-22",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 100,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 100,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2027-01-02T08:53:20.360423+00:00",
+      "updated_at": "2027-01-02T08:53:20.390911+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "2097d089-5b5a-4091-aece-61d2a213b1f6",
+        "name": "QA Miss Kayla Fahey",
+        "email": "qa.client.teresa.89agas@example.com",
+        "tax_id": null,
+        "company": "Lynch Group"
+      }
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "limit": 2,
+    "total": 6,
+    "totalPages": 3
+  }
+}

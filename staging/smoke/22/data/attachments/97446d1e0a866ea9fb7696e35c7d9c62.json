@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "04327a5d-be16-4210-879d-3e60526bd5eb",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "a0b1f0fe-d1e2-410e-ad6b-c6c73fe0c189",
+    "invoice_number": "SQ371-097ba84b-D",
+    "issue_date": "2027-01-02",
+    "due_date": "2027-01-22",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 50,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 0,
+    "tax_amount": 0,
+    "total": 50,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2027-01-02T08:53:13.422112+00:00",
+    "updated_at": "2027-01-02T08:53:13.422112+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "a0b1f0fe-d1e2-410e-ad6b-c6c73fe0c189",
+      "name": "QA Montana Abshire-Waelchi",
+      "email": "qa.client.dina.4untww@example.com",
+      "company": "Konopelski Inc",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "f0815e83-d909-4545-a4d4-6f3cde690ba6",
+        "description": "QA draft D",
+        "quantity": 1,
+        "unit_price": 50,
+        "subtotal": 50
+      }
+    ]
+  }
+}

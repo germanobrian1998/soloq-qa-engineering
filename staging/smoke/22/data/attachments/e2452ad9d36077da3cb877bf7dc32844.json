@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "23d235f4-1684-41a8-8c1d-d4d41c9daa24",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "4ab4778f-4c19-4f3f-b8dd-5c690d62f069",
+    "invoice_number": "INV-2027-0021",
+    "issue_date": "2027-01-02",
+    "due_date": "2027-02-01",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 3600,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 756,
+    "total": 4356,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2027-01-02T08:53:04.66943+00:00",
+    "updated_at": "2027-01-02T08:53:04.66943+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "4ab4778f-4c19-4f3f-b8dd-5c690d62f069",
+      "name": "QA Kaya Ratke",
+      "email": "delivered+sq42-164160f7@resend.dev",
+      "company": "Tromp, Jast and Ernser",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "c04a4e5d-58d1-4a84-9db3-964b76e63788",
+        "description": "QA service K8IJ2Z",
+        "quantity": 8,
+        "unit_price": 450,
+        "subtotal": 3600
+      }
+    ]
+  }
+}

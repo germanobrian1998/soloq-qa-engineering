@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "853b799c-dfe1-42fb-9dd7-d809d04a2450",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Johann Bernier",
+    "email": "delivered+sq42-a82223c5@resend.dev",
+    "company": "Daniel and Sons",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2027-01-02T08:53:02.660994+00:00",
+    "updated_at": "2027-01-02T08:53:02.660994+00:00",
+    "deleted_at": null
+  }
+}

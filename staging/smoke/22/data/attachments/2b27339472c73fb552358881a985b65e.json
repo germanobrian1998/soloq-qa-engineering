@@ -1,0 +1,17 @@
+{
+  "clientId": "853b799c-dfe1-42fb-9dd7-d809d04a2450",
+  "dueDate": "2027-02-01",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service hdjdmp",
+      "quantity": 7,
+      "unitPrice": 399
+    },
+    {
+      "description": "QA support InV1oZ",
+      "quantity": 5,
+      "unitPrice": 194
+    }
+  ]
+}

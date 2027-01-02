@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "91fd6367-a25a-4f1d-95e4-c74101f5126d",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Miss Kristina Funk",
+    "email": "qa.client.bartholome.y7q6gr@example.com",
+    "company": "Walter - Bins",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2027-01-02T08:53:08.788314+00:00",
+    "updated_at": "2027-01-02T08:53:08.788314+00:00",
+    "deleted_at": null
+  }
+}

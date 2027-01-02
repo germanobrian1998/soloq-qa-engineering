@@ -1,0 +1,69 @@
+{
+  "data": {
+    "id": "5065ba2d-8336-47a3-abb7-b876726fc3fa",
+    "invoice_number": "INV-2027-0022",
+    "issue_date": "2027-01-02",
+    "due_date": "2027-02-01",
+    "status": "sent",
+    "notes": null,
+    "terms": null,
+    "subtotal": 2673,
+    "discount_type": null,
+    "discount_value": 0,
+    "tax_rate": 21,
+    "tax_amount": 561.33,
+    "total": 3234.33,
+    "currency": "USD",
+    "client": {
+      "id": "d27d0bf2-35c7-4087-a12b-58d2b5e2f90b",
+      "name": "QA Mr. Bryant Hirthe",
+      "email": "delivered+sq42-a4d1e4b0@resend.dev",
+      "phone": null,
+      "tax_id": null,
+      "address": null,
+      "company": "Daniel - Hickle"
+    },
+    "items": [
+      {
+        "id": "e4afa73b-6d96-4f89-97b8-6443aa8bfd6e",
+        "description": "QA service yoGGEt",
+        "quantity": 4,
+        "unit_price": 477,
+        "subtotal": 1908
+      },
+      {
+        "id": "eb4b8503-3df4-4d0b-9828-67453c0f0d2e",
+        "description": "QA support v8KMaE",
+        "quantity": 3,
+        "unit_price": 255,
+        "subtotal": 765
+      }
+    ],
+    "business_profile": {
+      "business_name": "SoloQ QA Automation",
+      "contact_email": "***",
+      "contact_phone": null,
+      "address": null,
+      "tax_id": null,
+      "logo_url": null,
+      "default_terms": null
+    },
+    "payment_methods": [
+      {
+        "type": "bank_transfer",
+        "label": "Bank transfer",
+        "value": "{\"bank_name\":\"QA Bank\",\"account_number\":\"ES9121000418450200051332\",\"clabe\":\"\",\"cbu\":\"\"}"
+      },
+      {
+        "type": "paypal",
+        "label": "<script>x</script>",
+        "value": "{\"email\":\"brian@example.com\"}"
+      },
+      {
+        "type": "bank_transfer",
+        "label": "Third method",
+        "value": "{\"bank_name\":\"QA Bank 3\",\"account_number\":\"ABC123456\",\"clabe\":\"\",\"cbu\":\"\"}"
+      }
+    ]
+  }
+}

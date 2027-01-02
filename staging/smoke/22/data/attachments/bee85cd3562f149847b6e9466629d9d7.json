@@ -1,0 +1,17 @@
+{
+  "clientId": "aeae787b-95fa-40e7-80d2-ddc945944296",
+  "dueDate": "2027-01-29",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service 2GBKX6",
+      "quantity": 5,
+      "unitPrice": 159
+    },
+    {
+      "description": "QA support aVB9Hy",
+      "quantity": 5,
+      "unitPrice": 300
+    }
+  ]
+}

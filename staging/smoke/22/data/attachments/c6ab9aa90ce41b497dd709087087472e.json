@@ -1,0 +1,72 @@
+{
+  "data": [
+    {
+      "id": "a8f988fb-ae48-4f10-aab8-2a4fd90f91b7",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "95db60d2-b659-45ef-967e-6cdd39ec44ec",
+      "invoice_number": "SQ371-f797a5fc-B",
+      "issue_date": "2027-01-02",
+      "due_date": "2027-02-01",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 50,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 50,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2027-01-02T08:53:16.194326+00:00",
+      "updated_at": "2027-01-02T08:53:16.223856+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "95db60d2-b659-45ef-967e-6cdd39ec44ec",
+        "name": "QA Raleigh Reichert PhD",
+        "email": "qa.client.aurore.1eptr3@example.com",
+        "tax_id": null,
+        "company": "Ritchie Group"
+      }
+    },
+    {
+      "id": "27f268c0-d48c-45c2-8321-a731fe7f4e46",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "95db60d2-b659-45ef-967e-6cdd39ec44ec",
+      "invoice_number": "SQ371-f797a5fc-A",
+      "issue_date": "2027-01-02",
+      "due_date": "2027-01-12",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 1000,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 1000,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2027-01-02T08:53:15.978712+00:00",
+      "updated_at": "2027-01-02T08:53:16.01358+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "95db60d2-b659-45ef-967e-6cdd39ec44ec",
+        "name": "QA Raleigh Reichert PhD",
+        "email": "qa.client.aurore.1eptr3@example.com",
+        "tax_id": null,
+        "company": "Ritchie Group"
+      }
+    }
+  ],
+  "pagination": {
+    "page": 3,
+    "limit": 2,
+    "total": 6,
+    "totalPages": 3
+  }
+}

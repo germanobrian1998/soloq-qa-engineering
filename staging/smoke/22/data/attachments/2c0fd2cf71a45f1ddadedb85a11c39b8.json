@@ -1,0 +1,17 @@
+{
+  "clientId": "d27d0bf2-35c7-4087-a12b-58d2b5e2f90b",
+  "dueDate": "2027-02-01",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service yoGGEt",
+      "quantity": 4,
+      "unitPrice": 477
+    },
+    {
+      "description": "QA support v8KMaE",
+      "quantity": 3,
+      "unitPrice": 255
+    }
+  ]
+}

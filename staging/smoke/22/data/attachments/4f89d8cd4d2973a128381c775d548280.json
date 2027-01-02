@@ -1,0 +1,69 @@
+{
+  "data": {
+    "id": "d38d0f6f-80f2-4948-8e8d-a6303c2b8836",
+    "invoice_number": "INV-2027-0023",
+    "issue_date": "2027-01-02",
+    "due_date": "2027-01-29",
+    "status": "draft",
+    "notes": null,
+    "terms": null,
+    "subtotal": 2295,
+    "discount_type": null,
+    "discount_value": 0,
+    "tax_rate": 21,
+    "tax_amount": 481.95,
+    "total": 2776.95,
+    "currency": "USD",
+    "client": {
+      "id": "aeae787b-95fa-40e7-80d2-ddc945944296",
+      "name": "QA Cornelius Effertz",
+      "email": "qa.client.rosalie.n95kee@example.com",
+      "phone": null,
+      "tax_id": null,
+      "address": null,
+      "company": "Schneider-Harris LLC"
+    },
+    "items": [
+      {
+        "id": "9651bece-aaba-479e-ac12-f6314c245fd4",
+        "description": "QA service 2GBKX6",
+        "quantity": 5,
+        "unit_price": 159,
+        "subtotal": 795
+      },
+      {
+        "id": "634e673d-9259-47dd-ad25-f88c8fc47036",
+        "description": "QA support aVB9Hy",
+        "quantity": 5,
+        "unit_price": 300,
+        "subtotal": 1500
+      }
+    ],
+    "business_profile": {
+      "business_name": "SoloQ QA Automation",
+      "contact_email": "***",
+      "contact_phone": null,
+      "address": null,
+      "tax_id": null,
+      "logo_url": null,
+      "default_terms": null
+    },
+    "payment_methods": [
+      {
+        "type": "bank_transfer",
+        "label": "Bank transfer",
+        "value": "{\"bank_name\":\"QA Bank\",\"account_number\":\"ES9121000418450200051332\",\"clabe\":\"\",\"cbu\":\"\"}"
+      },
+      {
+        "type": "paypal",
+        "label": "<script>x</script>",
+        "value": "{\"email\":\"brian@example.com\"}"
+      },
+      {
+        "type": "bank_transfer",
+        "label": "Third method",
+        "value": "{\"bank_name\":\"QA Bank 3\",\"account_number\":\"ABC123456\",\"clabe\":\"\",\"cbu\":\"\"}"
+      }
+    ]
+  }
+}

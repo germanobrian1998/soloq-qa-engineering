@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "324f4e34-54d9-4c1f-ac3a-839b3e29f523",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Grant Gibson",
+    "email": "qa.client.cierra.mxwpce@example.com",
+    "company": "Skiles LLC",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2027-01-02T04:15:09.809913+00:00",
+    "updated_at": "2027-01-02T04:15:09.809913+00:00",
+    "deleted_at": null
+  }
+}

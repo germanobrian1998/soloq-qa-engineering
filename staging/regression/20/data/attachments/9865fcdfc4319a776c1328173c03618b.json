@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "5d57637b-3324-48b0-af5a-2e0c98ab55e4",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "86d42918-d0f3-4b88-b3c9-b4ded6b48fe4",
+    "invoice_number": "INV-2027-0012",
+    "issue_date": "2027-01-02",
+    "due_date": "2027-02-01",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 4869,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 1022.49,
+    "total": 5891.49,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2027-01-02T04:14:25.487798+00:00",
+    "updated_at": "2027-01-02T04:14:25.487798+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "86d42918-d0f3-4b88-b3c9-b4ded6b48fe4",
+      "name": "QA Dr. Brent Reynolds",
+      "email": "delivered+sq42-c10dc720@resend.dev",
+      "company": "Thiel Group",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "1ef509cf-ccc4-4f8a-bb5c-319625d37dba",
+        "description": "QA service 69wipF",
+        "quantity": 5,
+        "unit_price": 401,
+        "subtotal": 2005
+      },
+      {
+        "id": "ff703d05-39b0-4264-a6cf-55cce1e51eac",
+        "description": "QA support x4uSRV",
+        "quantity": 8,
+        "unit_price": 358,
+        "subtotal": 2864
+      }
+    ]
+  }
+}

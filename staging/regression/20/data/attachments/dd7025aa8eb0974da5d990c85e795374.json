@@ -1,0 +1,41 @@
+{
+  "data": [
+    {
+      "id": "d9096db5-0ba8-4fb9-b095-3c65c706bd9e",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "cfdae0c4-2473-4ba5-946b-58cfc2fe6eb5",
+      "invoice_number": "SQ447-b4791b57-A",
+      "issue_date": "2027-01-02",
+      "due_date": "2027-01-02",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 1980,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 21,
+      "tax_amount": 415.8,
+      "total": 2395.8,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2027-01-02T04:14:21.91551+00:00",
+      "updated_at": "2027-01-02T04:14:21.949614+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "cfdae0c4-2473-4ba5-946b-58cfc2fe6eb5",
+        "name": "QA Norval Ziemann",
+        "email": "qa.client.hadley.irskpk@example.com",
+        "tax_id": null,
+        "company": "Brown - Lubowitz"
+      }
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "limit": 20,
+    "total": 1,
+    "totalPages": 1
+  }
+}

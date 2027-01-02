@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "56775155-56c2-4418-99fb-4ea47dbc5a16",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Olive Jakubowski",
+    "email": "qa.client.devon.xg55vd@example.com",
+    "company": "Robel LLC",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2027-01-02T04:15:08.562262+00:00",
+    "updated_at": "2027-01-02T04:15:08.562262+00:00",
+    "deleted_at": null
+  }
+}

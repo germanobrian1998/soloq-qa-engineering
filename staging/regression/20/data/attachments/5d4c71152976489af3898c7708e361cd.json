@@ -1,0 +1,18 @@
+{
+  "clientId": "2d68d2be-b7d5-4b4a-b63d-41b005309ada",
+  "dueDate": "2027-01-05",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service uLcoBe",
+      "quantity": 7,
+      "unitPrice": 356
+    },
+    {
+      "description": "QA support 0MczEK",
+      "quantity": 10,
+      "unitPrice": 280
+    }
+  ],
+  "invoiceNumber": "SQ393-707ee8dc-B"
+}

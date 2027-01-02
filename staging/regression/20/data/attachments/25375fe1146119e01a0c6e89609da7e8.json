@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "924bfec5-4ceb-4ebe-8f97-bbf687ff2891",
+    "user_id": "10bada17-b432-42d7-b66f-e4f8a1e0e704",
+    "client_id": "2d68d2be-b7d5-4b4a-b63d-41b005309ada",
+    "invoice_number": "SQ393-4b3ac8dc-B",
+    "issue_date": "2027-01-02",
+    "due_date": "2027-01-30",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 2201,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 462.21,
+    "total": 2663.21,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2027-01-02T04:14:50.675559+00:00",
+    "updated_at": "2027-01-02T04:14:50.675559+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "2d68d2be-b7d5-4b4a-b63d-41b005309ada",
+      "name": "QA Bettye Wehner",
+      "email": "qa.client.sheryl.dsrcvy@example.com",
+      "company": "Lockman - Kris",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "ad6c2551-e7c9-41a8-ae48-3f4e074529dc",
+        "description": "QA service VYvNbW",
+        "quantity": 5,
+        "unit_price": 363,
+        "subtotal": 1815
+      },
+      {
+        "id": "70a335ce-a092-499a-a38c-19dba01b8ab8",
+        "description": "QA support hCUjat",
+        "quantity": 2,
+        "unit_price": 193,
+        "subtotal": 386
+      }
+    ]
+  }
+}

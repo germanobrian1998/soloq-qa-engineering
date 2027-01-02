@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "9a2b7fbe-c081-4b92-8496-12de5b5d5ae1",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "061535c9-7e6e-4709-b3f2-5e0189d436da",
+    "invoice_number": "SQ351-450e35ca",
+    "issue_date": "2027-01-02",
+    "due_date": "2027-01-19",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1394,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 292.74,
+    "total": 1686.74,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2027-01-02T04:15:07.353148+00:00",
+    "updated_at": "2027-01-02T04:15:07.353148+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "061535c9-7e6e-4709-b3f2-5e0189d436da",
+      "name": "QA Shyann Marks",
+      "email": "qa.client.oran.xgdsr7@example.com",
+      "company": "Schamberger and Sons",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "14d0cd46-f21b-4022-b61b-3652896bcd80",
+        "description": "QA service GiNOIx",
+        "quantity": 3,
+        "unit_price": 86,
+        "subtotal": 258
+      },
+      {
+        "id": "283b9b1b-62e1-4612-af47-9100bd220f5c",
+        "description": "QA support ZkBL2g",
+        "quantity": 4,
+        "unit_price": 284,
+        "subtotal": 1136
+      }
+    ]
+  }
+}

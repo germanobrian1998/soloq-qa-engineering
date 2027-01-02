@@ -1,0 +1,72 @@
+{
+  "data": [
+    {
+      "id": "1fab2ced-2e28-4abe-a78f-ebf217a6af74",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "34c60e5a-08fb-4d8c-8664-3a1d0a8851ba",
+      "invoice_number": "SQ371-acaea25b-E",
+      "issue_date": "2027-01-02",
+      "due_date": "2027-01-07",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 9,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 9,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2027-01-02T04:14:53.171691+00:00",
+      "updated_at": "2027-01-02T04:14:53.220615+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "34c60e5a-08fb-4d8c-8664-3a1d0a8851ba",
+        "name": "QA Moriah Johns",
+        "email": "qa.client.tremaine.67vpad@example.com",
+        "tax_id": null,
+        "company": "Raynor - Baumbach"
+      }
+    },
+    {
+      "id": "adc3a36e-2914-4143-9bec-91e2695bcf77",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "34c60e5a-08fb-4d8c-8664-3a1d0a8851ba",
+      "invoice_number": "SQ371-acaea25b-D",
+      "issue_date": "2027-01-02",
+      "due_date": "2027-01-22",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 50,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 50,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2027-01-02T04:14:52.977766+00:00",
+      "updated_at": "2027-01-02T04:14:53.011853+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "34c60e5a-08fb-4d8c-8664-3a1d0a8851ba",
+        "name": "QA Moriah Johns",
+        "email": "qa.client.tremaine.67vpad@example.com",
+        "tax_id": null,
+        "company": "Raynor - Baumbach"
+      }
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "limit": 2,
+    "total": 6,
+    "totalPages": 3
+  }
+}

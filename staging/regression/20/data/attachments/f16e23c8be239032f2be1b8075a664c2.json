@@ -1,0 +1,18 @@
+{
+  "clientId": "b4ee9c06-1a44-45d7-a82d-fae804936a6f",
+  "dueDate": "2027-01-16",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service b2GsSy",
+      "quantity": 2,
+      "unitPrice": 228
+    },
+    {
+      "description": "QA support qLbmpp",
+      "quantity": 2,
+      "unitPrice": 297
+    }
+  ],
+  "invoiceNumber": "SQ447-d488e88c-A"
+}

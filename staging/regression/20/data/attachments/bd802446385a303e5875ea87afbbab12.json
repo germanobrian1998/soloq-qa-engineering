@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "6f7f2bf5-0e05-43ae-af5e-3ca788c9d409",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "7a74dc11-5e50-46bd-b065-20a431b828a0",
+    "invoice_number": "INV-2027-0013",
+    "issue_date": "2027-01-02",
+    "due_date": "2027-02-01",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1137,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 238.77,
+    "total": 1375.77,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2027-01-02T04:14:34.312192+00:00",
+    "updated_at": "2027-01-02T04:14:34.312192+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "7a74dc11-5e50-46bd-b065-20a431b828a0",
+      "name": "QA Ned Cronin",
+      "email": "delivered+sq42-b9e43a16@resend.dev",
+      "company": "Walsh and Sons",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "2756e504-9ca8-4e8f-b55e-f1683e1631f8",
+        "description": "QA service viOeaR",
+        "quantity": 3,
+        "unit_price": 379,
+        "subtotal": 1137
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "clientId": "061535c9-7e6e-4709-b3f2-5e0189d436da",
+  "dueDate": "2027-01-19",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service GiNOIx",
+      "quantity": 3,
+      "unitPrice": 86
+    },
+    {
+      "description": "QA support ZkBL2g",
+      "quantity": 4,
+      "unitPrice": 284
+    }
+  ],
+  "invoiceNumber": "SQ351-450e35ca"
+}

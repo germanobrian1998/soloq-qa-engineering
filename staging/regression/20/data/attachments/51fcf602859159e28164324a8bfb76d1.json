@@ -1,0 +1,72 @@
+{
+  "data": [
+    {
+      "id": "24d4e5a6-68f5-4810-9c0a-8f58965e0df5",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "e1993c2e-97f6-4b08-8da7-79aab065d4d1",
+      "invoice_number": "SQ371-dfb4bfa7-F",
+      "issue_date": "2027-01-02",
+      "due_date": "2027-01-22",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 100,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 100,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2027-01-02T04:14:56.806495+00:00",
+      "updated_at": "2027-01-02T04:14:56.839401+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "e1993c2e-97f6-4b08-8da7-79aab065d4d1",
+        "name": "QA Thalia Koch",
+        "email": "qa.client.raphael.ujlh2m@example.com",
+        "tax_id": null,
+        "company": "Nader Group"
+      }
+    },
+    {
+      "id": "ad9fd02c-801d-47ff-9e5e-f7d57c0dbe6d",
+      "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+      "client_id": "e1993c2e-97f6-4b08-8da7-79aab065d4d1",
+      "invoice_number": "SQ371-dfb4bfa7-D",
+      "issue_date": "2027-01-02",
+      "due_date": "2027-01-22",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 50,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "total": 50,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2027-01-02T04:14:56.328254+00:00",
+      "updated_at": "2027-01-02T04:14:56.363736+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "e1993c2e-97f6-4b08-8da7-79aab065d4d1",
+        "name": "QA Thalia Koch",
+        "email": "qa.client.raphael.ujlh2m@example.com",
+        "tax_id": null,
+        "company": "Nader Group"
+      }
+    }
+  ],
+  "pagination": {
+    "page": 2,
+    "limit": 2,
+    "total": 6,
+    "totalPages": 3
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "50879e8d-3764-453c-9458-418c888fc26a",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "63e7aef3-11b9-4908-bf0c-d77f2d9b78e7",
+    "invoice_number": "INV-2027-0020",
+    "issue_date": "2027-01-02",
+    "due_date": "2027-02-01",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 2376,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 498.96,
+    "total": 2874.96,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2027-01-02T04:16:13.038137+00:00",
+    "updated_at": "2027-01-02T04:16:13.038137+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "63e7aef3-11b9-4908-bf0c-d77f2d9b78e7",
+      "name": "QA Giovanni Yundt",
+      "email": "qa.client.reece.hpfnq5@example.com",
+      "company": "Runolfsson, Kovacek and Quitzon-Howell",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "d88b9e40-971c-4909-9bee-14a23bc83cf5",
+        "description": "QA service WC24pc",
+        "quantity": 8,
+        "unit_price": 297,
+        "subtotal": 2376
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "data": {
+    "id": "4b5d82f5-8a99-4c96-a975-841fa1e14f16",
+    "invoice_number": "INV-2027-0014",
+    "status": "sent",
+    "sent_at": "2027-01-02T04:14:36.355Z",
+    "email_message_id": "01a2d49b-498d-7607-a622-93507a40fa60"
+  }
+}

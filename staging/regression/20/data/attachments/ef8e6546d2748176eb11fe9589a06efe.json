@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "fa550fa2-84c1-4fc2-b272-b4d17a757185",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Tyrell Lemke",
+    "email": "delivered+sq42-726f15d0@resend.dev",
+    "company": "Little - Ziemann",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2027-01-02T04:14:43.301755+00:00",
+    "updated_at": "2027-01-02T04:14:43.301755+00:00",
+    "deleted_at": null
+  }
+}

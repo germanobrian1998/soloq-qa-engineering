@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "3c3a985a-7854-4b56-a8d2-98148af4e617",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "b6f1c0e0-9ebd-4327-8414-f705969308a2",
+    "invoice_number": "INV-2027-0019",
+    "issue_date": "2027-01-02",
+    "due_date": "2027-02-01",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 3134,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 658.14,
+    "total": 3792.14,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2027-01-02T04:16:05.984424+00:00",
+    "updated_at": "2027-01-02T04:16:05.984424+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "b6f1c0e0-9ebd-4327-8414-f705969308a2",
+      "name": "QA Maybell Hackett",
+      "email": "delivered+sq42-9f6ab539@resend.dev",
+      "company": "Torp, Nitzsche and Swift",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "df104174-6954-450e-9d96-c10135b64f07",
+        "description": "QA service 4pMmGW",
+        "quantity": 4,
+        "unit_price": 404,
+        "subtotal": 1616
+      },
+      {
+        "id": "3d0b642a-4070-42a1-9fdb-147e7783e888",
+        "description": "QA support OmzsjK",
+        "quantity": 6,
+        "unit_price": 253,
+        "subtotal": 1518
+      }
+    ]
+  }
+}

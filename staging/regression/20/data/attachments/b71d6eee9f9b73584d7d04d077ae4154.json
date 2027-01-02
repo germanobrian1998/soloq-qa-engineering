@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "532c9944-e262-4905-9c24-81d4a2c2ea99",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "34c60e5a-08fb-4d8c-8664-3a1d0a8851ba",
+    "invoice_number": "SQ371-acaea25b-A",
+    "issue_date": "2027-01-02",
+    "due_date": "2027-01-12",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1000,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 0,
+    "tax_amount": 0,
+    "total": 1000,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2027-01-02T04:14:52.320486+00:00",
+    "updated_at": "2027-01-02T04:14:52.320486+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "34c60e5a-08fb-4d8c-8664-3a1d0a8851ba",
+      "name": "QA Moriah Johns",
+      "email": "qa.client.tremaine.67vpad@example.com",
+      "company": "Raynor - Baumbach",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "9ec46d2d-2b1f-40f6-b1a0-d981a4847046",
+        "description": "QA draft A",
+        "quantity": 1,
+        "unit_price": 1000,
+        "subtotal": 1000
+      }
+    ]
+  }
+}

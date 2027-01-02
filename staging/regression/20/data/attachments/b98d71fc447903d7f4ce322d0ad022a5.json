@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "5169b560-771c-4cfd-80f0-018597a21aaf",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "8f3ad134-a639-42c7-9be9-195534506b7d",
+    "invoice_number": "INV-2027-0013",
+    "issue_date": "2027-01-02",
+    "due_date": "2027-02-01",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 3940,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 827.4,
+    "total": 4767.4,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2027-01-02T04:14:29.3061+00:00",
+    "updated_at": "2027-01-02T04:14:29.3061+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "8f3ad134-a639-42c7-9be9-195534506b7d",
+      "name": "QA Dr. Jacob Fahey",
+      "email": "delivered+sq42-496188b9@resend.dev",
+      "company": "Ryan Group",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "a5b659fd-b386-459e-a968-3c5d68657583",
+        "description": "QA service 2fBAW3",
+        "quantity": 5,
+        "unit_price": 350,
+        "subtotal": 1750
+      },
+      {
+        "id": "e4b5b822-ee1d-4d46-9638-5433c33c45fb",
+        "description": "QA support rV6I8v",
+        "quantity": 5,
+        "unit_price": 438,
+        "subtotal": 2190
+      }
+    ]
+  }
+}

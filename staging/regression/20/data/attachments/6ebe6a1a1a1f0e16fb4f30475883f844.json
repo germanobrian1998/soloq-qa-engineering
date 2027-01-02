@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "3118f5d6-1bb1-475f-8e9f-8328f8b96fe6",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "5f3f3d2f-870b-4b05-87ec-b9ed3ec62f5d",
+    "invoice_number": "INV-2027-0017",
+    "issue_date": "2027-01-02",
+    "due_date": "2027-02-01",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 5340,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 1121.4,
+    "total": 6461.4,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2027-01-02T04:14:41.428785+00:00",
+    "updated_at": "2027-01-02T04:14:41.428785+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "5f3f3d2f-870b-4b05-87ec-b9ed3ec62f5d",
+      "name": "QA Ronaldo Parisian",
+      "email": "delivered+sq42-932aca64@resend.dev",
+      "company": "Haley LLC",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "68eb0ee0-dac6-4399-8ddf-675aeb2e3b42",
+        "description": "QA service ZWHvNO",
+        "quantity": 6,
+        "unit_price": 206,
+        "subtotal": 1236
+      },
+      {
+        "id": "cabd4e80-eac9-4796-b151-54c7beaf56d7",
+        "description": "QA support R09fzv",
+        "quantity": 9,
+        "unit_price": 456,
+        "subtotal": 4104
+      }
+    ]
+  }
+}

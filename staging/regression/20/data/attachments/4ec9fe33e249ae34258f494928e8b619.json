@@ -1,0 +1,69 @@
+{
+  "data": {
+    "id": "946c2670-876c-4901-a7b6-6cbfe5eba98a",
+    "invoice_number": "INV-2027-0019",
+    "issue_date": "2027-01-02",
+    "due_date": "2027-01-08",
+    "status": "draft",
+    "notes": null,
+    "terms": null,
+    "subtotal": 2301,
+    "discount_type": null,
+    "discount_value": 0,
+    "tax_rate": 21,
+    "tax_amount": 483.21,
+    "total": 2784.21,
+    "currency": "USD",
+    "client": {
+      "id": "b9f28d59-a356-4a84-be0a-37ec7cc62236",
+      "name": "QA Norval McGlynn",
+      "email": "qa.client.rosalie.nkaemo@example.com",
+      "phone": null,
+      "tax_id": null,
+      "address": null,
+      "company": "Keebler Inc"
+    },
+    "items": [
+      {
+        "id": "21912b5a-6c60-4708-b888-13254725f818",
+        "description": "QA service FmOMEE",
+        "quantity": 4,
+        "unit_price": 458,
+        "subtotal": 1832
+      },
+      {
+        "id": "a69053ad-5a7d-4bd7-97e4-b8f47c55e188",
+        "description": "QA support 73J8xD",
+        "quantity": 1,
+        "unit_price": 469,
+        "subtotal": 469
+      }
+    ],
+    "business_profile": {
+      "business_name": "SoloQ QA Automation",
+      "contact_email": "***",
+      "contact_phone": null,
+      "address": null,
+      "tax_id": null,
+      "logo_url": null,
+      "default_terms": null
+    },
+    "payment_methods": [
+      {
+        "type": "bank_transfer",
+        "label": "Bank transfer",
+        "value": "{\"bank_name\":\"QA Bank\",\"account_number\":\"ES9121000418450200051332\",\"clabe\":\"\",\"cbu\":\"\"}"
+      },
+      {
+        "type": "paypal",
+        "label": "<script>x</script>",
+        "value": "{\"email\":\"brian@example.com\"}"
+      },
+      {
+        "type": "bank_transfer",
+        "label": "Third method",
+        "value": "{\"bank_name\":\"QA Bank 3\",\"account_number\":\"ABC123456\",\"clabe\":\"\",\"cbu\":\"\"}"
+      }
+    ]
+  }
+}

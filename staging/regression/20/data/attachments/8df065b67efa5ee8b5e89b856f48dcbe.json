@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "a140729f-8f69-4b24-b53b-f84b228b15f5",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "474a8f77-30bd-4a10-b5fd-50e5c498bbd0",
+    "invoice_number": "INV-2027-0020",
+    "issue_date": "2027-01-02",
+    "due_date": "2027-02-01",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 138,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 28.98,
+    "total": 166.98,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2027-01-02T04:16:16.862647+00:00",
+    "updated_at": "2027-01-02T04:16:16.862647+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "474a8f77-30bd-4a10-b5fd-50e5c498bbd0",
+      "name": "QA Antonetta West DDS",
+      "email": "delivered+sq42-8237be37@resend.dev",
+      "company": "Becker Group",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "b4bacf87-dc2c-48ac-81b4-30cc607404d0",
+        "description": "QA service 0qLJO7",
+        "quantity": 2,
+        "unit_price": 69,
+        "subtotal": 138
+      }
+    ]
+  }
+}

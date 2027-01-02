@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "b9f28d59-a356-4a84-be0a-37ec7cc62236",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Norval McGlynn",
+    "email": "qa.client.rosalie.nkaemo@example.com",
+    "company": "Keebler Inc",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2027-01-02T04:15:14.129405+00:00",
+    "updated_at": "2027-01-02T04:15:14.129405+00:00",
+    "deleted_at": null
+  }
+}

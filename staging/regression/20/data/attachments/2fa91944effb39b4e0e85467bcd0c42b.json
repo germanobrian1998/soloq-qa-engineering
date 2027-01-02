@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "6cb2c912-97dd-4d2c-9b90-5bf89208a2af",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Alysson Rath",
+    "email": "delivered+sq42-cce32493@resend.dev",
+    "company": "Carroll, Beatty and Gusikowski",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2027-01-02T04:14:37.431257+00:00",
+    "updated_at": "2027-01-02T04:14:38.423699+00:00",
+    "deleted_at": null
+  }
+}

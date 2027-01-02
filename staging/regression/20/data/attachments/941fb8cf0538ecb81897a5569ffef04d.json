@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "5b65eccc-1c06-46f2-9ccd-2ef0d898195f",
+    "user_id": "10bada17-b432-42d7-b66f-e4f8a1e0e704",
+    "client_id": "869200c8-e182-477e-a205-17a4438e92fc",
+    "invoice_number": "SQ393-9609fbe9-B",
+    "issue_date": "2027-01-02",
+    "due_date": "2027-01-04",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 3213,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 674.73,
+    "total": 3887.73,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2027-01-02T04:14:48.687004+00:00",
+    "updated_at": "2027-01-02T04:14:48.687004+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "869200c8-e182-477e-a205-17a4438e92fc",
+      "name": "QA Henriette Davis",
+      "email": "qa.client.carmelo.gqjiih@example.com",
+      "company": "Sanford Inc",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "16875c2c-169d-4570-8555-cf78aedb5b3f",
+        "description": "QA service u7MyTt",
+        "quantity": 6,
+        "unit_price": 476,
+        "subtotal": 2856
+      },
+      {
+        "id": "cfd87127-d377-4832-be00-8e3cafcce29c",
+        "description": "QA support KqQ77E",
+        "quantity": 3,
+        "unit_price": 119,
+        "subtotal": 357
+      }
+    ]
+  }
+}

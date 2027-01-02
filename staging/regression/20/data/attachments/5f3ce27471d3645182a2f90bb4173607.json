@@ -1,0 +1,12 @@
+{
+  "clientId": "63e7aef3-11b9-4908-bf0c-d77f2d9b78e7",
+  "dueDate": "2027-02-01",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service WC24pc",
+      "quantity": 8,
+      "unitPrice": 297
+    }
+  ]
+}

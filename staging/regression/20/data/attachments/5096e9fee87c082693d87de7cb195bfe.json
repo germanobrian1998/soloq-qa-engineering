@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "4abc468e-3887-4af0-9f4d-94ebe1c44f1f",
+    "user_id": "10bada17-b432-42d7-b66f-e4f8a1e0e704",
+    "client_id": "6276f05f-50a6-4baa-81bc-51892c000bb5",
+    "invoice_number": "SQ393-e0de749c-B",
+    "issue_date": "2027-01-02",
+    "due_date": "2027-01-06",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 4558,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 957.18,
+    "total": 5515.18,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2027-01-02T04:14:46.163732+00:00",
+    "updated_at": "2027-01-02T04:14:46.163732+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "6276f05f-50a6-4baa-81bc-51892c000bb5",
+      "name": "QA Brennan Bins",
+      "email": "qa.client.gary.vqt9ae@example.com",
+      "company": "Kunze, Larson and Herzog",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "080835e9-f330-4e8f-bda3-dcf1432aa2e3",
+        "description": "QA service idjjT7",
+        "quantity": 7,
+        "unit_price": 194,
+        "subtotal": 1358
+      },
+      {
+        "id": "605adf0b-ce00-4d89-b0da-9550e62f0314",
+        "description": "QA support QNt9rf",
+        "quantity": 8,
+        "unit_price": 400,
+        "subtotal": 3200
+      }
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "ddee2823-a645-42ed-99f2-24c8cc454c2d",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "ddc9898c-7f6a-4aff-a8cd-37fb6dc8bfc5",
+    "invoice_number": "INV-2027-0013",
+    "issue_date": "2027-01-02",
+    "due_date": "2027-02-01",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 306,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 64.26,
+    "total": 370.26,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2027-01-02T04:14:31.17983+00:00",
+    "updated_at": "2027-01-02T04:14:31.17983+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "ddc9898c-7f6a-4aff-a8cd-37fb6dc8bfc5",
+      "name": "QA Zora Zieme-Greenfelder",
+      "email": "delivered+sq42-4792f596@resend.dev",
+      "company": "Hirthe and Sons",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "986ac583-c4d8-4e4f-bcb1-0bf9148b005b",
+        "description": "QA service ZRsjAH",
+        "quantity": 2,
+        "unit_price": 153,
+        "subtotal": 306
+      }
+    ]
+  }
+}

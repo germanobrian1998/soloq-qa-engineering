@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "8761150d-e2e5-40a9-bdcd-36a745a8d327",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "e1b9c89b-970f-4629-a551-d2a0c1de69af",
+    "invoice_number": "SQ393-4b3ac8dc-A",
+    "issue_date": "2027-01-02",
+    "due_date": "2027-01-10",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 3956,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 830.76,
+    "total": 4786.76,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2027-01-02T04:14:50.066899+00:00",
+    "updated_at": "2027-01-02T04:14:50.066899+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "e1b9c89b-970f-4629-a551-d2a0c1de69af",
+      "name": "QA Ludwig Schaden",
+      "email": "qa.client.shanna.rg0cgw@example.com",
+      "company": "Kulas, Kuphal and Wehner",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "e51d4209-d355-4fb0-83e8-0380b10838e2",
+        "description": "QA service uB0l7m",
+        "quantity": 8,
+        "unit_price": 400,
+        "subtotal": 3200
+      },
+      {
+        "id": "2af3bf3c-daf3-4a4b-83fb-109a31bc0c26",
+        "description": "QA support tJwhAX",
+        "quantity": 4,
+        "unit_price": 189,
+        "subtotal": 756
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "clientId": "1ffc0552-c83d-43b4-8c3c-a8b6be35d247",
+  "dueDate": "2027-01-31",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service b2CMFw",
+      "quantity": 7,
+      "unitPrice": 438
+    },
+    {
+      "description": "QA support GPXB4v",
+      "quantity": 1,
+      "unitPrice": 405
+    }
+  ],
+  "invoiceNumber": "SQ447-a806d667-B"
+}

@@ -1,0 +1,18 @@
+{
+  "clientId": "6276f05f-50a6-4baa-81bc-51892c000bb5",
+  "dueDate": "2027-01-30",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service Gaobu5",
+      "quantity": 5,
+      "unitPrice": 34
+    },
+    {
+      "description": "QA support 6H9TSy",
+      "quantity": 1,
+      "unitPrice": 454
+    }
+  ],
+  "invoiceNumber": "SQ393-8ee412c2-B"
+}

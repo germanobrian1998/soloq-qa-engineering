@@ -1,0 +1,4 @@
+{
+  "error": "Invalid `to` field. Please use our testing email address instead of domains like `example.com`. See our documentation for more information.",
+  "code": "EMAIL_SEND_FAILED"
+}

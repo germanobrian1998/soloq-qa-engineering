@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "f921d5c0-cc4b-4af7-812e-83e51f03731d",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "7c2cdf02-5822-4f28-b0df-9587743aa5fb",
+    "invoice_number": "SQ351-01fa4e40",
+    "issue_date": "2027-01-02",
+    "due_date": "2027-01-17",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1803,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 378.63,
+    "total": 2181.63,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2027-01-02T04:15:12.949474+00:00",
+    "updated_at": "2027-01-02T04:15:12.949474+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "7c2cdf02-5822-4f28-b0df-9587743aa5fb",
+      "name": "QA Keith Hyatt",
+      "email": "qa.client.larue.wjxrph@example.com",
+      "company": "Turner and Sons",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "55c8e5ed-4ccd-4c39-bb0d-de44bc09da84",
+        "description": "QA service vXuJmw",
+        "quantity": 1,
+        "unit_price": 363,
+        "subtotal": 363
+      },
+      {
+        "id": "9b7a9001-d122-4151-b2e9-c5893236b49d",
+        "description": "QA support wqO9nh",
+        "quantity": 5,
+        "unit_price": 288,
+        "subtotal": 1440
+      }
+    ]
+  }
+}

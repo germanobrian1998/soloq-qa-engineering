@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "3938b268-d82b-4210-b7ab-5ac6a546c847",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "324f4e34-54d9-4c1f-ac3a-839b3e29f523",
+    "invoice_number": "SQ351-ca7eeb06",
+    "issue_date": "2027-01-02",
+    "due_date": "2027-01-10",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1814,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 380.94,
+    "total": 2194.94,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2027-01-02T04:15:10.039954+00:00",
+    "updated_at": "2027-01-02T04:15:10.039954+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "324f4e34-54d9-4c1f-ac3a-839b3e29f523",
+      "name": "QA Grant Gibson",
+      "email": "qa.client.cierra.mxwpce@example.com",
+      "company": "Skiles LLC",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "9a7b96e1-56e6-4ecb-9828-49efa2ed491a",
+        "description": "QA service 4jHg48",
+        "quantity": 10,
+        "unit_price": 59,
+        "subtotal": 590
+      },
+      {
+        "id": "3db2edf5-2166-4a6d-a6b0-d4a59f0c23a8",
+        "description": "QA support O0tRE7",
+        "quantity": 9,
+        "unit_price": 136,
+        "subtotal": 1224
+      }
+    ]
+  }
+}

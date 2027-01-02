@@ -1,0 +1,69 @@
+{
+  "data": {
+    "id": "4b5d82f5-8a99-4c96-a975-841fa1e14f16",
+    "invoice_number": "INV-2027-0014",
+    "issue_date": "2027-01-02",
+    "due_date": "2027-02-01",
+    "status": "sent",
+    "notes": null,
+    "terms": null,
+    "subtotal": 1129,
+    "discount_type": null,
+    "discount_value": 0,
+    "tax_rate": 21,
+    "tax_amount": 237.09,
+    "total": 1366.09,
+    "currency": "USD",
+    "client": {
+      "id": "5c3eabf7-8e2e-4cd7-b88c-3bbdbffd7784",
+      "name": "QA Lance Howe MD",
+      "email": "delivered+sq42-84c40d4c@resend.dev",
+      "phone": null,
+      "tax_id": null,
+      "address": null,
+      "company": "Cassin Group"
+    },
+    "items": [
+      {
+        "id": "bb3f69d5-a31f-4b81-b6a5-eaa3fe34d3c5",
+        "description": "QA service nnVt6o",
+        "quantity": 5,
+        "unit_price": 181,
+        "subtotal": 905
+      },
+      {
+        "id": "79156ea5-eedb-444c-a1ad-e06b688fd5ef",
+        "description": "QA support yx2x6O",
+        "quantity": 4,
+        "unit_price": 56,
+        "subtotal": 224
+      }
+    ],
+    "business_profile": {
+      "business_name": "SoloQ QA Automation",
+      "contact_email": "***",
+      "contact_phone": null,
+      "address": null,
+      "tax_id": null,
+      "logo_url": null,
+      "default_terms": null
+    },
+    "payment_methods": [
+      {
+        "type": "bank_transfer",
+        "label": "Bank transfer",
+        "value": "{\"bank_name\":\"QA Bank\",\"account_number\":\"ES9121000418450200051332\",\"clabe\":\"\",\"cbu\":\"\"}"
+      },
+      {
+        "type": "paypal",
+        "label": "<script>x</script>",
+        "value": "{\"email\":\"brian@example.com\"}"
+      },
+      {
+        "type": "bank_transfer",
+        "label": "Third method",
+        "value": "{\"bank_name\":\"QA Bank 3\",\"account_number\":\"ABC123456\",\"clabe\":\"\",\"cbu\":\"\"}"
+      }
+    ]
+  }
+}

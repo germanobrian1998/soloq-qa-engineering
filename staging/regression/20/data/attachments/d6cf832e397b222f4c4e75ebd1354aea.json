@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "ebaba18b-d418-4c49-bbf5-f6316c1beb1e",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "e1993c2e-97f6-4b08-8da7-79aab065d4d1",
+    "invoice_number": "SQ371-dfb4bfa7-B",
+    "issue_date": "2027-01-02",
+    "due_date": "2027-02-01",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 50,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 0,
+    "tax_amount": 0,
+    "total": 50,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2027-01-02T04:14:55.847472+00:00",
+    "updated_at": "2027-01-02T04:14:55.847472+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "e1993c2e-97f6-4b08-8da7-79aab065d4d1",
+      "name": "QA Thalia Koch",
+      "email": "qa.client.raphael.ujlh2m@example.com",
+      "company": "Nader Group",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "3dc15b33-7151-4483-b5c5-e47d54c9c1a9",
+        "description": "QA draft B",
+        "quantity": 1,
+        "unit_price": 50,
+        "subtotal": 50
+      }
+    ]
+  }
+}

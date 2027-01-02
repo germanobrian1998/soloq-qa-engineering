@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "c2031f7b-c0b2-4cfd-b6aa-4ff44b4c01cb",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "56775155-56c2-4418-99fb-4ea47dbc5a16",
+    "invoice_number": "SQ351-dc7d3b4f",
+    "issue_date": "2027-01-02",
+    "due_date": "2027-01-20",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 3423,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 718.83,
+    "total": 4141.83,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2027-01-02T04:15:08.74039+00:00",
+    "updated_at": "2027-01-02T04:15:08.74039+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "56775155-56c2-4418-99fb-4ea47dbc5a16",
+      "name": "QA Olive Jakubowski",
+      "email": "qa.client.devon.xg55vd@example.com",
+      "company": "Robel LLC",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "b2755d4c-e977-44f5-bccd-29b4826d5f09",
+        "description": "QA service qvlNtW",
+        "quantity": 8,
+        "unit_price": 249,
+        "subtotal": 1992
+      },
+      {
+        "id": "a74c6999-64c0-45e1-865b-98a26ce527e4",
+        "description": "QA support 59v0Gq",
+        "quantity": 9,
+        "unit_price": 159,
+        "subtotal": 1431
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "clientId": "6cb2c912-97dd-4d2c-9b90-5bf89208a2af",
+  "dueDate": "2027-02-01",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service 7Bg38T",
+      "quantity": 4,
+      "unitPrice": 54
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "fd4ff49d-b333-49e8-998d-80d6cd9e6b83",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "836f9fa4-80bb-4bc4-943d-16e6b5556e59",
+    "invoice_number": "SQ393-8ee412c2-A",
+    "issue_date": "2027-01-02",
+    "due_date": "2027-01-18",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 2277,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 478.17,
+    "total": 2755.17,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2027-01-02T04:14:45.167104+00:00",
+    "updated_at": "2027-01-02T04:14:45.167104+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "836f9fa4-80bb-4bc4-943d-16e6b5556e59",
+      "name": "QA Estrella Schumm-Ledner",
+      "email": "qa.client.marian.4zmjpx@example.com",
+      "company": "Considine Group",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "38a19a1c-a9e1-4832-89c6-e5af06b030ad",
+        "description": "QA service QcwgBz",
+        "quantity": 6,
+        "unit_price": 336,
+        "subtotal": 2016
+      },
+      {
+        "id": "2028a6b5-6db9-4277-961a-56bb81eb82a4",
+        "description": "QA support N7eKxj",
+        "quantity": 3,
+        "unit_price": 87,
+        "subtotal": 261
+      }
+    ]
+  }
+}

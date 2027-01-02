@@ -1,0 +1,42 @@
+{
+  "data": {
+    "id": "521511ee-76e3-494b-81fe-64d520d4f6ca",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "6c09d3de-1cfe-4ea7-bfe2-b5102b929ced",
+    "invoice_number": "SQ371-6880c461-A",
+    "issue_date": "2027-01-02",
+    "due_date": "2027-01-12",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1000,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 0,
+    "tax_amount": 0,
+    "total": 1000,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2027-01-02T04:14:59.002397+00:00",
+    "updated_at": "2027-01-02T04:14:59.002397+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "6c09d3de-1cfe-4ea7-bfe2-b5102b929ced",
+      "name": "QA Andreanne Graham",
+      "email": "qa.client.carrie.cgxhyi@example.com",
+      "company": "Kling, Weissnat and Mohr",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "ca1f5b3b-b028-477c-b409-90c9f48054ec",
+        "description": "QA draft A",
+        "quantity": 1,
+        "unit_price": 1000,
+        "subtotal": 1000
+      }
+    ]
+  }
+}

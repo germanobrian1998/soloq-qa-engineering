@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "7c2cdf02-5822-4f28-b0df-9587743aa5fb",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Keith Hyatt",
+    "email": "qa.client.larue.wjxrph@example.com",
+    "company": "Turner and Sons",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2027-01-02T04:15:12.730545+00:00",
+    "updated_at": "2027-01-02T04:15:12.730545+00:00",
+    "deleted_at": null
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "data": [
+    {
+      "id": "c47bf815-5300-4847-b7ee-912d136c8aea",
+      "user_id": "10bada17-b432-42d7-b66f-e4f8a1e0e704",
+      "client_id": "1ffc0552-c83d-43b4-8c3c-a8b6be35d247",
+      "invoice_number": "SQ447-b4791b57-B",
+      "issue_date": "2027-01-02",
+      "due_date": "2027-01-05",
+      "status": "draft",
+      "currency": "USD",
+      "subtotal": 1762,
+      "discount_value": 0,
+      "discount_type": null,
+      "tax_rate": 21,
+      "tax_amount": 370.02,
+      "total": 2132.02,
+      "notes": null,
+      "reminder_count": 0,
+      "sent_at": null,
+      "paid_at": null,
+      "created_at": "2027-01-02T04:14:22.748828+00:00",
+      "updated_at": "2027-01-02T04:14:22.784785+00:00",
+      "deleted_at": null,
+      "terms": null,
+      "client": {
+        "id": "1ffc0552-c83d-43b4-8c3c-a8b6be35d247",
+        "name": "QA Sheryl Braun",
+        "email": "qa.client.isidro.yik3ky@example.com",
+        "tax_id": null,
+        "company": "Zulauf LLC"
+      }
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "limit": 20,
+    "total": 1,
+    "totalPages": 1
+  }
+}

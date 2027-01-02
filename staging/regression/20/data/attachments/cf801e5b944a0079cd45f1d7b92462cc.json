@@ -1,0 +1,17 @@
+{
+  "clientId": "b9f28d59-a356-4a84-be0a-37ec7cc62236",
+  "dueDate": "2027-01-08",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service FmOMEE",
+      "quantity": 4,
+      "unitPrice": 458
+    },
+    {
+      "description": "QA support 73J8xD",
+      "quantity": 1,
+      "unitPrice": 469
+    }
+  ]
+}

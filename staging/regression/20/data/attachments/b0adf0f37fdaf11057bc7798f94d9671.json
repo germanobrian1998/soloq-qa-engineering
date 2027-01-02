@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "be8dd554-cba0-4ed1-abf4-63c35754d3a5",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Beaulah Schaefer",
+    "email": "qa.client.lavinia.rxxbq7@example.com",
+    "company": "Raynor - Hessel",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2027-01-02T04:15:59.127706+00:00",
+    "updated_at": "2027-01-02T04:15:59.127706+00:00",
+    "deleted_at": null
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "data": {
+    "id": "6f7f2bf5-0e05-43ae-af5e-3ca788c9d409",
+    "invoice_number": "INV-2027-0013",
+    "issue_date": "2027-01-02",
+    "due_date": "2027-02-01",
+    "status": "sent",
+    "notes": null,
+    "terms": null,
+    "subtotal": 1137,
+    "discount_type": null,
+    "discount_value": 0,
+    "tax_rate": 21,
+    "tax_amount": 238.77,
+    "total": 1375.77,
+    "currency": "USD",
+    "client": {
+      "id": "7a74dc11-5e50-46bd-b065-20a431b828a0",
+      "name": "QA Ned Cronin",
+      "email": "delivered+sq42-b9e43a16@resend.dev",
+      "phone": null,
+      "tax_id": null,
+      "address": null,
+      "company": "Walsh and Sons"
+    },
+    "items": [
+      {
+        "id": "2756e504-9ca8-4e8f-b55e-f1683e1631f8",
+        "description": "QA service viOeaR",
+        "quantity": 3,
+        "unit_price": 379,
+        "subtotal": 1137
+      }
+    ],
+    "business_profile": {
+      "business_name": "SoloQ QA Automation",
+      "contact_email": "***",
+      "contact_phone": null,
+      "address": null,
+      "tax_id": null,
+      "logo_url": null,
+      "default_terms": null
+    },
+    "payment_methods": [
+      {
+        "type": "bank_transfer",
+        "label": "Bank transfer",
+        "value": "{\"bank_name\":\"QA Bank\",\"account_number\":\"ES9121000418450200051332\",\"clabe\":\"\",\"cbu\":\"\"}"
+      },
+      {
+        "type": "paypal",
+        "label": "<script>x</script>",
+        "value": "{\"email\":\"brian@example.com\"}"
+      },
+      {
+        "type": "bank_transfer",
+        "label": "Third method",
+        "value": "{\"bank_name\":\"QA Bank 3\",\"account_number\":\"ABC123456\",\"clabe\":\"\",\"cbu\":\"\"}"
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "ddc9898c-7f6a-4aff-a8cd-37fb6dc8bfc5",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Zora Zieme-Greenfelder",
+    "email": "delivered+sq42-4792f596@resend.dev",
+    "company": "Hirthe and Sons",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2027-01-02T04:14:30.912154+00:00",
+    "updated_at": "2027-01-02T04:14:30.912154+00:00",
+    "deleted_at": null
+  }
+}

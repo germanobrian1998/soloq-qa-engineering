@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "e2e49617-c837-45b3-8373-654d7202a6ed",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Dorian Powlowski",
+    "email": "qa.client.jaiden.lvvuab@example.com",
+    "company": "Kiehn-Botsford - Rowe",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2027-01-02T04:14:47.596743+00:00",
+    "updated_at": "2027-01-02T04:14:47.596743+00:00",
+    "deleted_at": null
+  }
+}

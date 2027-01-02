@@ -1,0 +1,17 @@
+{
+  "clientId": "5f3f3d2f-870b-4b05-87ec-b9ed3ec62f5d",
+  "dueDate": "2027-02-01",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service ZWHvNO",
+      "quantity": 6,
+      "unitPrice": 206
+    },
+    {
+      "description": "QA support R09fzv",
+      "quantity": 9,
+      "unitPrice": 456
+    }
+  ]
+}

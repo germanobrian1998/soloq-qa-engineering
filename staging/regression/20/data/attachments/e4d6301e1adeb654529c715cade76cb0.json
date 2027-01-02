@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "e1993c2e-97f6-4b08-8da7-79aab065d4d1",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Thalia Koch",
+    "email": "qa.client.raphael.ujlh2m@example.com",
+    "company": "Nader Group",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2027-01-02T04:14:55.391951+00:00",
+    "updated_at": "2027-01-02T04:14:55.391951+00:00",
+    "deleted_at": null
+  }
+}

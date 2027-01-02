@@ -1,0 +1,18 @@
+{
+  "clientId": "869200c8-e182-477e-a205-17a4438e92fc",
+  "dueDate": "2027-01-22",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service eGcnVT",
+      "quantity": 6,
+      "unitPrice": 121
+    },
+    {
+      "description": "QA support 7KEWVL",
+      "quantity": 1,
+      "unitPrice": 452
+    }
+  ],
+  "invoiceNumber": "SQ393-c8cd8e07-B"
+}

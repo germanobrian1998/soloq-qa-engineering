@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "038374de-e376-40b7-8556-4cb70dc03233",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Merl Klein",
+    "email": "qa.client.geoffrey.abele5@example.com",
+    "company": "Lowe, Purdy and Conroy",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2027-01-02T04:14:17.719742+00:00",
+    "updated_at": "2027-01-02T04:14:17.719742+00:00",
+    "deleted_at": null
+  }
+}

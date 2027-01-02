@@ -1,0 +1,18 @@
+{
+  "clientId": "2d68d2be-b7d5-4b4a-b63d-41b005309ada",
+  "dueDate": "2027-01-30",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service VYvNbW",
+      "quantity": 5,
+      "unitPrice": 363
+    },
+    {
+      "description": "QA support hCUjat",
+      "quantity": 2,
+      "unitPrice": 193
+    }
+  ],
+  "invoiceNumber": "SQ393-4b3ac8dc-B"
+}

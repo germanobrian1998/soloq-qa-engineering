@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "4b5d82f5-8a99-4c96-a975-841fa1e14f16",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "5c3eabf7-8e2e-4cd7-b88c-3bbdbffd7784",
+    "invoice_number": "INV-2027-0014",
+    "issue_date": "2027-01-02",
+    "due_date": "2027-02-01",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1129,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 237.09,
+    "total": 1366.09,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2027-01-02T04:14:35.956711+00:00",
+    "updated_at": "2027-01-02T04:14:35.956711+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "5c3eabf7-8e2e-4cd7-b88c-3bbdbffd7784",
+      "name": "QA Lance Howe MD",
+      "email": "delivered+sq42-84c40d4c@resend.dev",
+      "company": "Cassin Group",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "bb3f69d5-a31f-4b81-b6a5-eaa3fe34d3c5",
+        "description": "QA service nnVt6o",
+        "quantity": 5,
+        "unit_price": 181,
+        "subtotal": 905
+      },
+      {
+        "id": "79156ea5-eedb-444c-a1ad-e06b688fd5ef",
+        "description": "QA support yx2x6O",
+        "quantity": 4,
+        "unit_price": 56,
+        "subtotal": 224
+      }
+    ]
+  }
+}

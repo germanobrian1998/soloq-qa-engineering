@@ -1,0 +1,49 @@
+{
+  "data": {
+    "id": "7be644ef-20f7-4209-b073-5145e0d9199f",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "client_id": "b1fe419f-6651-4d24-9f9b-ce546c1f74f6",
+    "invoice_number": "INV-2027-0016",
+    "issue_date": "2027-01-02",
+    "due_date": "2027-02-01",
+    "status": "draft",
+    "currency": "USD",
+    "subtotal": 1843,
+    "discount_value": 0,
+    "discount_type": null,
+    "tax_rate": 21,
+    "tax_amount": 387.03,
+    "total": 2230.03,
+    "notes": null,
+    "reminder_count": 0,
+    "sent_at": null,
+    "paid_at": null,
+    "created_at": "2027-01-02T04:14:39.699413+00:00",
+    "updated_at": "2027-01-02T04:14:39.699413+00:00",
+    "deleted_at": null,
+    "terms": null,
+    "client": {
+      "id": "b1fe419f-6651-4d24-9f9b-ce546c1f74f6",
+      "name": "QA Elisabeth Ruecker",
+      "email": "delivered+sq42-5d0e08d2@resend.dev",
+      "company": "Lowe, Green and O'Conner",
+      "tax_id": null
+    },
+    "items": [
+      {
+        "id": "d541f581-18da-4b05-84a2-8cf2d254e7b2",
+        "description": "QA service p1Jcdo",
+        "quantity": 9,
+        "unit_price": 67,
+        "subtotal": 603
+      },
+      {
+        "id": "1a597257-eb33-4bdf-b6fb-0b109b7a28af",
+        "description": "QA support 3ACEsw",
+        "quantity": 5,
+        "unit_price": 248,
+        "subtotal": 1240
+      }
+    ]
+  }
+}

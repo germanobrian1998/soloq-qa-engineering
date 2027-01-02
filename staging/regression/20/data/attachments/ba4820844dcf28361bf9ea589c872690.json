@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "b4ee9c06-1a44-45d7-a82d-fae804936a6f",
+    "user_id": "cf178047-2b5b-4b1f-93c7-3fd38c7955ba",
+    "name": "QA Mike Purdy",
+    "email": "qa.client.talon.nwgslu@example.com",
+    "company": "Pfannerstill Inc",
+    "phone": null,
+    "address": null,
+    "tax_id": null,
+    "notes": null,
+    "created_at": "2027-01-02T04:14:18.451461+00:00",
+    "updated_at": "2027-01-02T04:14:18.451461+00:00",
+    "deleted_at": null
+  }
+}

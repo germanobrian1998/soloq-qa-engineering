@@ -1,0 +1,12 @@
+{
+  "clientId": "7a74dc11-5e50-46bd-b065-20a431b828a0",
+  "dueDate": "2027-02-01",
+  "taxRate": 21,
+  "items": [
+    {
+      "description": "QA service viOeaR",
+      "quantity": 3,
+      "unitPrice": 379
+    }
+  ]
+}
